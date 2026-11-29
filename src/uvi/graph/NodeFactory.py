@@ -141,8 +141,98 @@ class FrameElementNodeProcessor(BaseNodeProcessor):
         return name
 
 
-# Default factory instance with common processors registered
+class PredicateNodeProcessor(BaseNodeProcessor):
+    """Processor for PropBank predicate nodes."""
+
+    def process_node_data(self, raw_data: Dict[str, Any], config: Dict[str, Any]) -> Dict[str, Any]:
+        """Process predicate data into standardized format."""
+        return {
+            'name': raw_data.get('name', ''),
+            'node_type': 'predicate',
+            'lemma': raw_data.get('lemma', raw_data.get('name', '')),
+            'rolesets': len(raw_data.get('rolesets', [])),
+            'aliases': len(raw_data.get('aliases', [])),
+            'corpus': config.get('corpus', 'propbank')
+        }
+
+    def create_node_name(self, node_data: Dict[str, Any], context: Optional[str] = None) -> str:
+        """Create standardized predicate node name."""
+        return node_data.get('name', 'UnknownPredicate')
+
+
+class RolesetNodeProcessor(BaseNodeProcessor):
+    """Processor for PropBank roleset nodes."""
+
+    def process_node_data(self, raw_data: Dict[str, Any], config: Dict[str, Any]) -> Dict[str, Any]:
+        """Process roleset data into standardized format."""
+        return {
+            'node_type': 'roleset',
+            'id': raw_data.get('id', ''),
+            'name': raw_data.get('name', ''),
+            'note': raw_data.get('note', ''),
+            'predicate': config.get('predicate', ''),
+            'corpus': config.get('corpus', 'propbank')
+        }
+
+    def create_node_name(self, node_data: Dict[str, Any], context: Optional[str] = None) -> str:
+        """Create standardized roleset node name."""
+        return node_data.get('id', 'UnknownRoleset')
+
+
+class VerbClassNodeProcessor(BaseNodeProcessor):
+    """Processor for VerbNet verb class nodes."""
+
+    def process_node_data(self, raw_data: Dict[str, Any], config: Dict[str, Any]) -> Dict[str, Any]:
+        """Process verb class data into standardized format."""
+        return {
+            'name': raw_data.get('name', ''),
+            'node_type': 'verb_class',
+            'class_id': raw_data.get('class_id', ''),
+            'members': raw_data.get('members', []),
+            'frames': len(raw_data.get('frames', [])),
+            'themroles': len(raw_data.get('themroles', [])),
+            'corpus': config.get('corpus', 'verbnet')
+        }
+
+    def create_node_name(self, node_data: Dict[str, Any], context: Optional[str] = None) -> str:
+        """Create standardized verb class node name."""
+        return node_data.get('name', 'UnknownClass')
+
+
+class SynsetNodeProcessor(BaseNodeProcessor):
+    """Processor for WordNet synset nodes."""
+
+    def process_node_data(self, raw_data: Dict[str, Any], config: Dict[str, Any]) -> Dict[str, Any]:
+        """Process synset data into standardized format."""
+        return {
+            'name': raw_data.get('name', ''),
+            'node_type': raw_data.get('node_type', 'synset'),
+            'synset_id': raw_data.get('synset_id', ''),
+            'words': raw_data.get('words', []),
+            'definition': raw_data.get('definition', ''),
+            'corpus': config.get('corpus', 'wordnet')
+        }
+
+    def create_node_name(self, node_data: Dict[str, Any], context: Optional[str] = None) -> str:
+        """Create standardized synset node name."""
+        return node_data.get('name', 'UnknownSynset')
+
+
+# Default factory instance with all processors registered
 default_node_factory = NodeFactory()
+
+# FrameNet processors
 default_node_factory.register_processor('frame', FrameNodeProcessor())
 default_node_factory.register_processor('lexical_unit', LexicalUnitNodeProcessor())
 default_node_factory.register_processor('frame_element', FrameElementNodeProcessor())
+
+# PropBank processors
+default_node_factory.register_processor('predicate', PredicateNodeProcessor())
+default_node_factory.register_processor('roleset', RolesetNodeProcessor())
+
+# VerbNet processors
+default_node_factory.register_processor('verb_class', VerbClassNodeProcessor())
+
+# WordNet processors
+default_node_factory.register_processor('synset', SynsetNodeProcessor())
+default_node_factory.register_processor('category', SynsetNodeProcessor())
