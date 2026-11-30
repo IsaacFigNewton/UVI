@@ -200,31 +200,12 @@
         {
           "corpus": "VERBNET",
           "id": "amuse-31.1"
-        },
-        {
-          "corpus": "PROPBANK",
-          "id": "impress.01"
         }
       ],
       "valid_fe_sequences": [
         [
           "experiencer",
           "stimulation.n.84",
-          "X"
-        ],
-        [
-          "agent, thing making ",
-          "thing.n.52",
-          "instrument.n.61",
-          "X"
-        ],
-        [
-          "agent, thing making ",
-          "thing.n.52",
-          "X"
-        ],
-        [
-          "agent, thing making ",
           "X"
         ]
       ]
@@ -3196,12 +3177,33 @@
         {
           "corpus": "VERBNET",
           "id": "other_cos-45.4"
+        },
+        {
+          "corpus": "PROPBANK",
+          "id": "narrow.01"
         }
       ],
       "valid_fe_sequences": [
         [
           "agentive_role.n.64",
           "affected_role.n.36",
+          "X"
+        ],
+        [
+          "causal.a.99",
+          "thing.n.52",
+          "EXT, amount narrowed",
+          "beginning.n.35",
+          "end.n.65",
+          "X"
+        ],
+        [
+          "causal.a.99",
+          "thing.n.52",
+          "X"
+        ],
+        [
+          "causal.a.99",
           "X"
         ]
       ]
@@ -4958,42 +4960,38 @@
         ]
       ]
     },
-    "impress#impress.02": {
+    "narrow#narrow.02": {
       "sources": [
         {
           "corpus": "PROPBANK",
-          "id": "impress.02"
+          "id": "narrow.02"
         }
       ],
       "valid_fe_sequences": [
         [
-          "agentive_role.n.64",
-          "entity.n.40",
-          "proposition.n.81",
-          "X"
-        ],
-        [
-          "agentive_role.n.64",
-          "entity.n.40",
-          "X"
-        ],
-        [
-          "agentive_role.n.64",
+          "thing.n.52",
           "X"
         ]
       ]
     },
-    "impression#impression.03": {
+    "narrow_down#narrow_down.03": {
       "sources": [
         {
           "corpus": "PROPBANK",
-          "id": "impression.03"
+          "id": "narrow_down.03"
         }
       ],
       "valid_fe_sequences": [
         [
           "entity.n.40",
-          "the notion, understa",
+          "selection, thing nar",
+          "master.n.74",
+          "options left over, e",
+          "X"
+        ],
+        [
+          "entity.n.40",
+          "selection, thing nar",
           "X"
         ],
         [
@@ -36925,7 +36923,7 @@
     }
   },
   "metadata": {
-    "generated": "2026-11-29T17:55:16.769285",
+    "generated": "2026-11-29T20:02:52.056567",
     "schema": "src/uvi/dataclasses/CorpusIndices.py",
     "validation": "All FE sequences contain X (predicate marker)",
     "features": [
@@ -36936,14 +36934,14 @@
   },
   "statistics": {
     "total_frames": 1547,
-    "total_valid_fe_sequences": 4209,
+    "total_valid_fe_sequences": 4208,
     "frames_by_corpus": {
       "VERBNET": 330,
       "PROPBANK": 3,
       "FRAMENET": 1215
     },
     "frames_with_multiple_sources": 1,
-    "frames_with_multiple_sequences": 1028,
+    "frames_with_multiple_sequences": 1027,
     "synsets_indexed": 117659
   }
 }

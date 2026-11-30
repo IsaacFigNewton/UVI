@@ -590,7 +590,7 @@ def main():
 
         generator.print_statistics()
 
-        output_path = Path(__file__).parent / 'unified_index.json'
+        output_path = Path(__file__).parent.parent / 'corpora/unified_index.json'
         generator.save_index(output_path)
 
         print("\n" + "=" * 70)
