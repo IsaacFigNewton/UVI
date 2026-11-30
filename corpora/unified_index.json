@@ -3177,33 +3177,12 @@
         {
           "corpus": "VERBNET",
           "id": "other_cos-45.4"
-        },
-        {
-          "corpus": "PROPBANK",
-          "id": "narrow.01"
         }
       ],
       "valid_fe_sequences": [
         [
           "agentive_role.n.64",
           "affected_role.n.36",
-          "X"
-        ],
-        [
-          "causal.a.99",
-          "thing.n.52",
-          "EXT, amount narrowed",
-          "beginning.n.35",
-          "end.n.65",
-          "X"
-        ],
-        [
-          "causal.a.99",
-          "thing.n.52",
-          "X"
-        ],
-        [
-          "causal.a.99",
           "X"
         ]
       ]
@@ -4960,42 +4939,27 @@
         ]
       ]
     },
-    "narrow#narrow.02": {
+    "neuter#neuter.01": {
       "sources": [
         {
           "corpus": "PROPBANK",
-          "id": "narrow.02"
+          "id": "neuter.01"
         }
       ],
       "valid_fe_sequences": [
         [
-          "thing.n.52",
-          "X"
-        ]
-      ]
-    },
-    "narrow_down#narrow_down.03": {
-      "sources": [
-        {
-          "corpus": "PROPBANK",
-          "id": "narrow_down.03"
-        }
-      ],
-      "valid_fe_sequences": [
-        [
-          "entity.n.40",
-          "selection, thing nar",
-          "master.n.74",
-          "options left over, e",
+          "veteran.n.53",
+          "homo.n.93",
+          "the bits",
           "X"
         ],
         [
-          "entity.n.40",
-          "selection, thing nar",
+          "veteran.n.53",
+          "homo.n.93",
           "X"
         ],
         [
-          "entity.n.40",
+          "veteran.n.53",
           "X"
         ]
       ]
@@ -36923,7 +36887,7 @@
     }
   },
   "metadata": {
-    "generated": "2026-11-29T20:02:52.056567",
+    "generated": "2026-11-29T20:47:50.329486",
     "schema": "src/uvi/dataclasses/CorpusIndices.py",
     "validation": "All FE sequences contain X (predicate marker)",
     "features": [
@@ -36933,15 +36897,15 @@
     ]
   },
   "statistics": {
-    "total_frames": 1547,
-    "total_valid_fe_sequences": 4208,
+    "total_frames": 1546,
+    "total_valid_fe_sequences": 4204,
     "frames_by_corpus": {
       "VERBNET": 330,
-      "PROPBANK": 3,
+      "PROPBANK": 1,
       "FRAMENET": 1215
     },
-    "frames_with_multiple_sources": 1,
-    "frames_with_multiple_sequences": 1027,
+    "frames_with_multiple_sources": 0,
+    "frames_with_multiple_sequences": 1026,
     "synsets_indexed": 117659
   }
 }

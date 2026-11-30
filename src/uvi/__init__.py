@@ -12,37 +12,26 @@ documented in corpora/OVERVIEW.md, enabling seamless cross-corpus integration an
 
 from .UVI import UVI
 from .corpus_loader import CorpusLoader
-from .Presentation import Presentation
-from .CorpusMonitor import CorpusMonitor
+from .UnifiedIndexLoader import UnifiedIndexLoader, Frame, Reference
+from .UnifiedSearchEngine import UnifiedSearchEngine
 
 __version__ = "1.0.0"
 __author__ = "UVI Development Team"
 __description__ = "Unified Verb Index - Comprehensive linguistic corpora access"
 
 # Export main classes and subpackages
-__all__ = ['UVI', 'CorpusLoader', 'Presentation', 'CorpusMonitor', 'corpus_loader', 'parsers', 'utils']
+__all__ = [
+    'UVI', 'CorpusLoader',
+    'UnifiedIndexLoader', 'UnifiedSearchEngine', 'Frame', 'Reference',
+    'corpus_loader', 'parsers'
+]
 
 # Make subpackages accessible
 from . import corpus_loader
 from . import parsers
-from . import utils
-
-# Import parsers for backward compatibility
-from .parsers import (
-    VerbNetParser, FrameNetParser, PropBankParser, OntoNotesParser,
-    WordNetParser, BSOParser, SemNetParser, ReferenceParser, VNAPIParser
-)
 
 # Import corpus loader classes
-from .corpus_loader import (
-    CorpusCollectionAnalyzer, CorpusCollectionBuilder, CorpusCollectionValidator,
-    CorpusLoader as CorpusLoaderClass, CorpusParser
-)
-
-# Import utils classes
-from .utils import (
-    SchemaValidator, CrossReferenceManager, CorpusFileManager
-)
+from .corpus_loader import CorpusLoader
 
 # Package metadata
 SUPPORTED_CORPORA = [
