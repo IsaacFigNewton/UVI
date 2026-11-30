@@ -1,0 +1,280 @@
+{
+  "metadata": {
+    "description": "Ground-truth unified index following src/uvi/dataclasses/CorpusIndices.py specification",
+    "created": "2026-11-29",
+    "schema": "Reference + Frame dataclasses from CorpusIndices.py",
+    "notes": [
+      "Each frame has ONE entry per unique frame class/subclass combination",
+      "Multiple corpora can reference the same frame (listed in sources)",
+      "Each frame syntax variation gets its own FE sequence",
+      "All FE sequences MUST contain 'X' for the predicate",
+      "Frame elements are mapped to WordNet synsets where possible",
+      "Closed-class words (of, in, to, etc.) are kept as-is"
+    ]
+  },
+  "frames": {
+    "absorb#absorb.01": {
+      "sources": [
+        {
+          "corpus": "PROPBANK",
+          "id": "absorb.01",
+          "notes": "Frame class = filename (absorb), subclass = predicate lemma (absorb.01)"
+        },
+        {
+          "corpus": "VERBNET",
+          "id": "absorb-39.8",
+          "notes": "Frame class = VNCLASS ID (absorb-39.8), no subclass for this example"
+        }
+      ],
+      "valid_fe_sequences": [
+        [
+          "agent.n.01",
+          "X",
+          "liquid.n.01"
+        ],
+        [
+          "agent.n.01",
+          "X",
+          "liquid.n.01",
+          "into",
+          "sponge.n.01"
+        ],
+        [
+          "agent.n.01",
+          "X",
+          "liquid.n.01",
+          "from",
+          "source.n.01"
+        ],
+        [
+          "sponge.n.01",
+          "X",
+          "liquid.n.01"
+        ]
+      ],
+      "explanation": "PropBank absorb.01 has 4 argument structures (Arg0-Arg3 in various combinations). VerbNet absorb-39.8 covers the same semantic frame. Each unique syntax pattern gets one FE sequence."
+    },
+    "withdraw#withdraw-82-1": {
+      "sources": [
+        {
+          "corpus": "VERBNET",
+          "id": "withdraw-82#withdraw-82-1",
+          "notes": "Frame class = withdraw-82, subclass = withdraw-82-1"
+        }
+      ],
+      "valid_fe_sequences": [
+        [
+          "agent.n.01",
+          "X"
+        ],
+        [
+          "agent.n.01",
+          "X",
+          "of",
+          "source.n.01"
+        ]
+      ],
+      "explanation": "From CorpusIndices.py lines 34-44: withdraw-82-1 has 2 frames with different syntax patterns (NP V) and (NP V PP)"
+    },
+    "Abandonment": {
+      "sources": [
+        {
+          "corpus": "FRAMENET",
+          "id": "Abandonment",
+          "notes": "FrameNet frames have no subclass, only frame name"
+        }
+      ],
+      "valid_fe_sequences": [
+        [
+          "agent.n.01",
+          "X",
+          "theme.n.01"
+        ],
+        [
+          "agent.n.01",
+          "X",
+          "theme.n.01",
+          "place.n.01"
+        ],
+        [
+          "agent.n.01",
+          "X",
+          "theme.n.01",
+          "time.n.01"
+        ]
+      ],
+      "explanation": "FrameNet Abandonment frame has multiple lexical units (abandon, leave, etc.) with different syntactic realizations. Each gets one FE sequence."
+    },
+    "Soaking_up": {
+      "sources": [
+        {
+          "corpus": "FRAMENET",
+          "id": "Soaking_up"
+        }
+      ],
+      "valid_fe_sequences": [
+        [
+          "item.n.01",
+          "X",
+          "substance.n.01"
+        ],
+        [
+          "item.n.01",
+          "X",
+          "substance.n.01",
+          "place.n.01"
+        ]
+      ],
+      "explanation": "FrameNet frame related to absorption concept, with its own FE structure"
+    },
+    "conciliate#conciliate.01": {
+      "sources": [
+        {
+          "corpus": "PROPBANK",
+          "id": "conciliate.01"
+        }
+      ],
+      "valid_fe_sequences": [
+        [
+          "agent.n.01",
+          "X",
+          "entity.n.01"
+        ],
+        [
+          "agent.n.01",
+          "X",
+          "entity.n.01",
+          "with",
+          "instrument.n.01"
+        ]
+      ],
+      "explanation": "PropBank conciliate.01 with Arg0 (agent), Arg1 (entity becoming agreeable), and optional Arg2 (instrument)"
+    },
+    "run#run.02": {
+      "sources": [
+        {
+          "corpus": "PROPBANK",
+          "id": "run.02"
+        },
+        {
+          "corpus": "VERBNET",
+          "id": "run-51.3.2"
+        },
+        {
+          "corpus": "FRAMENET",
+          "id": "Self_motion"
+        }
+      ],
+      "valid_fe_sequences": [
+        [
+          "agent.n.01",
+          "X"
+        ],
+        [
+          "agent.n.01",
+          "X",
+          "to",
+          "goal.n.01"
+        ],
+        [
+          "agent.n.01",
+          "X",
+          "from",
+          "source.n.01"
+        ],
+        [
+          "agent.n.01",
+          "X",
+          "from",
+          "source.n.01",
+          "to",
+          "goal.n.01"
+        ]
+      ],
+      "explanation": "Example showing MULTIPLE corpus sources for the same semantic frame (motion/running). All three corpora reference this frame."
+    },
+    "give#give.01": {
+      "sources": [
+        {
+          "corpus": "PROPBANK",
+          "id": "give.01"
+        },
+        {
+          "corpus": "VERBNET",
+          "id": "give-13.1-1"
+        }
+      ],
+      "valid_fe_sequences": [
+        [
+          "agent.n.01",
+          "X",
+          "theme.n.01",
+          "to",
+          "recipient.n.01"
+        ],
+        [
+          "agent.n.01",
+          "X",
+          "recipient.n.01",
+          "theme.n.01"
+        ]
+      ],
+      "explanation": "Ditransitive with two alternations: 'give book to John' vs 'give John book'"
+    },
+    "eat#eat.01": {
+      "sources": [
+        {
+          "corpus": "PROPBANK",
+          "id": "eat.01"
+        },
+        {
+          "corpus": "VERBNET",
+          "id": "eat-39.1"
+        }
+      ],
+      "valid_fe_sequences": [
+        [
+          "agent.n.01",
+          "X"
+        ],
+        [
+          "agent.n.01",
+          "X",
+          "food.n.01"
+        ]
+      ],
+      "explanation": "Optionally transitive: 'John ate' vs 'John ate pizza'"
+    }
+  },
+  "index_structure_notes": {
+    "frame_id_format": {
+      "framenet": "frame_name (no subclass)",
+      "propbank": "file_name#predicate_lemma (e.g., absorb#absorb.01)",
+      "verbnet": "vnclass_id#vnsubclass_id (e.g., withdraw-82#withdraw-82-1) or just vnclass_id if no subclass"
+    },
+    "reference_id_format": {
+      "framenet": "frame name",
+      "propbank": "roleset id (e.g., absorb.01)",
+      "verbnet": "class#subclass or just class"
+    },
+    "fe_sequence_rules": {
+      "must_contain_X": "Every valid FE sequence MUST contain 'X' to mark the predicate position",
+      "one_per_syntax": "Each unique syntactic realization gets exactly ONE FE sequence",
+      "wordnet_mapping": "Frame elements map to WordNet synsets (agent.n.01, theme.n.01, etc.)",
+      "closed_class_preserved": "Prepositions and other closed-class words kept as-is (to, from, of, in, with, etc.)",
+      "predicate_position": "X can appear at different positions depending on syntax (usually after first NP)"
+    },
+    "multiple_sources_example": "run#run.02 shows PropBank, VerbNet, AND FrameNet all referencing the same semantic frame"
+  },
+  "statistics": {
+    "total_frames": 8,
+    "total_fe_sequences": 23,
+    "frames_with_multiple_sources": 3,
+    "average_sequences_per_frame": 2.875,
+    "corpus_coverage": {
+      "PROPBANK": 6,
+      "VERBNET": 5,
+      "FRAMENET": 3
+    }
+  }
+}

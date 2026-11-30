@@ -20,9 +20,16 @@ class Reference:
     id:     str
 
 
-class FE_Sequence:
+class Frame:
+    """
+    Multiple corpora can have an entry for the same frame/predicate
+    For an example, see corpora\\propbank\\frames\\absorb.xml and corpora\\verbnet\\absorb-39.8.xml
+    """
+    sources:            List[Reference]
+
     """
     A list of lists of WordNet synset names associated with the syntax of valid frame productions 
+    The frame's predicate is indicated using an X
     
     For example, take corpora\\verbnet\\withdraw-82.xml, subclass "withdraw-82-1", frame 1
     Note that the frame's DESCRIPTION lists "NP V" as the primary syntax with values:
@@ -39,12 +46,3 @@ class FE_Sequence:
         don't have synsets in WordNet)
     """
     valid_fe_sequences: List[List[str]]
-
-
-class Frame:
-    # multiple corpora can have an entry for the same frame/predicate
-    # for an example, see corpora\propbank\frames\absorb.xml and corpora\verbnet\absorb-39.8.xml
-    sources:            List[Reference]
-    # refers to list of lists of WordNet synset names associated with frame entities
-    #   the frame's predicate is also indicated using an X
-    valid_fe_sequences: List[FE_Sequence]
