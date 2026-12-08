@@ -1,9 +1,11 @@
 """
 Collapse mapped frame entity records into unique FrameEntity entries.
 
-Every frame entity is an argument slot: a common noun standing for an NP, which are the
-FrameEntity defaults (upos NOUN, xpos NN, phrase NP), so none of these are written.
-No morphological features are set, since no corpus label states any.
+Most frame entities are argument slots: a common noun standing for an NP, which are the
+FrameEntity defaults (upos NOUN, xpos NN, phrase NP), so none of these are written, and no
+morphological features are set, since no corpus label states any. Entities whose UD
+properties are known from elsewhere (WordNet's frame slots: %s is a VERB, Adjective an ADJP;
+see wordnet_frames.wordnet_ud_properties) get them through ud_properties.
 Entries are told apart by their id, base_synset + "+" + modifier_synset; corpus_labels lists
 every "<corpus>.<label>" that maps to them. Records that share an id but disagree on
 semantic_role or polarity are merged, and the disagreeing field is dropped:
@@ -19,7 +21,7 @@ write_frame_entities() saves them as corpora/frame_entities.json.
 """
 import json
 from pathlib import Path
-from typing import Dict, Iterable, List, Optional, Tuple, Union
+from typing import Any, Dict, Iterable, List, Mapping, Optional, Tuple, Union
 
 import pandas as pd
 
@@ -40,13 +42,19 @@ def _agreed(values: set, default):
     return next(iter(values)) if len(values) == 1 else default
 
 
-def build_frame_entities(fe_synsets: pd.DataFrame) -> List["frame_entity.FrameEntity"]:
+def build_frame_entities(fe_synsets: pd.DataFrame,
+                         ud_properties: Optional[Mapping[str, Mapping[str, Any]]] = None
+                         ) -> List["frame_entity.FrameEntity"]:
     """
     One FrameEntity per id, i.e. per distinct (base_synset, modifier_synset), among the records
     with at least a base or modifier synset, with the sorted labels behind it. semantic_role and
     polarity are kept only when every record of the id agrees on them (a missing role counts as
     a value); otherwise they fall back to the defaults (no role, "+"). Sorted by id.
+
+    ud_properties: {id: FrameEntity UD fields (upos, xpos, feats, phrase, ...)} for entities that
+    are not the default NOUN/NN/NP, e.g. wordnet_frames.wordnet_ud_properties().
     """
+    ud_properties = ud_properties or {}
     rows = fe_synsets[fe_synsets["base_synset"].notna() | fe_synsets["modifier_synset"].notna()]
     groups: Dict[Tuple, Dict[str, set]] = {}
     for row in rows[list(KEY_FIELDS) + ["semantic_role", "polarity", "label"]].itertuples(index=False):
@@ -58,8 +66,10 @@ def build_frame_entities(fe_synsets: pd.DataFrame) -> List["frame_entity.FrameEn
 
     entities = []
     for (base, modifier), group in groups.items():
+        entity_id = frame_entity.FrameEntity.make_id(base, modifier)
         entities.append(frame_entity.FrameEntity(
-            id=frame_entity.FrameEntity.make_id(base, modifier),
+            **ud_properties.get(entity_id, {}),
+            id=entity_id,
             base_synset=base, modifier_synset=modifier,
             semantic_role=_agreed(group["roles"], FRAME_ENTITY_DEFAULTS["semantic_role"]),
             polarity=_agreed(group["polarities"], FRAME_ENTITY_DEFAULTS["polarity"]),

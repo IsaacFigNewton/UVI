@@ -6,17 +6,11 @@
     "frame": [
       {
         "id": "entity.n.01",
-        "deprel": "nsubj",
-        "base_synset": "entity.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       }
     ]
@@ -28,17 +22,11 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       }
     ]
@@ -48,46 +36,11 @@
       "wordnet": "3"
     },
     "frame": [
+      "it",
+      "is",
       {
-        "lemma": "it",
-        "upos": "PRON",
-        "xpos": "PRP",
-        "feats": {
-          "Case": "Nom",
-          "Gender": "Neut",
-          "Number": "Sing",
-          "Person": "3",
-          "PronType": "Prs"
-        },
-        "deprel": "expl",
-        "phrase": null,
-        "expletive": true
-      },
-      {
-        "lemma": "be",
-        "upos": "AUX",
-        "xpos": "VBZ",
-        "feats": {
-          "Mood": "Ind",
-          "Number": "Sing",
-          "Person": "3",
-          "Tense": "Pres",
-          "VerbForm": "Fin"
-        },
-        "deprel": "aux",
-        "phrase": null
-      },
-      {
-        "upos": "VERB",
-        "xpos": "VBG",
-        "suffix": "ing",
-        "feats": {
-          "VerbForm": "Part",
-          "Tense": "Pres",
-          "Aspect": "Prog"
-        },
+        "id": "present_participle.n.01",
         "deprel": "root",
-        "phrase": null,
         "head": true
       }
     ]
@@ -99,41 +52,17 @@
     "frame": [
       {
         "id": "entity.n.01",
-        "deprel": "nsubj",
-        "base_synset": "entity.n.01"
+        "deprel": "nsubj"
       },
+      "is",
       {
-        "lemma": "be",
-        "upos": "AUX",
-        "xpos": "VBZ",
-        "feats": {
-          "Mood": "Ind",
-          "Number": "Sing",
-          "Person": "3",
-          "Tense": "Pres",
-          "VerbForm": "Fin"
-        },
-        "deprel": "aux",
-        "phrase": null
-      },
-      {
-        "upos": "VERB",
-        "xpos": "VBG",
-        "suffix": "ing",
-        "feats": {
-          "VerbForm": "Part",
-          "Tense": "Pres",
-          "Aspect": "Prog"
-        },
+        "id": "present_participle.n.01",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
-        "upos": null,
-        "xpos": null,
-        "deprel": "obl",
-        "phrase": "PP"
+        "id": "prepositional_phrase.n.01",
+        "deprel": "obl"
       }
     ]
   },
@@ -144,32 +73,20 @@
     "frame": [
       {
         "id": "entity.n.01",
-        "deprel": "nsubj",
-        "base_synset": "entity.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "entity.n.01",
-        "deprel": "obj",
-        "base_synset": "entity.n.01"
+        "deprel": "obj"
       },
       {
-        "upos": "ADJ",
-        "xpos": "JJ",
-        "feats": {
-          "Degree": "Pos"
-        },
-        "deprel": "xcomp",
-        "phrase": "ADJP"
+        "id": "adjective.n.01",
+        "deprel": "xcomp"
       }
     ]
   },
@@ -180,25 +97,19 @@
     "frame": [
       {
         "id": "entity.n.01",
-        "deprel": "nsubj",
-        "base_synset": "entity.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "entity.n.01",
-        "deprel": "obj",
-        "base_synset": "entity.n.01"
+        "deprel": "obj"
       },
       {
+        "id": "noun.n.01",
         "deprel": "xcomp"
       }
     ]
@@ -210,27 +121,16 @@
     "frame": [
       {
         "id": "entity.n.01",
-        "deprel": "nsubj",
-        "base_synset": "entity.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
-        "upos": "ADJ",
-        "xpos": "JJ",
-        "feats": {
-          "Degree": "Pos"
-        },
-        "deprel": "xcomp",
-        "phrase": "ADJP"
+        "id": "adjective.n.01",
+        "deprel": "xcomp"
       }
     ]
   },
@@ -241,20 +141,15 @@
     "frame": [
       {
         "id": "entity.n.01",
-        "deprel": "nsubj",
-        "base_synset": "entity.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
+        "id": "noun.n.01",
         "deprel": "xcomp"
       }
     ]
@@ -266,27 +161,16 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
-        "upos": "ADJ",
-        "xpos": "JJ",
-        "feats": {
-          "Degree": "Pos"
-        },
-        "deprel": "xcomp",
-        "phrase": "ADJP"
+        "id": "adjective.n.01",
+        "deprel": "xcomp"
       }
     ]
   },
@@ -297,23 +181,16 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "entity.n.01",
-        "deprel": "obj",
-        "base_synset": "entity.n.01"
+        "deprel": "obj"
       }
     ]
   },
@@ -324,23 +201,16 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "agent.n.01",
-        "deprel": "obj",
-        "base_synset": "agent.n.01"
+        "deprel": "obj"
       }
     ]
   },
@@ -351,23 +221,16 @@
     "frame": [
       {
         "id": "entity.n.01",
-        "deprel": "nsubj",
-        "base_synset": "entity.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "agent.n.01",
-        "deprel": "obj",
-        "base_synset": "agent.n.01"
+        "deprel": "obj"
       }
     ]
   },
@@ -378,23 +241,16 @@
     "frame": [
       {
         "id": "entity.n.01",
-        "deprel": "nsubj",
-        "base_synset": "entity.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "entity.n.01",
-        "deprel": "obj",
-        "base_synset": "entity.n.01"
+        "deprel": "obj"
       }
     ]
   },
@@ -405,30 +261,17 @@
     "frame": [
       {
         "id": "entity.n.01",
-        "deprel": "nsubj",
-        "base_synset": "entity.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
-      {
-        "lemma": "to",
-        "upos": "ADP",
-        "xpos": "IN",
-        "deprel": "case",
-        "phrase": null
-      },
+      "to",
       {
         "id": "agent.n.01",
-        "deprel": "obl",
-        "base_synset": "agent.n.01"
+        "deprel": "obl"
       }
     ]
   },
@@ -439,30 +282,17 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
-      {
-        "lemma": "on",
-        "upos": "ADP",
-        "xpos": "IN",
-        "deprel": "case",
-        "phrase": null
-      },
+      "on",
       {
         "id": "entity.n.01",
-        "deprel": "obl",
-        "base_synset": "entity.n.01"
+        "deprel": "obl"
       }
     ]
   },
@@ -473,28 +303,20 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "agent.n.01",
-        "deprel": "iobj",
-        "base_synset": "agent.n.01"
+        "deprel": "iobj"
       },
       {
         "id": "entity.n.01",
-        "deprel": "obj",
-        "base_synset": "entity.n.01"
+        "deprel": "obj"
       }
     ]
   },
@@ -505,35 +327,21 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "entity.n.01",
-        "deprel": "obj",
-        "base_synset": "entity.n.01"
+        "deprel": "obj"
       },
-      {
-        "lemma": "to",
-        "upos": "ADP",
-        "xpos": "IN",
-        "deprel": "case",
-        "phrase": null
-      },
+      "to",
       {
         "id": "agent.n.01",
-        "deprel": "obl",
-        "base_synset": "agent.n.01"
+        "deprel": "obl"
       }
     ]
   },
@@ -544,35 +352,21 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "entity.n.01",
-        "deprel": "obj",
-        "base_synset": "entity.n.01"
+        "deprel": "obj"
       },
-      {
-        "lemma": "from",
-        "upos": "ADP",
-        "xpos": "IN",
-        "deprel": "case",
-        "phrase": null
-      },
+      "from",
       {
         "id": "agent.n.01",
-        "deprel": "obl",
-        "base_synset": "agent.n.01"
+        "deprel": "obl"
       }
     ]
   },
@@ -583,35 +377,21 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "agent.n.01",
-        "deprel": "obj",
-        "base_synset": "agent.n.01"
+        "deprel": "obj"
       },
-      {
-        "lemma": "with",
-        "upos": "ADP",
-        "xpos": "IN",
-        "deprel": "case",
-        "phrase": null
-      },
+      "with",
       {
         "id": "entity.n.01",
-        "deprel": "obl",
-        "base_synset": "entity.n.01"
+        "deprel": "obl"
       }
     ]
   },
@@ -622,35 +402,21 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "agent.n.01",
-        "deprel": "obj",
-        "base_synset": "agent.n.01"
+        "deprel": "obj"
       },
-      {
-        "lemma": "of",
-        "upos": "ADP",
-        "xpos": "IN",
-        "deprel": "case",
-        "phrase": null
-      },
+      "of",
       {
         "id": "entity.n.01",
-        "deprel": "obl",
-        "base_synset": "entity.n.01"
+        "deprel": "obl"
       }
     ]
   },
@@ -661,35 +427,21 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "entity.n.01",
-        "deprel": "obj",
-        "base_synset": "entity.n.01"
+        "deprel": "obj"
       },
-      {
-        "lemma": "on",
-        "upos": "ADP",
-        "xpos": "IN",
-        "deprel": "case",
-        "phrase": null
-      },
+      "on",
       {
         "id": "agent.n.01",
-        "deprel": "obl",
-        "base_synset": "agent.n.01"
+        "deprel": "obl"
       }
     ]
   },
@@ -700,29 +452,20 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "agent.n.01",
-        "deprel": "obj",
-        "base_synset": "agent.n.01"
+        "deprel": "obj"
       },
       {
-        "upos": null,
-        "xpos": null,
-        "deprel": "obl",
-        "phrase": "PP"
+        "id": "prepositional_phrase.n.01",
+        "deprel": "obl"
       }
     ]
   },
@@ -733,29 +476,20 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "entity.n.01",
-        "deprel": "obj",
-        "base_synset": "entity.n.01"
+        "deprel": "obj"
       },
       {
-        "upos": null,
-        "xpos": null,
-        "deprel": "obl",
-        "phrase": "PP"
+        "id": "prepositional_phrase.n.01",
+        "deprel": "obl"
       }
     ]
   },
@@ -766,24 +500,16 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
-        "upos": null,
-        "xpos": null,
-        "deprel": "obl",
-        "phrase": "PP"
+        "id": "prepositional_phrase.n.01",
+        "deprel": "obl"
       }
     ]
   },
@@ -794,30 +520,16 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nmod:poss",
-        "base_synset": "agent.n.01"
+        "deprel": "nmod:poss"
       },
-      {
-        "lemma": "'s",
-        "upos": "PART",
-        "xpos": "POS",
-        "deprel": "case",
-        "phrase": null
-      },
+      "'s",
       {
         "id": "part.n.03+body.n.01",
-        "deprel": "nsubj",
-        "base_synset": "part.n.03",
-        "modifier_synset": "body.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       }
     ]
@@ -829,39 +541,21 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "agent.n.01",
-        "deprel": "obj",
-        "base_synset": "agent.n.01"
+        "deprel": "obj"
       },
+      "to",
       {
-        "lemma": "to",
-        "upos": "PART",
-        "xpos": "TO",
-        "deprel": "mark",
-        "phrase": null
-      },
-      {
-        "upos": "VERB",
-        "xpos": "VB",
-        "feats": {
-          "VerbForm": "Inf"
-        },
-        "deprel": "xcomp",
-        "phrase": null
+        "id": "infinitive.n.01",
+        "deprel": "xcomp"
       }
     ]
   },
@@ -872,32 +566,20 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "agent.n.01",
-        "deprel": "obj",
-        "base_synset": "agent.n.01"
+        "deprel": "obj"
       },
       {
-        "upos": "VERB",
-        "xpos": "VB",
-        "feats": {
-          "VerbForm": "Inf"
-        },
-        "deprel": "xcomp",
-        "phrase": null
+        "id": "infinitive.n.01",
+        "deprel": "xcomp"
       }
     ]
   },
@@ -908,34 +590,17 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
+      "that",
       {
-        "lemma": "that",
-        "upos": "SCONJ",
-        "xpos": "IN",
-        "deprel": "mark",
-        "phrase": null
-      },
-      {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
-        "deprel": "ccomp",
-        "phrase": "S"
+        "id": "clause.n.01",
+        "deprel": "ccomp"
       }
     ]
   },
@@ -946,30 +611,17 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
-      {
-        "lemma": "to",
-        "upos": "ADP",
-        "xpos": "IN",
-        "deprel": "case",
-        "phrase": null
-      },
+      "to",
       {
         "id": "agent.n.01",
-        "deprel": "obl",
-        "base_synset": "agent.n.01"
+        "deprel": "obl"
       }
     ]
   },
@@ -980,34 +632,17 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
+      "to",
       {
-        "lemma": "to",
-        "upos": "PART",
-        "xpos": "TO",
-        "deprel": "mark",
-        "phrase": null
-      },
-      {
-        "upos": "VERB",
-        "xpos": "VB",
-        "feats": {
-          "VerbForm": "Inf"
-        },
-        "deprel": "xcomp",
-        "phrase": null
+        "id": "infinitive.n.01",
+        "deprel": "xcomp"
       }
     ]
   },
@@ -1018,34 +653,17 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
+      "whether",
       {
-        "lemma": "whether",
-        "upos": "SCONJ",
-        "xpos": "IN",
-        "deprel": "mark",
-        "phrase": null
-      },
-      {
-        "upos": "VERB",
-        "xpos": "VB",
-        "feats": {
-          "VerbForm": "Inf"
-        },
-        "deprel": "ccomp",
-        "phrase": null
+        "id": "infinitive.n.01",
+        "deprel": "ccomp"
       }
     ]
   },
@@ -1056,45 +674,25 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "agent.n.01",
-        "deprel": "obj",
-        "base_synset": "agent.n.01"
+        "deprel": "obj"
       },
+      "into",
       {
-        "lemma": "into",
-        "upos": "ADP",
-        "xpos": "IN",
-        "deprel": "mark",
-        "phrase": null
-      },
-      {
-        "upos": "VERB",
-        "xpos": "VBG",
-        "suffix": "ing",
-        "feats": {
-          "VerbForm": "Ger"
-        },
-        "deprel": "advcl",
-        "phrase": null
+        "id": "gerund.n.01",
+        "deprel": "advcl"
       },
       {
         "id": "entity.n.01",
-        "deprel": "obj",
-        "base_synset": "entity.n.01"
+        "deprel": "obj"
       }
     ]
   },
@@ -1105,35 +703,21 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
         "id": "entity.n.01",
-        "deprel": "obj",
-        "base_synset": "entity.n.01"
+        "deprel": "obj"
       },
-      {
-        "lemma": "with",
-        "upos": "ADP",
-        "xpos": "IN",
-        "deprel": "case",
-        "phrase": null
-      },
+      "with",
       {
         "id": "entity.n.01",
-        "deprel": "obl",
-        "base_synset": "entity.n.01"
+        "deprel": "obl"
       }
     ]
   },
@@ -1144,27 +728,16 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
-        "upos": "VERB",
-        "xpos": "VB",
-        "feats": {
-          "VerbForm": "Inf"
-        },
-        "deprel": "xcomp",
-        "phrase": null
+        "id": "infinitive.n.01",
+        "deprel": "xcomp"
       }
     ]
   },
@@ -1175,28 +748,16 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
-        "upos": "VERB",
-        "xpos": "VBG",
-        "suffix": "ing",
-        "feats": {
-          "VerbForm": "Ger"
-        },
-        "deprel": "xcomp",
-        "phrase": null
+        "id": "gerund.n.01",
+        "deprel": "xcomp"
       }
     ]
   },
@@ -1205,46 +766,16 @@
       "wordnet": "34"
     },
     "frame": [
+      "it",
       {
-        "lemma": "it",
-        "upos": "PRON",
-        "xpos": "PRP",
-        "feats": {
-          "Case": "Nom",
-          "Gender": "Neut",
-          "Number": "Sing",
-          "Person": "3",
-          "PronType": "Prs"
-        },
-        "deprel": "expl",
-        "phrase": null,
-        "expletive": true
-      },
-      {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
+      "that",
       {
-        "lemma": "that",
-        "upos": "SCONJ",
-        "xpos": "IN",
-        "deprel": "mark",
-        "phrase": null
-      },
-      {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
-        "deprel": "csubj",
-        "phrase": "S"
+        "id": "clause.n.01",
+        "deprel": "csubj"
       }
     ]
   },
@@ -1255,27 +786,16 @@
     "frame": [
       {
         "id": "entity.n.01",
-        "deprel": "nsubj",
-        "base_synset": "entity.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
       {
-        "upos": "VERB",
-        "xpos": "VB",
-        "feats": {
-          "VerbForm": "Inf"
-        },
-        "deprel": "xcomp",
-        "phrase": null
+        "id": "infinitive.n.01",
+        "deprel": "xcomp"
       }
     ]
   },
@@ -1286,30 +806,17 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
-      {
-        "lemma": "at",
-        "upos": "ADP",
-        "xpos": "IN",
-        "deprel": "case",
-        "phrase": null
-      },
+      "at",
       {
         "id": "entity.n.01",
-        "deprel": "obl",
-        "base_synset": "entity.n.01"
+        "deprel": "obl"
       }
     ]
   },
@@ -1320,30 +827,17 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
-      {
-        "lemma": "for",
-        "upos": "ADP",
-        "xpos": "IN",
-        "deprel": "case",
-        "phrase": null
-      },
+      "for",
       {
         "id": "entity.n.01",
-        "deprel": "obl",
-        "base_synset": "entity.n.01"
+        "deprel": "obl"
       }
     ]
   },
@@ -1354,30 +848,17 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
-      {
-        "lemma": "on",
-        "upos": "ADP",
-        "xpos": "IN",
-        "deprel": "case",
-        "phrase": null
-      },
+      "on",
       {
         "id": "agent.n.01",
-        "deprel": "obl",
-        "base_synset": "agent.n.01"
+        "deprel": "obl"
       }
     ]
   },
@@ -1388,37 +869,18 @@
     "frame": [
       {
         "id": "agent.n.01",
-        "deprel": "nsubj",
-        "base_synset": "agent.n.01"
+        "deprel": "nsubj"
       },
       {
-        "upos": "VERB",
-        "xpos": null,
-        "feats": {
-          "VerbForm": "Fin"
-        },
+        "id": "verb.n.02",
         "deprel": "root",
-        "phrase": null,
         "head": true
       },
-      {
-        "lemma": "out",
-        "upos": "ADP",
-        "xpos": "IN",
-        "deprel": "case",
-        "phrase": null
-      },
-      {
-        "lemma": "of",
-        "upos": "ADP",
-        "xpos": "IN",
-        "deprel": "fixed",
-        "phrase": null
-      },
+      "out",
+      "of",
       {
         "id": "agent.n.01",
-        "deprel": "obl",
-        "base_synset": "agent.n.01"
+        "deprel": "obl"
       }
     ]
   }

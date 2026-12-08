@@ -276,6 +276,19 @@
     ]
   },
   {
+    "id": "adjective.n.01",
+    "upos": "ADJ",
+    "xpos": "JJ",
+    "feats": {
+      "Degree": "Pos"
+    },
+    "phrase": "ADJP",
+    "base_synset": "adjective.n.01",
+    "corpus_labels": [
+      "wordnet.adjective"
+    ]
+  },
+  {
     "id": "administrator.n.01",
     "base_synset": "administrator.n.01",
     "corpus_labels": [
@@ -1416,6 +1429,19 @@
     "modifier_synset": "mention.n.01",
     "corpus_labels": [
       "framenet.Reference_category"
+    ]
+  },
+  {
+    "id": "clause.n.01",
+    "upos": "VERB",
+    "xpos": null,
+    "feats": {
+      "VerbForm": "Fin"
+    },
+    "phrase": "S",
+    "base_synset": "clause.n.01",
+    "corpus_labels": [
+      "wordnet.clause"
     ]
   },
   {
@@ -3719,6 +3745,21 @@
     ]
   },
   {
+    "id": "gerund.n.01",
+    "upos": "VERB",
+    "xpos": "VBG",
+    "suffix": "ing",
+    "feats": {
+      "VerbForm": "Ger"
+    },
+    "phrase": null,
+    "base_synset": "gerund.n.01",
+    "corpus_labels": [
+      "wordnet.v_ing",
+      "wordnet.verb_ing"
+    ]
+  },
+  {
     "id": "gift.n.01",
     "base_synset": "gift.n.01",
     "corpus_labels": [
@@ -4024,6 +4065,19 @@
     "base_synset": "inference.n.01",
     "corpus_labels": [
       "framenet.Inference"
+    ]
+  },
+  {
+    "id": "infinitive.n.01",
+    "upos": "VERB",
+    "xpos": "VB",
+    "feats": {
+      "VerbForm": "Inf"
+    },
+    "phrase": null,
+    "base_synset": "infinitive.n.01",
+    "corpus_labels": [
+      "wordnet.infinitive"
     ]
   },
   {
@@ -5291,6 +5345,13 @@
     ]
   },
   {
+    "id": "noun.n.01",
+    "base_synset": "noun.n.01",
+    "corpus_labels": [
+      "wordnet.noun"
+    ]
+  },
+  {
     "id": "number.n.01",
     "base_synset": "number.n.01",
     "corpus_labels": [
@@ -6206,6 +6267,32 @@
       "propbank.prd",
       "propbank.predicate",
       "verbnet.Predicate"
+    ]
+  },
+  {
+    "id": "prepositional_phrase.n.01",
+    "upos": null,
+    "xpos": null,
+    "phrase": "PP",
+    "base_synset": "prepositional_phrase.n.01",
+    "corpus_labels": [
+      "wordnet.pp"
+    ]
+  },
+  {
+    "id": "present_participle.n.01",
+    "upos": "VERB",
+    "xpos": "VBG",
+    "suffix": "ing",
+    "feats": {
+      "VerbForm": "Part",
+      "Tense": "Pres",
+      "Aspect": "Prog"
+    },
+    "phrase": null,
+    "base_synset": "present_participle.n.01",
+    "corpus_labels": [
+      "wordnet.frame_verb_ing"
     ]
   },
   {
@@ -8698,6 +8785,19 @@
       "framenet.Locale",
       "framenet.Locus",
       "framenet.Venue"
+    ]
+  },
+  {
+    "id": "verb.n.02",
+    "upos": "VERB",
+    "xpos": null,
+    "feats": {
+      "VerbForm": "Fin"
+    },
+    "phrase": null,
+    "base_synset": "verb.n.02",
+    "corpus_labels": [
+      "wordnet.frame_verb"
     ]
   },
   {
