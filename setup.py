@@ -57,6 +57,8 @@ PYTHON_REQUIRES = ">=3.8"
 INSTALL_REQUIRES = [
     # WordNet verb frames (uvi.wordnet); WordNet data: python -m nltk.downloader wordnet
     "nltk>=3.8",
+    # Frame entity tables (uvi.frame_entities)
+    "pandas>=1.3",
 ]
 
 # Optional dependencies for enhanced features
