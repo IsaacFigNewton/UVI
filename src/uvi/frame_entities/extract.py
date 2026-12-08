@@ -20,12 +20,14 @@ from typing import Iterator, Optional, Tuple, Union
 
 import pandas as pd
 
+from .constants import CORPUS_NAMES, DEFAULT_POLARITY
+
 PathLike = Union[str, Path]
 
 FN_NS = {"fn": "http://framenet.icsi.berkeley.edu"}
 
 
-CORPORA = ("verbnet", "framenet", "propbank", "wordnet")
+CORPORA = CORPUS_NAMES
 
 
 @dataclass(frozen=True)
@@ -34,7 +36,7 @@ class FrameEntityRecord:
     fe: str
     source: str
     label: str          # "<corpus>.<label>", e.g. "verbnet.Agent"
-    polarity: str = "+"
+    polarity: str = DEFAULT_POLARITY
 
 
 def corpus_label(corpus: str, label: str) -> str:
@@ -50,8 +52,8 @@ def split_label(label: str) -> Tuple[Optional[str], str]:
     return None, label
 
 
-def _record(corpus, frame, fe, source, label, polarity="+") -> FrameEntityRecord:
-    return FrameEntityRecord(frame, fe, source, corpus_label(corpus, label), polarity or "+")
+def _record(corpus, frame, fe, source, label, polarity=DEFAULT_POLARITY) -> FrameEntityRecord:
+    return FrameEntityRecord(frame, fe, source, corpus_label(corpus, label), polarity or DEFAULT_POLARITY)
 
 
 def verbnet_records(verbnet_dir: PathLike) -> Iterator[FrameEntityRecord]:

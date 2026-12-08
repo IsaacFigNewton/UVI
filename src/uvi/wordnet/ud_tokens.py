@@ -8,9 +8,18 @@ from typing import Any, Dict, Optional
 
 
 def ud(upos: Optional[str], xpos: Optional[str] = None, feats: Optional[Dict[str, str]] = None,
-       suffix: Optional[str] = None, lemma: Optional[str] = None, **extra: Any) -> Dict[str, Any]:
-    """One frame entity as a UD-style token: UPOS/XPOS tags, FEATS, plus extras."""
-    return {"lemma": lemma, "upos": upos, "xpos": xpos, "feats": feats or {}, "suffix": suffix, **extra}
+       suffix: Optional[str] = None, lemma: Optional[str] = None, phrase: Optional[str] = None,
+       **extra: Any) -> Dict[str, Any]:
+    """
+    One frame entity as a UD-style token: UPOS/XPOS tags, plus FEATS when given, plus extras.
+
+    upos, xpos and phrase are always set (null if not given), since FrameEntity's
+    defaults (NOUN, NN, NP) would otherwise fill them in.
+    """
+    token = {"lemma": lemma, "upos": upos, "xpos": xpos, "suffix": suffix, "phrase": phrase}
+    if feats:
+        token["feats"] = feats
+    return {**token, **extra}
 
 
 def _adp(word: str) -> Dict[str, Any]:
@@ -25,9 +34,9 @@ INFINITIVE_TO = ud("PART", "TO", lemma="to")
 # nothing about proto-roles, so semantic_role is left unset.
 UD_TOKENS: Dict[str, Dict[str, Any]] = {
     # argument slots
-    "something":      ud("NOUN", "NN", {"Number": "Sing"}, phrase="NP", base_synset="entity.n.01"),
-    "somebody":       ud("NOUN", "NN", {"Number": "Sing"}, phrase="NP", base_synset="agent.n.01"),
-    "(body part)":    ud("NOUN", "NN", {"Number": "Sing"}, phrase="NP", base_synset="part.n.03",
+    "something":      ud("NOUN", "NN", phrase="NP", base_synset="entity.n.01"),
+    "somebody":       ud("NOUN", "NN", phrase="NP", base_synset="agent.n.01"),
+    "(body part)":    ud("NOUN", "NN", phrase="NP", base_synset="part.n.03",
                          modifier_synset="body.n.01"),
     "noun":           ud("NOUN", "NN", phrase="NP"),
     "adjective":      ud("ADJ", "JJ", {"Degree": "Pos"}, phrase="ADJP"),

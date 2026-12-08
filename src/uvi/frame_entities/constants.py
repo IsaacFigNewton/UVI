@@ -15,8 +15,11 @@ Conventions, kept consistent with the rest of the mapping:
 - Past participles get a generic base (entity.n.01, or person.n.01 for sentient FEs)
   and the verb as modifier, as agent nouns do with agent.n.01.
 - Cotheme mirrors Theme (subject.n.01, PATIENT), which is how Co-Theme already maps.
+
+Also holds the values FrameEntity assumes when a field is absent (FRAME_ENTITY_DEFAULTS)
+and the corpora a "<corpus>.<label>" key can name (CORPUS_NAMES).
 """
-from typing import Dict, NamedTuple, Optional
+from typing import Any, Dict, NamedTuple, Optional
 
 from .tables import AGENT, PATIENT
 
@@ -94,4 +97,38 @@ LABEL_REPLACEMENTS: Dict[str, Replacement] = {
     "elongated":                Replacement("object.n.01", "elongate.s.02"),        # long and slender
     "nonrigid":                 Replacement("object.n.01", "flexible.a.02"),        # able to bend
     "pointy":                   Replacement("object.n.01", "pointed.a.01"),
+}
+
+
+# Corpora a corpus label can name: labels are "<corpus>.<label>", e.g. "verbnet.Agent"
+CORPUS_NAMES = ("verbnet", "framenet", "propbank", "wordnet")
+
+# What a frame entity is assumed to be when the source says nothing more: a common noun
+# (UPOS NOUN, Penn NN) standing for a noun phrase, described positively by its labels.
+DEFAULT_UPOS = "NOUN"
+DEFAULT_XPOS = "NN"
+DEFAULT_PHRASE = "NP"
+DEFAULT_POLARITY = "+"
+
+# Joins base_synset and modifier_synset in a frame entity's id: "part.n.03+body.n.01"
+ID_DELIMITER = "+"
+
+# Every FrameEntity field's default. FrameEntity.to_dict() writes a field only when its
+# value differs from this, and from_dict() fills in absent fields from it.
+FRAME_ENTITY_DEFAULTS: Dict[str, Any] = {
+    "id": None,                # derived from the synsets; see FrameEntity.make_id
+    "lemma": None,
+    "upos": DEFAULT_UPOS,
+    "xpos": DEFAULT_XPOS,
+    "suffix": None,
+    "feats": None,             # only features the source states; never assumed
+    "deprel": None,
+    "phrase": DEFAULT_PHRASE,
+    "base_synset": None,
+    "modifier_synset": None,
+    "semantic_role": None,
+    "corpus_labels": None,
+    "polarity": DEFAULT_POLARITY,
+    "head": False,
+    "expletive": False,
 }

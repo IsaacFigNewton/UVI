@@ -1,0 +1,8849 @@
+[
+  {
+    "id": "abstraction.n.01",
+    "base_synset": "abstraction.n.01",
+    "corpus_labels": [
+      "verbnet.abstract"
+    ]
+  },
+  {
+    "id": "abuser.n.01",
+    "base_synset": "abuser.n.01",
+    "corpus_labels": [
+      "framenet.Abuser"
+    ]
+  },
+  {
+    "id": "accessory.n.01",
+    "base_synset": "accessory.n.01",
+    "corpus_labels": [
+      "framenet.Accessory",
+      "framenet.Accoutrement"
+    ]
+  },
+  {
+    "id": "accountant.n.01+resource.n.01",
+    "base_synset": "accountant.n.01",
+    "modifier_synset": "resource.n.01",
+    "corpus_labels": [
+      "framenet.Resource_controller"
+    ]
+  },
+  {
+    "id": "accuracy.n.01",
+    "base_synset": "accuracy.n.01",
+    "corpus_labels": [
+      "framenet.Accuracy"
+    ]
+  },
+  {
+    "id": "accused.n.01",
+    "base_synset": "accused.n.01",
+    "corpus_labels": [
+      "framenet.Accused"
+    ]
+  },
+  {
+    "id": "act.n.01",
+    "base_synset": "act.n.01",
+    "corpus_labels": [
+      "framenet.Act"
+    ]
+  },
+  {
+    "id": "act.n.01+communicative.a.01",
+    "base_synset": "act.n.01",
+    "modifier_synset": "communicative.a.01",
+    "corpus_labels": [
+      "framenet.Communicative_act"
+    ]
+  },
+  {
+    "id": "act.n.01+controlling.s.01",
+    "base_synset": "act.n.01",
+    "modifier_synset": "controlling.s.01",
+    "corpus_labels": [
+      "framenet.Controlling_act"
+    ]
+  },
+  {
+    "id": "act.n.01+endanger.v.01",
+    "base_synset": "act.n.01",
+    "modifier_synset": "endanger.v.01",
+    "corpus_labels": [
+      "framenet.Endangering_act"
+    ]
+  },
+  {
+    "id": "act.n.01+invasion.n.01",
+    "base_synset": "act.n.01",
+    "modifier_synset": "invasion.n.01",
+    "corpus_labels": [
+      "framenet.Invasion_act"
+    ]
+  },
+  {
+    "id": "act.n.01+preparatory.s.01",
+    "base_synset": "act.n.01",
+    "modifier_synset": "preparatory.s.01",
+    "corpus_labels": [
+      "framenet.Preparatory_act"
+    ]
+  },
+  {
+    "id": "act.n.02",
+    "base_synset": "act.n.02",
+    "corpus_labels": [
+      "framenet.Human_act"
+    ]
+  },
+  {
+    "id": "action.n.01",
+    "base_synset": "action.n.01",
+    "corpus_labels": [
+      "framenet.Action"
+    ]
+  },
+  {
+    "id": "action.n.01+attendant.s.02",
+    "base_synset": "action.n.01",
+    "modifier_synset": "attendant.s.02",
+    "corpus_labels": [
+      "framenet.Resultant_action"
+    ]
+  },
+  {
+    "id": "action.n.01+bad.a.01",
+    "base_synset": "action.n.01",
+    "modifier_synset": "bad.a.01",
+    "corpus_labels": [
+      "framenet.Bad_action"
+    ]
+  },
+  {
+    "id": "action.n.01+desirable.a.01",
+    "base_synset": "action.n.01",
+    "modifier_synset": "desirable.a.01",
+    "corpus_labels": [
+      "framenet.Desirable_action"
+    ]
+  },
+  {
+    "id": "action.n.01+enable.v.01",
+    "base_synset": "action.n.01",
+    "modifier_synset": "enable.v.01",
+    "corpus_labels": [
+      "framenet.Enabled_action"
+    ]
+  },
+  {
+    "id": "action.n.01+profit.v.01",
+    "base_synset": "action.n.01",
+    "modifier_synset": "profit.v.01",
+    "corpus_labels": [
+      "framenet.Benefiting_action"
+    ]
+  },
+  {
+    "id": "action.n.01+propose.v.01",
+    "base_synset": "action.n.01",
+    "modifier_synset": "propose.v.01",
+    "corpus_labels": [
+      "framenet.Proposed_action"
+    ]
+  },
+  {
+    "id": "action.n.01+response.n.01",
+    "base_synset": "action.n.01",
+    "modifier_synset": "response.n.01",
+    "corpus_labels": [
+      "framenet.Response_action"
+    ]
+  },
+  {
+    "id": "action.n.01+result.v.01",
+    "base_synset": "action.n.01",
+    "modifier_synset": "result.v.01",
+    "corpus_labels": [
+      "framenet.Resulting_action"
+    ]
+  },
+  {
+    "id": "action.n.01+service.n.01",
+    "base_synset": "action.n.01",
+    "modifier_synset": "service.n.01",
+    "corpus_labels": [
+      "framenet.Service_action"
+    ]
+  },
+  {
+    "id": "activity.n.01",
+    "base_synset": "activity.n.01",
+    "corpus_labels": [
+      "framenet.Activity"
+    ]
+  },
+  {
+    "id": "activity.n.01+comparison.n.01",
+    "base_synset": "activity.n.01",
+    "modifier_synset": "comparison.n.01",
+    "corpus_labels": [
+      "framenet.Comparison_activity"
+    ]
+  },
+  {
+    "id": "activity.n.01+desirable.a.01",
+    "base_synset": "activity.n.01",
+    "modifier_synset": "desirable.a.01",
+    "corpus_labels": [
+      "framenet.Desirable"
+    ]
+  },
+  {
+    "id": "activity.n.01+illicit.a.01",
+    "base_synset": "activity.n.01",
+    "modifier_synset": "illicit.a.01",
+    "corpus_labels": [
+      "framenet.Illicit_activity"
+    ]
+  },
+  {
+    "id": "activity.n.01+outstanding.s.02",
+    "base_synset": "activity.n.01",
+    "modifier_synset": "outstanding.s.02",
+    "corpus_labels": [
+      "framenet.Salient_activity"
+    ]
+  },
+  {
+    "id": "actor.n.01",
+    "base_synset": "actor.n.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Actor",
+      "propbank.actor"
+    ]
+  },
+  {
+    "id": "actor.n.01+antagonistic.s.01",
+    "base_synset": "actor.n.01",
+    "modifier_synset": "antagonistic.s.01",
+    "corpus_labels": [
+      "framenet.Counter_actor"
+    ]
+  },
+  {
+    "id": "actor.n.01+social.a.01",
+    "base_synset": "actor.n.01",
+    "modifier_synset": "social.a.01",
+    "corpus_labels": [
+      "framenet.Social_actor"
+    ]
+  },
+  {
+    "id": "acuteness.n.02",
+    "base_synset": "acuteness.n.02",
+    "corpus_labels": [
+      "framenet.Sharpness"
+    ]
+  },
+  {
+    "id": "addict.n.01",
+    "base_synset": "addict.n.01",
+    "corpus_labels": [
+      "framenet.Addict"
+    ]
+  },
+  {
+    "id": "address.n.01",
+    "base_synset": "address.n.01",
+    "corpus_labels": [
+      "framenet.Address"
+    ]
+  },
+  {
+    "id": "addressee.n.01",
+    "base_synset": "addressee.n.01",
+    "corpus_labels": [
+      "framenet.Addressee"
+    ]
+  },
+  {
+    "id": "adequacy.n.01",
+    "base_synset": "adequacy.n.01",
+    "corpus_labels": [
+      "framenet.Adequacy"
+    ]
+  },
+  {
+    "id": "administrator.n.01",
+    "base_synset": "administrator.n.01",
+    "corpus_labels": [
+      "framenet.Decision_maker"
+    ]
+  },
+  {
+    "id": "adversity.n.01",
+    "base_synset": "adversity.n.01",
+    "corpus_labels": [
+      "framenet.Adversity"
+    ]
+  },
+  {
+    "id": "affected_role.n.01",
+    "base_synset": "affected_role.n.01",
+    "semantic_role": "affected_role.n.01",
+    "corpus_labels": [
+      "framenet.Patient",
+      "propbank.Co-Patient",
+      "propbank.Patient",
+      "propbank.co-patient",
+      "propbank.patient",
+      "propbank.ppt",
+      "verbnet.Co-Patient",
+      "verbnet.Patient"
+    ]
+  },
+  {
+    "id": "affected_role.n.01+whole.a.01",
+    "base_synset": "affected_role.n.01",
+    "modifier_synset": "whole.a.01",
+    "corpus_labels": [
+      "framenet.Whole_patient"
+    ]
+  },
+  {
+    "id": "affliction.n.01",
+    "base_synset": "affliction.n.01",
+    "corpus_labels": [
+      "framenet.Affliction"
+    ]
+  },
+  {
+    "id": "age.n.01",
+    "base_synset": "age.n.01",
+    "corpus_labels": [
+      "framenet.Age"
+    ]
+  },
+  {
+    "id": "agency.n.01",
+    "base_synset": "agency.n.01",
+    "corpus_labels": [
+      "framenet.Agency"
+    ]
+  },
+  {
+    "id": "agent.n.01",
+    "base_synset": "agent.n.01",
+    "corpus_labels": [
+      "wordnet.somebody"
+    ]
+  },
+  {
+    "id": "agent.n.01+affect.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "affect.v.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "verbnet.Affector"
+    ]
+  },
+  {
+    "id": "agent.n.01+capitulate.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "capitulate.v.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Capitulator"
+    ]
+  },
+  {
+    "id": "agent.n.01+compel.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "compel.v.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Compeller",
+      "framenet.Obligator"
+    ]
+  },
+  {
+    "id": "agent.n.01+consume.v.02",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "consume.v.02",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Ingestor"
+    ]
+  },
+  {
+    "id": "agent.n.01+deform.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "deform.v.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Deformer"
+    ]
+  },
+  {
+    "id": "agent.n.01+dry.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "dry.v.01",
+    "semantic_role": "affected_role.n.01",
+    "corpus_labels": [
+      "framenet.Dryee"
+    ]
+  },
+  {
+    "id": "agent.n.01+excrete.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "excrete.v.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Excreter"
+    ]
+  },
+  {
+    "id": "agent.n.01+exert.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "exert.v.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Exerter"
+    ]
+  },
+  {
+    "id": "agent.n.01+experience.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "experience.v.01",
+    "semantic_role": "affected_role.n.01",
+    "corpus_labels": [
+      "framenet.Experiencer",
+      "propbank.Experiencer",
+      "propbank.experiencer",
+      "verbnet.Experiencer"
+    ]
+  },
+  {
+    "id": "agent.n.01+express.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "express.v.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Expressor"
+    ]
+  },
+  {
+    "id": "agent.n.01+hedge.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "hedge.v.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Evader"
+    ]
+  },
+  {
+    "id": "agent.n.01+impact.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "impact.v.01",
+    "corpus_labels": [
+      "framenet.Impactee",
+      "framenet.Impactor",
+      "framenet.Impactors"
+    ]
+  },
+  {
+    "id": "agent.n.01+kindle.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "kindle.v.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Kindler"
+    ]
+  },
+  {
+    "id": "agent.n.01+know.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "know.v.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Cognizer",
+      "framenet.Cognizer_1",
+      "framenet.Cognizer_2",
+      "framenet.Cognizers"
+    ]
+  },
+  {
+    "id": "agent.n.01+measure.v.04",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "measure.v.04",
+    "semantic_role": "affected_role.n.01",
+    "corpus_labels": [
+      "framenet.Evaluee"
+    ]
+  },
+  {
+    "id": "agent.n.01+restrict.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "restrict.v.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Restrictor"
+    ]
+  },
+  {
+    "id": "agent.n.01+submit.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "submit.v.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Submittor"
+    ]
+  },
+  {
+    "id": "agent.n.01+waive.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "waive.v.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Forgoer"
+    ]
+  },
+  {
+    "id": "agent.n.01+wield.v.01",
+    "base_synset": "agent.n.01",
+    "modifier_synset": "wield.v.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Wielder"
+    ]
+  },
+  {
+    "id": "agentive_role.n.01",
+    "base_synset": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Agent",
+      "framenet.Cognizer_agent",
+      "propbank.Agent",
+      "propbank.Co-Agent",
+      "propbank.agent",
+      "propbank.co-agent",
+      "propbank.pag",
+      "verbnet.Agent",
+      "verbnet.Co-Agent"
+    ]
+  },
+  {
+    "id": "agentive_role.n.01+change.n.01",
+    "base_synset": "agentive_role.n.01",
+    "modifier_synset": "change.n.01",
+    "corpus_labels": [
+      "framenet.Change_agent"
+    ]
+  },
+  {
+    "id": "agreement.n.01",
+    "base_synset": "agreement.n.01",
+    "corpus_labels": [
+      "framenet.Agreement"
+    ]
+  },
+  {
+    "id": "agriculturist.n.01",
+    "base_synset": "agriculturist.n.01",
+    "corpus_labels": [
+      "framenet.Agriculturist",
+      "framenet.Grower"
+    ]
+  },
+  {
+    "id": "ailment.n.01",
+    "base_synset": "ailment.n.01",
+    "corpus_labels": [
+      "framenet.Ailment",
+      "framenet.Complaint"
+    ]
+  },
+  {
+    "id": "air.n.01",
+    "base_synset": "air.n.01",
+    "corpus_labels": [
+      "framenet.Air"
+    ]
+  },
+  {
+    "id": "alcohol.n.01",
+    "base_synset": "alcohol.n.01",
+    "corpus_labels": [
+      "framenet.Intoxicant"
+    ]
+  },
+  {
+    "id": "alliance.n.01",
+    "base_synset": "alliance.n.01",
+    "corpus_labels": [
+      "framenet.Alliance"
+    ]
+  },
+  {
+    "id": "ammunition.n.01",
+    "base_synset": "ammunition.n.01",
+    "corpus_labels": [
+      "framenet.Ammunition"
+    ]
+  },
+  {
+    "id": "anchor.n.01",
+    "base_synset": "anchor.n.01",
+    "corpus_labels": [
+      "framenet.Anchor"
+    ]
+  },
+  {
+    "id": "angle.n.01",
+    "base_synset": "angle.n.01",
+    "corpus_labels": [
+      "framenet.Angle"
+    ]
+  },
+  {
+    "id": "animal.n.01",
+    "base_synset": "animal.n.01",
+    "corpus_labels": [
+      "framenet.Animal",
+      "framenet.Animate_being",
+      "verbnet.animal"
+    ]
+  },
+  {
+    "id": "apparatus.n.01",
+    "base_synset": "apparatus.n.01",
+    "corpus_labels": [
+      "framenet.Apparatus"
+    ]
+  },
+  {
+    "id": "appraisal.n.01",
+    "base_synset": "appraisal.n.01",
+    "corpus_labels": [
+      "framenet.Appraisal"
+    ]
+  },
+  {
+    "id": "appraisal.n.02",
+    "base_synset": "appraisal.n.02",
+    "corpus_labels": [
+      "framenet.Estimation"
+    ]
+  },
+  {
+    "id": "area.n.01",
+    "base_synset": "area.n.01",
+    "corpus_labels": [
+      "framenet.Area"
+    ]
+  },
+  {
+    "id": "area.n.01+bounded.s.01",
+    "base_synset": "area.n.01",
+    "modifier_synset": "bounded.s.01",
+    "corpus_labels": [
+      "framenet.Bounded_area"
+    ]
+  },
+  {
+    "id": "area.n.01+exporting.n.01",
+    "base_synset": "area.n.01",
+    "modifier_synset": "exporting.n.01",
+    "corpus_labels": [
+      "framenet.Exporting_area"
+    ]
+  },
+  {
+    "id": "area.n.01+goal.n.01",
+    "base_synset": "area.n.01",
+    "modifier_synset": "goal.n.01",
+    "corpus_labels": [
+      "framenet.Goal_area"
+    ]
+  },
+  {
+    "id": "area.n.01+importing.n.01",
+    "base_synset": "area.n.01",
+    "modifier_synset": "importing.n.01",
+    "corpus_labels": [
+      "framenet.Importing_area"
+    ]
+  },
+  {
+    "id": "area.n.01+new.a.01",
+    "base_synset": "area.n.01",
+    "modifier_synset": "new.a.01",
+    "corpus_labels": [
+      "framenet.New_area"
+    ]
+  },
+  {
+    "id": "armor.n.01",
+    "base_synset": "armor.n.01",
+    "corpus_labels": [
+      "framenet.Armor"
+    ]
+  },
+  {
+    "id": "artifact.n.01",
+    "base_synset": "artifact.n.01",
+    "corpus_labels": [
+      "framenet.Artifact"
+    ]
+  },
+  {
+    "id": "artist.n.01",
+    "base_synset": "artist.n.01",
+    "corpus_labels": [
+      "framenet.Artist"
+    ]
+  },
+  {
+    "id": "artwork.n.01",
+    "base_synset": "artwork.n.01",
+    "corpus_labels": [
+      "framenet.Artwork"
+    ]
+  },
+  {
+    "id": "assertion.n.01+chief.s.01",
+    "base_synset": "assertion.n.01",
+    "modifier_synset": "chief.s.01",
+    "corpus_labels": [
+      "framenet.Main_assertion"
+    ]
+  },
+  {
+    "id": "asset.n.01",
+    "base_synset": "asset.n.01",
+    "corpus_labels": [
+      "framenet.Asset",
+      "propbank.Asset",
+      "propbank.asset",
+      "verbnet.Asset"
+    ]
+  },
+  {
+    "id": "assets.n.01",
+    "base_synset": "assets.n.01",
+    "corpus_labels": [
+      "framenet.Assets"
+    ]
+  },
+  {
+    "id": "assistant.n.01",
+    "base_synset": "assistant.n.01",
+    "corpus_labels": [
+      "framenet.Helper"
+    ]
+  },
+  {
+    "id": "attachment.n.01",
+    "base_synset": "attachment.n.01",
+    "corpus_labels": [
+      "framenet.Attachment"
+    ]
+  },
+  {
+    "id": "attack.n.01",
+    "base_synset": "attack.n.01",
+    "corpus_labels": [
+      "framenet.Attack"
+    ]
+  },
+  {
+    "id": "attacker.n.01",
+    "base_synset": "attacker.n.01",
+    "corpus_labels": [
+      "framenet.Aggressor",
+      "framenet.Aggressors",
+      "framenet.Assailant"
+    ]
+  },
+  {
+    "id": "attempt.n.01",
+    "base_synset": "attempt.n.01",
+    "corpus_labels": [
+      "framenet.Effort"
+    ]
+  },
+  {
+    "id": "attendant.n.02",
+    "base_synset": "attendant.n.02",
+    "corpus_labels": [
+      "framenet.Attendee",
+      "framenet.Attendees"
+    ]
+  },
+  {
+    "id": "attitude.n.01",
+    "base_synset": "attitude.n.01",
+    "corpus_labels": [
+      "framenet.Attitude"
+    ]
+  },
+  {
+    "id": "attraction.n.01",
+    "base_synset": "attraction.n.01",
+    "corpus_labels": [
+      "framenet.Attraction"
+    ]
+  },
+  {
+    "id": "audience.n.01",
+    "base_synset": "audience.n.01",
+    "corpus_labels": [
+      "framenet.Audience"
+    ]
+  },
+  {
+    "id": "authenticity.n.01",
+    "base_synset": "authenticity.n.01",
+    "corpus_labels": [
+      "framenet.Authenticity"
+    ]
+  },
+  {
+    "id": "authority.n.01",
+    "base_synset": "authority.n.01",
+    "corpus_labels": [
+      "framenet.Authority"
+    ]
+  },
+  {
+    "id": "authority.n.01+arraign.v.01",
+    "base_synset": "authority.n.01",
+    "modifier_synset": "arraign.v.01",
+    "corpus_labels": [
+      "framenet.Arraign_authority"
+    ]
+  },
+  {
+    "id": "authority.n.01+charge.n.11",
+    "base_synset": "authority.n.01",
+    "modifier_synset": "charge.n.11",
+    "corpus_labels": [
+      "framenet.Billing_authority"
+    ]
+  },
+  {
+    "id": "authority.n.01+executive.a.01",
+    "base_synset": "authority.n.01",
+    "modifier_synset": "executive.a.01",
+    "corpus_labels": [
+      "framenet.Executive_authority"
+    ]
+  },
+  {
+    "id": "authority.n.01+governing.s.01",
+    "base_synset": "authority.n.01",
+    "modifier_synset": "governing.s.01",
+    "corpus_labels": [
+      "framenet.Governing_authority"
+    ]
+  },
+  {
+    "id": "avenger.n.01",
+    "base_synset": "avenger.n.01",
+    "corpus_labels": [
+      "framenet.Avenger"
+    ]
+  },
+  {
+    "id": "axis.n.01",
+    "base_synset": "axis.n.01",
+    "corpus_labels": [
+      "verbnet.Axis"
+    ]
+  },
+  {
+    "id": "back.n.01",
+    "base_synset": "back.n.01",
+    "corpus_labels": [
+      "framenet.Back"
+    ]
+  },
+  {
+    "id": "badness.n.02",
+    "base_synset": "badness.n.02",
+    "corpus_labels": [
+      "framenet.Severity"
+    ]
+  },
+  {
+    "id": "baggage.n.01",
+    "base_synset": "baggage.n.01",
+    "corpus_labels": [
+      "framenet.Baggage"
+    ]
+  },
+  {
+    "id": "barrier.n.01",
+    "base_synset": "barrier.n.01",
+    "corpus_labels": [
+      "framenet.Barrier"
+    ]
+  },
+  {
+    "id": "battle.n.01",
+    "base_synset": "battle.n.01",
+    "corpus_labels": [
+      "framenet.Fight"
+    ]
+  },
+  {
+    "id": "bed.n.01",
+    "base_synset": "bed.n.01",
+    "corpus_labels": [
+      "framenet.Bed"
+    ]
+  },
+  {
+    "id": "beginning.n.04",
+    "base_synset": "beginning.n.04",
+    "corpus_labels": [
+      "framenet.Origin",
+      "framenet.Source",
+      "propbank.Source",
+      "propbank.source",
+      "verbnet.Source"
+    ]
+  },
+  {
+    "id": "beginning.n.04+authority.n.01",
+    "base_synset": "beginning.n.04",
+    "modifier_synset": "authority.n.01",
+    "corpus_labels": [
+      "framenet.Source_of_authority",
+      "framenet.Source_of_legal_authority"
+    ]
+  },
+  {
+    "id": "beginning.n.04+bomber.n.03",
+    "base_synset": "beginning.n.04",
+    "modifier_synset": "bomber.n.03",
+    "corpus_labels": [
+      "framenet.Sub-source"
+    ]
+  },
+  {
+    "id": "beginning.n.04+cold.a.01",
+    "base_synset": "beginning.n.04",
+    "modifier_synset": "cold.a.01",
+    "corpus_labels": [
+      "framenet.Hot_Cold_source",
+      "framenet.Hot_cold_source"
+    ]
+  },
+  {
+    "id": "beginning.n.04+heat.n.01",
+    "base_synset": "beginning.n.04",
+    "modifier_synset": "heat.n.01",
+    "corpus_labels": [
+      "framenet.Heat_source"
+    ]
+  },
+  {
+    "id": "beginning.n.04+information.n.01",
+    "base_synset": "beginning.n.04",
+    "modifier_synset": "information.n.01",
+    "corpus_labels": [
+      "framenet.Information_source",
+      "framenet.Source_of_information"
+    ]
+  },
+  {
+    "id": "beginning.n.04+name.n.01",
+    "base_synset": "beginning.n.04",
+    "modifier_synset": "name.n.01",
+    "corpus_labels": [
+      "framenet.Name_source"
+    ]
+  },
+  {
+    "id": "beginning.n.04+perceptual.a.01",
+    "base_synset": "beginning.n.04",
+    "modifier_synset": "perceptual.a.01",
+    "corpus_labels": [
+      "framenet.Perceptual_source"
+    ]
+  },
+  {
+    "id": "beginning.n.04+power.n.01",
+    "base_synset": "beginning.n.04",
+    "modifier_synset": "power.n.01",
+    "corpus_labels": [
+      "framenet.Power_source"
+    ]
+  },
+  {
+    "id": "beginning.n.04+relationship.n.01",
+    "base_synset": "beginning.n.04",
+    "modifier_synset": "relationship.n.01",
+    "corpus_labels": [
+      "framenet.Source_of_relationship"
+    ]
+  },
+  {
+    "id": "beginning.n.04+sound.a.01",
+    "base_synset": "beginning.n.04",
+    "modifier_synset": "sound.a.01",
+    "corpus_labels": [
+      "framenet.Sound_source"
+    ]
+  },
+  {
+    "id": "beginning.n.04+toxin.n.01",
+    "base_synset": "beginning.n.04",
+    "modifier_synset": "toxin.n.01",
+    "corpus_labels": [
+      "framenet.Toxin_source"
+    ]
+  },
+  {
+    "id": "behavior.n.01",
+    "base_synset": "behavior.n.01",
+    "corpus_labels": [
+      "framenet.Behavior"
+    ]
+  },
+  {
+    "id": "being.n.01",
+    "base_synset": "being.n.01",
+    "corpus_labels": [
+      "framenet.Sentient"
+    ]
+  },
+  {
+    "id": "believer.n.01",
+    "base_synset": "believer.n.01",
+    "corpus_labels": [
+      "framenet.Believer"
+    ]
+  },
+  {
+    "id": "benefactive_role.n.01",
+    "base_synset": "benefactive_role.n.01",
+    "corpus_labels": [
+      "framenet.Beneficiary",
+      "propbank.Beneficiary",
+      "propbank.beneficiary",
+      "verbnet.Beneficiary"
+    ]
+  },
+  {
+    "id": "benefactor.n.01",
+    "base_synset": "benefactor.n.01",
+    "corpus_labels": [
+      "framenet.Benefactor"
+    ]
+  },
+  {
+    "id": "benefit.n.01",
+    "base_synset": "benefit.n.01",
+    "corpus_labels": [
+      "framenet.Benefit"
+    ]
+  },
+  {
+    "id": "body.n.01",
+    "base_synset": "body.n.01",
+    "corpus_labels": [
+      "framenet.Body"
+    ]
+  },
+  {
+    "id": "body.n.01+judicial.s.01",
+    "base_synset": "body.n.01",
+    "modifier_synset": "judicial.s.01",
+    "corpus_labels": [
+      "framenet.Judicial_body"
+    ]
+  },
+  {
+    "id": "body.n.01+original.s.01",
+    "base_synset": "body.n.01",
+    "modifier_synset": "original.s.01",
+    "corpus_labels": [
+      "framenet.Original_body"
+    ]
+  },
+  {
+    "id": "body_part.n.01",
+    "base_synset": "body_part.n.01",
+    "corpus_labels": [
+      "framenet.Body_part",
+      "verbnet.body_part"
+    ]
+  },
+  {
+    "id": "body_part.n.01+agent.n.01",
+    "base_synset": "body_part.n.01",
+    "modifier_synset": "agent.n.01",
+    "corpus_labels": [
+      "framenet.Bodypart_of_agent"
+    ]
+  },
+  {
+    "id": "body_waste.n.01",
+    "base_synset": "body_waste.n.01",
+    "corpus_labels": [
+      "framenet.Excreta"
+    ]
+  },
+  {
+    "id": "bomb.n.01",
+    "base_synset": "bomb.n.01",
+    "corpus_labels": [
+      "framenet.Bomb"
+    ]
+  },
+  {
+    "id": "bomber.n.01",
+    "base_synset": "bomber.n.01",
+    "corpus_labels": [
+      "framenet.Bomber"
+    ]
+  },
+  {
+    "id": "bomber.n.03",
+    "base_synset": "bomber.n.03",
+    "corpus_labels": [
+      "framenet.Grinder"
+    ]
+  },
+  {
+    "id": "booker.n.01",
+    "base_synset": "booker.n.01",
+    "corpus_labels": [
+      "framenet.Booker"
+    ]
+  },
+  {
+    "id": "borrower.n.01",
+    "base_synset": "borrower.n.01",
+    "corpus_labels": [
+      "framenet.Borrower"
+    ]
+  },
+  {
+    "id": "boundary.n.01",
+    "base_synset": "boundary.n.01",
+    "corpus_labels": [
+      "framenet.Boundary"
+    ]
+  },
+  {
+    "id": "branch.n.01",
+    "base_synset": "branch.n.01",
+    "corpus_labels": [
+      "framenet.Branch"
+    ]
+  },
+  {
+    "id": "buffoonery.n.01",
+    "base_synset": "buffoonery.n.01",
+    "corpus_labels": [
+      "framenet.Prank"
+    ]
+  },
+  {
+    "id": "building.n.01",
+    "base_synset": "building.n.01",
+    "corpus_labels": [
+      "framenet.Building"
+    ]
+  },
+  {
+    "id": "business.n.01",
+    "base_synset": "business.n.01",
+    "corpus_labels": [
+      "framenet.Business"
+    ]
+  },
+  {
+    "id": "buyer.n.01",
+    "base_synset": "buyer.n.01",
+    "corpus_labels": [
+      "framenet.Buyer",
+      "framenet.Purchaser"
+    ]
+  },
+  {
+    "id": "cache.n.01",
+    "base_synset": "cache.n.01",
+    "corpus_labels": [
+      "framenet.Cache"
+    ]
+  },
+  {
+    "id": "calculator.n.01",
+    "base_synset": "calculator.n.01",
+    "corpus_labels": [
+      "framenet.Calculator"
+    ]
+  },
+  {
+    "id": "captor.n.01",
+    "base_synset": "captor.n.01",
+    "corpus_labels": [
+      "framenet.Captor"
+    ]
+  },
+  {
+    "id": "capture.n.01",
+    "base_synset": "capture.n.01",
+    "corpus_labels": [
+      "framenet.Capture"
+    ]
+  },
+  {
+    "id": "cargo.n.01",
+    "base_synset": "cargo.n.01",
+    "corpus_labels": [
+      "framenet.Cargo"
+    ]
+  },
+  {
+    "id": "carrier.n.01",
+    "base_synset": "carrier.n.01",
+    "corpus_labels": [
+      "framenet.Bearer",
+      "framenet.Carrier"
+    ]
+  },
+  {
+    "id": "case.n.01",
+    "base_synset": "case.n.01",
+    "corpus_labels": [
+      "framenet.Case",
+      "framenet.Instance"
+    ]
+  },
+  {
+    "id": "case.n.01+current.a.01",
+    "base_synset": "case.n.01",
+    "modifier_synset": "current.a.01",
+    "corpus_labels": [
+      "framenet.Current_instance"
+    ]
+  },
+  {
+    "id": "case.n.01+previous.s.01",
+    "base_synset": "case.n.01",
+    "modifier_synset": "previous.s.01",
+    "corpus_labels": [
+      "framenet.Previous_instance"
+    ]
+  },
+  {
+    "id": "casualty.n.02",
+    "base_synset": "casualty.n.02",
+    "corpus_labels": [
+      "framenet.Injured_party"
+    ]
+  },
+  {
+    "id": "catastrophe.n.02",
+    "base_synset": "catastrophe.n.02",
+    "corpus_labels": [
+      "framenet.Disaster"
+    ]
+  },
+  {
+    "id": "causal_agent.n.01",
+    "base_synset": "causal_agent.n.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "verbnet.Causer"
+    ]
+  },
+  {
+    "id": "causal_agent.n.01+change.v.01",
+    "base_synset": "causal_agent.n.01",
+    "modifier_synset": "change.v.01",
+    "semantic_role": "agentive_role.n.01",
+    "corpus_labels": [
+      "framenet.Alterant"
+    ]
+  },
+  {
+    "id": "cause.n.01",
+    "base_synset": "cause.n.01",
+    "corpus_labels": [
+      "framenet.Cause",
+      "framenet.Formational_cause",
+      "propbank.Cause",
+      "propbank.cau",
+      "propbank.cause"
+    ]
+  },
+  {
+    "id": "cause.n.01+external.a.01",
+    "base_synset": "cause.n.01",
+    "modifier_synset": "external.a.01",
+    "corpus_labels": [
+      "framenet.External_cause"
+    ]
+  },
+  {
+    "id": "cause.n.01+grinding.n.01",
+    "base_synset": "cause.n.01",
+    "modifier_synset": "grinding.n.01",
+    "corpus_labels": [
+      "framenet.Grinding_cause"
+    ]
+  },
+  {
+    "id": "cause.n.01+infection.n.01",
+    "base_synset": "cause.n.01",
+    "modifier_synset": "infection.n.01",
+    "corpus_labels": [
+      "framenet.Infection_cause"
+    ]
+  },
+  {
+    "id": "cause.n.01+internal.a.01",
+    "base_synset": "cause.n.01",
+    "modifier_synset": "internal.a.01",
+    "corpus_labels": [
+      "framenet.Internal_cause"
+    ]
+  },
+  {
+    "id": "cause.n.01+prevent.v.01",
+    "base_synset": "cause.n.01",
+    "modifier_synset": "prevent.v.01",
+    "corpus_labels": [
+      "framenet.Preventing_cause"
+    ]
+  },
+  {
+    "id": "cause.n.01+radiance.n.02",
+    "base_synset": "cause.n.01",
+    "modifier_synset": "radiance.n.02",
+    "corpus_labels": [
+      "framenet.Cause_of_shine"
+    ]
+  },
+  {
+    "id": "change.n.01+size.s.01",
+    "base_synset": "change.n.01",
+    "modifier_synset": "size.s.01",
+    "corpus_labels": [
+      "framenet.Size_change"
+    ]
+  },
+  {
+    "id": "charge.n.01",
+    "base_synset": "charge.n.01",
+    "corpus_labels": [
+      "framenet.Charge",
+      "framenet.Charges"
+    ]
+  },
+  {
+    "id": "child.n.01",
+    "base_synset": "child.n.01",
+    "corpus_labels": [
+      "framenet.Child"
+    ]
+  },
+  {
+    "id": "chosen.n.01",
+    "base_synset": "chosen.n.01",
+    "corpus_labels": [
+      "framenet.Chosen"
+    ]
+  },
+  {
+    "id": "circumstance.n.01",
+    "base_synset": "circumstance.n.01",
+    "corpus_labels": [
+      "framenet.Circumstance",
+      "verbnet.Circumstance"
+    ]
+  },
+  {
+    "id": "claimant.n.01",
+    "base_synset": "claimant.n.01",
+    "corpus_labels": [
+      "framenet.Claimant"
+    ]
+  },
+  {
+    "id": "class.n.01",
+    "base_synset": "class.n.01",
+    "corpus_labels": [
+      "framenet.Category",
+      "framenet.Class"
+    ]
+  },
+  {
+    "id": "class.n.01+concluding.s.01",
+    "base_synset": "class.n.01",
+    "modifier_synset": "concluding.s.01",
+    "corpus_labels": [
+      "framenet.Final_category"
+    ]
+  },
+  {
+    "id": "class.n.01+initial.s.01",
+    "base_synset": "class.n.01",
+    "modifier_synset": "initial.s.01",
+    "corpus_labels": [
+      "framenet.Initial_category"
+    ]
+  },
+  {
+    "id": "class.n.01+let.v.01",
+    "base_synset": "class.n.01",
+    "modifier_synset": "let.v.01",
+    "corpus_labels": [
+      "framenet.Allowed_category"
+    ]
+  },
+  {
+    "id": "class.n.01+mention.n.01",
+    "base_synset": "class.n.01",
+    "modifier_synset": "mention.n.01",
+    "corpus_labels": [
+      "framenet.Reference_category"
+    ]
+  },
+  {
+    "id": "clause.n.01+concessive.a.01",
+    "base_synset": "clause.n.01",
+    "modifier_synset": "concessive.a.01",
+    "corpus_labels": [
+      "framenet.Concessive"
+    ]
+  },
+  {
+    "id": "client.n.01",
+    "base_synset": "client.n.01",
+    "corpus_labels": [
+      "framenet.Client"
+    ]
+  },
+  {
+    "id": "clothing.n.01",
+    "base_synset": "clothing.n.01",
+    "corpus_labels": [
+      "framenet.Clothing"
+    ]
+  },
+  {
+    "id": "code.n.01",
+    "base_synset": "code.n.01",
+    "corpus_labels": [
+      "framenet.Code"
+    ]
+  },
+  {
+    "id": "cognition.n.01",
+    "base_synset": "cognition.n.01",
+    "corpus_labels": [
+      "framenet.Knowledge"
+    ]
+  },
+  {
+    "id": "collection.n.01",
+    "base_synset": "collection.n.01",
+    "corpus_labels": [
+      "framenet.Collection"
+    ]
+  },
+  {
+    "id": "color.n.01",
+    "base_synset": "color.n.01",
+    "corpus_labels": [
+      "framenet.Color"
+    ]
+  },
+  {
+    "id": "color.n.02",
+    "base_synset": "color.n.02",
+    "corpus_labels": [
+      "framenet.Vividness"
+    ]
+  },
+  {
+    "id": "combatant.n.01",
+    "base_synset": "combatant.n.01",
+    "corpus_labels": [
+      "framenet.Combatant",
+      "framenet.Combatants",
+      "framenet.Fighter"
+    ]
+  },
+  {
+    "id": "comestible.n.01",
+    "base_synset": "comestible.n.01",
+    "corpus_labels": [
+      "verbnet.comestible"
+    ]
+  },
+  {
+    "id": "committedness.n.01",
+    "base_synset": "committedness.n.01",
+    "corpus_labels": [
+      "framenet.Commitment"
+    ]
+  },
+  {
+    "id": "commonalty.n.01",
+    "base_synset": "commonalty.n.01",
+    "corpus_labels": [
+      "framenet.Commonality"
+    ]
+  },
+  {
+    "id": "communication.n.01",
+    "base_synset": "communication.n.01",
+    "corpus_labels": [
+      "framenet.Communication",
+      "verbnet.communication"
+    ]
+  },
+  {
+    "id": "communicator.n.01",
+    "base_synset": "communicator.n.01",
+    "corpus_labels": [
+      "framenet.Communicator"
+    ]
+  },
+  {
+    "id": "companion.n.01",
+    "base_synset": "companion.n.01",
+    "corpus_labels": [
+      "propbank.com"
+    ]
+  },
+  {
+    "id": "company.n.01",
+    "base_synset": "company.n.01",
+    "corpus_labels": [
+      "framenet.Company"
+    ]
+  },
+  {
+    "id": "compensation.n.01",
+    "base_synset": "compensation.n.01",
+    "corpus_labels": [
+      "framenet.Compensation"
+    ]
+  },
+  {
+    "id": "competition.n.01",
+    "base_synset": "competition.n.01",
+    "corpus_labels": [
+      "framenet.Competition"
+    ]
+  },
+  {
+    "id": "completeness.n.01",
+    "base_synset": "completeness.n.01",
+    "corpus_labels": [
+      "framenet.Completeness"
+    ]
+  },
+  {
+    "id": "complex.n.01",
+    "base_synset": "complex.n.01",
+    "corpus_labels": [
+      "framenet.Complex"
+    ]
+  },
+  {
+    "id": "component.n.01",
+    "base_synset": "component.n.01",
+    "corpus_labels": [
+      "framenet.Component",
+      "framenet.Components",
+      "framenet.Element"
+    ]
+  },
+  {
+    "id": "component.n.01+concluding.s.01",
+    "base_synset": "component.n.01",
+    "modifier_synset": "concluding.s.01",
+    "corpus_labels": [
+      "framenet.Final_element"
+    ]
+  },
+  {
+    "id": "component.n.01+initial.s.01",
+    "base_synset": "component.n.01",
+    "modifier_synset": "initial.s.01",
+    "corpus_labels": [
+      "framenet.Initial_element"
+    ]
+  },
+  {
+    "id": "component.n.03",
+    "base_synset": "component.n.03",
+    "corpus_labels": [
+      "framenet.Constituents"
+    ]
+  },
+  {
+    "id": "composite_number.n.01",
+    "base_synset": "composite_number.n.01",
+    "corpus_labels": [
+      "framenet.Composite_number"
+    ]
+  },
+  {
+    "id": "concept.n.01",
+    "base_synset": "concept.n.01",
+    "corpus_labels": [
+      "framenet.Concept_1",
+      "framenet.Concept_2",
+      "framenet.Concepts"
+    ]
+  },
+  {
+    "id": "condition.n.01",
+    "base_synset": "condition.n.01",
+    "corpus_labels": [
+      "framenet.Condition"
+    ]
+  },
+  {
+    "id": "condition.n.01+medical.a.01",
+    "base_synset": "condition.n.01",
+    "modifier_synset": "medical.a.01",
+    "corpus_labels": [
+      "framenet.Medical_condition"
+    ]
+  },
+  {
+    "id": "condition.n.02",
+    "base_synset": "condition.n.02",
+    "corpus_labels": [
+      "verbnet.Precondition"
+    ]
+  },
+  {
+    "id": "configuration.n.01",
+    "base_synset": "configuration.n.01",
+    "corpus_labels": [
+      "framenet.Configuration"
+    ]
+  },
+  {
+    "id": "configuration.n.01+attendant.s.02",
+    "base_synset": "configuration.n.01",
+    "modifier_synset": "attendant.s.02",
+    "corpus_labels": [
+      "framenet.Resultant_configuration"
+    ]
+  },
+  {
+    "id": "conflict.n.01",
+    "base_synset": "conflict.n.01",
+    "corpus_labels": [
+      "framenet.Conflict"
+    ]
+  },
+  {
+    "id": "connection.n.01",
+    "base_synset": "connection.n.01",
+    "corpus_labels": [
+      "framenet.Connection",
+      "framenet.Connections"
+    ]
+  },
+  {
+    "id": "connection.n.03",
+    "base_synset": "connection.n.03",
+    "corpus_labels": [
+      "framenet.Connector"
+    ]
+  },
+  {
+    "id": "conqueror.n.01",
+    "base_synset": "conqueror.n.01",
+    "corpus_labels": [
+      "framenet.Conqueror"
+    ]
+  },
+  {
+    "id": "consequence.n.01",
+    "base_synset": "consequence.n.01",
+    "corpus_labels": [
+      "framenet.Consequence",
+      "framenet.Consequences",
+      "framenet.Effect"
+    ]
+  },
+  {
+    "id": "consequence.n.01+anti.a.01",
+    "base_synset": "consequence.n.01",
+    "modifier_synset": "anti.a.01",
+    "corpus_labels": [
+      "framenet.Anti_consequence"
+    ]
+  },
+  {
+    "id": "consequence.n.01+negative.a.01",
+    "base_synset": "consequence.n.01",
+    "modifier_synset": "negative.a.01",
+    "corpus_labels": [
+      "framenet.Negative_consequences"
+    ]
+  },
+  {
+    "id": "consequence.n.01+positive.a.01",
+    "base_synset": "consequence.n.01",
+    "modifier_synset": "positive.a.01",
+    "corpus_labels": [
+      "framenet.Positive_consequence"
+    ]
+  },
+  {
+    "id": "consequence.n.01+systemic.s.01",
+    "base_synset": "consequence.n.01",
+    "modifier_synset": "systemic.s.01",
+    "corpus_labels": [
+      "framenet.Systemic_effect"
+    ]
+  },
+  {
+    "id": "consequence.n.01+undesirable.a.01",
+    "base_synset": "consequence.n.01",
+    "modifier_synset": "undesirable.a.01",
+    "corpus_labels": [
+      "framenet.Undesirable_consequence"
+    ]
+  },
+  {
+    "id": "consideration.n.01",
+    "base_synset": "consideration.n.01",
+    "corpus_labels": [
+      "framenet.Consideration"
+    ]
+  },
+  {
+    "id": "consideration.n.01+compete.v.01",
+    "base_synset": "consideration.n.01",
+    "modifier_synset": "compete.v.01",
+    "corpus_labels": [
+      "framenet.Competing_consideration"
+    ]
+  },
+  {
+    "id": "constancy.n.01",
+    "base_synset": "constancy.n.01",
+    "corpus_labels": [
+      "framenet.Constancy"
+    ]
+  },
+  {
+    "id": "construction.n.01",
+    "base_synset": "construction.n.01",
+    "corpus_labels": [
+      "framenet.Construction"
+    ]
+  },
+  {
+    "id": "consumer.n.01",
+    "base_synset": "consumer.n.01",
+    "corpus_labels": [
+      "framenet.Consumer"
+    ]
+  },
+  {
+    "id": "container.n.01",
+    "base_synset": "container.n.01",
+    "corpus_labels": [
+      "framenet.Container"
+    ]
+  },
+  {
+    "id": "content.n.01",
+    "base_synset": "content.n.01",
+    "corpus_labels": [
+      "framenet.Content"
+    ]
+  },
+  {
+    "id": "content.n.01+hedged.s.01",
+    "base_synset": "content.n.01",
+    "modifier_synset": "hedged.s.01",
+    "corpus_labels": [
+      "framenet.Hedged_content"
+    ]
+  },
+  {
+    "id": "content.n.01+mental.a.01",
+    "base_synset": "content.n.01",
+    "modifier_synset": "mental.a.01",
+    "corpus_labels": [
+      "framenet.Mental_content"
+    ]
+  },
+  {
+    "id": "content.n.01+specified.a.01",
+    "base_synset": "content.n.01",
+    "modifier_synset": "specified.a.01",
+    "corpus_labels": [
+      "framenet.Specified_content"
+    ]
+  },
+  {
+    "id": "content.n.01+unconfirmed.a.01",
+    "base_synset": "content.n.01",
+    "modifier_synset": "unconfirmed.a.01",
+    "corpus_labels": [
+      "framenet.Unconfirmed_content"
+    ]
+  },
+  {
+    "id": "contents.n.01",
+    "base_synset": "contents.n.01",
+    "corpus_labels": [
+      "framenet.Contents"
+    ]
+  },
+  {
+    "id": "context.n.01",
+    "base_synset": "context.n.01",
+    "corpus_labels": [
+      "framenet.Context"
+    ]
+  },
+  {
+    "id": "context.n.01+acquaintance.n.01",
+    "base_synset": "context.n.01",
+    "modifier_synset": "acquaintance.n.01",
+    "corpus_labels": [
+      "framenet.Context_of_acquaintance"
+    ]
+  },
+  {
+    "id": "context.n.01+contrastive.s.01",
+    "base_synset": "context.n.01",
+    "modifier_synset": "contrastive.s.01",
+    "corpus_labels": [
+      "framenet.Contrastive_context"
+    ]
+  },
+  {
+    "id": "context.n.01+original.s.01",
+    "base_synset": "context.n.01",
+    "modifier_synset": "original.s.01",
+    "corpus_labels": [
+      "framenet.Original_context"
+    ]
+  },
+  {
+    "id": "context.n.01+previous.s.01",
+    "base_synset": "context.n.01",
+    "modifier_synset": "previous.s.01",
+    "corpus_labels": [
+      "framenet.Previous_context"
+    ]
+  },
+  {
+    "id": "contrast.n.01",
+    "base_synset": "contrast.n.01",
+    "corpus_labels": [
+      "framenet.Contrast"
+    ]
+  },
+  {
+    "id": "control.n.01",
+    "base_synset": "control.n.01",
+    "corpus_labels": [
+      "framenet.Control"
+    ]
+  },
+  {
+    "id": "convict.n.01",
+    "base_synset": "convict.n.01",
+    "corpus_labels": [
+      "framenet.Convict"
+    ]
+  },
+  {
+    "id": "conviction.n.01",
+    "base_synset": "conviction.n.01",
+    "corpus_labels": [
+      "framenet.Conviction"
+    ]
+  },
+  {
+    "id": "convoy.n.01",
+    "base_synset": "convoy.n.01",
+    "corpus_labels": [
+      "framenet.Convoy"
+    ]
+  },
+  {
+    "id": "cook.n.01",
+    "base_synset": "cook.n.01",
+    "corpus_labels": [
+      "framenet.Cook"
+    ]
+  },
+  {
+    "id": "correlate.n.01+concluding.s.01",
+    "base_synset": "correlate.n.01",
+    "modifier_synset": "concluding.s.01",
+    "corpus_labels": [
+      "framenet.Final_correlate"
+    ]
+  },
+  {
+    "id": "correlate.n.01+initial.s.01",
+    "base_synset": "correlate.n.01",
+    "modifier_synset": "initial.s.01",
+    "corpus_labels": [
+      "framenet.Initial_correlate"
+    ]
+  },
+  {
+    "id": "cortege.n.02",
+    "base_synset": "cortege.n.02",
+    "corpus_labels": [
+      "framenet.Entourage"
+    ]
+  },
+  {
+    "id": "count.n.01",
+    "base_synset": "count.n.01",
+    "corpus_labels": [
+      "framenet.Count"
+    ]
+  },
+  {
+    "id": "count.n.01+iteration.n.01",
+    "base_synset": "count.n.01",
+    "modifier_synset": "iteration.n.01",
+    "corpus_labels": [
+      "framenet.Iteration_count"
+    ]
+  },
+  {
+    "id": "counterfeit.n.01",
+    "base_synset": "counterfeit.n.01",
+    "corpus_labels": [
+      "framenet.Forgery"
+    ]
+  },
+  {
+    "id": "course.n.01",
+    "base_synset": "course.n.01",
+    "corpus_labels": [
+      "framenet.Course"
+    ]
+  },
+  {
+    "id": "court.n.01",
+    "base_synset": "court.n.01",
+    "corpus_labels": [
+      "framenet.Court"
+    ]
+  },
+  {
+    "id": "crime.n.01",
+    "base_synset": "crime.n.01",
+    "corpus_labels": [
+      "framenet.Crime"
+    ]
+  },
+  {
+    "id": "crop.n.01",
+    "base_synset": "crop.n.01",
+    "corpus_labels": [
+      "framenet.Crop"
+    ]
+  },
+  {
+    "id": "culture.n.01",
+    "base_synset": "culture.n.01",
+    "corpus_labels": [
+      "framenet.Culture"
+    ]
+  },
+  {
+    "id": "currency.n.01",
+    "base_synset": "currency.n.01",
+    "corpus_labels": [
+      "verbnet.currency"
+    ]
+  },
+  {
+    "id": "currency.n.01+beginning.n.04",
+    "base_synset": "currency.n.01",
+    "modifier_synset": "beginning.n.04",
+    "corpus_labels": [
+      "framenet.Source_currency"
+    ]
+  },
+  {
+    "id": "currency.n.01+target.n.01",
+    "base_synset": "currency.n.01",
+    "modifier_synset": "target.n.01",
+    "corpus_labels": [
+      "framenet.Target_currency"
+    ]
+  },
+  {
+    "id": "customer.n.01",
+    "base_synset": "customer.n.01",
+    "corpus_labels": [
+      "framenet.Customer"
+    ]
+  },
+  {
+    "id": "cyclicity.n.01",
+    "base_synset": "cyclicity.n.01",
+    "corpus_labels": [
+      "framenet.Periodicity"
+    ]
+  },
+  {
+    "id": "damages.n.01",
+    "base_synset": "damages.n.01",
+    "corpus_labels": [
+      "framenet.Amends"
+    ]
+  },
+  {
+    "id": "danger.n.01",
+    "base_synset": "danger.n.01",
+    "corpus_labels": [
+      "framenet.Danger"
+    ]
+  },
+  {
+    "id": "data.n.01",
+    "base_synset": "data.n.01",
+    "corpus_labels": [
+      "framenet.Data"
+    ]
+  },
+  {
+    "id": "dead_person.n.01",
+    "base_synset": "dead_person.n.01",
+    "corpus_labels": [
+      "framenet.Deceased"
+    ]
+  },
+  {
+    "id": "debater.n.01",
+    "base_synset": "debater.n.01",
+    "corpus_labels": [
+      "framenet.Arguer",
+      "framenet.Arguer1",
+      "framenet.Arguer2",
+      "framenet.Arguers"
+    ]
+  },
+  {
+    "id": "debtor.n.01",
+    "base_synset": "debtor.n.01",
+    "corpus_labels": [
+      "framenet.Debtor"
+    ]
+  },
+  {
+    "id": "deceiver.n.01",
+    "base_synset": "deceiver.n.01",
+    "corpus_labels": [
+      "framenet.Deceiver"
+    ]
+  },
+  {
+    "id": "decision.n.01",
+    "base_synset": "decision.n.01",
+    "corpus_labels": [
+      "framenet.Decision"
+    ]
+  },
+  {
+    "id": "decision.n.02+apparent.s.01",
+    "base_synset": "decision.n.02",
+    "modifier_synset": "apparent.s.01",
+    "corpus_labels": [
+      "framenet.Apparent_conclusion"
+    ]
+  },
+  {
+    "id": "decoration.n.01",
+    "base_synset": "decoration.n.01",
+    "corpus_labels": [
+      "framenet.Decoration"
+    ]
+  },
+  {
+    "id": "defendant.n.01",
+    "base_synset": "defendant.n.01",
+    "corpus_labels": [
+      "framenet.Defendant"
+    ]
+  },
+  {
+    "id": "defender.n.01",
+    "base_synset": "defender.n.01",
+    "corpus_labels": [
+      "framenet.Defender",
+      "framenet.Guardian"
+    ]
+  },
+  {
+    "id": "defense.n.01",
+    "base_synset": "defense.n.01",
+    "corpus_labels": [
+      "framenet.Defense"
+    ]
+  },
+  {
+    "id": "degree.n.01",
+    "base_synset": "degree.n.01",
+    "corpus_labels": [
+      "framenet.Degree",
+      "framenet.Level"
+    ]
+  },
+  {
+    "id": "degree.n.01+engagement.n.07",
+    "base_synset": "degree.n.01",
+    "modifier_synset": "engagement.n.07",
+    "corpus_labels": [
+      "framenet.Degree_of_involvement"
+    ]
+  },
+  {
+    "id": "deixis.n.01",
+    "base_synset": "deixis.n.01",
+    "corpus_labels": [
+      "framenet.Deixis"
+    ]
+  },
+  {
+    "id": "demand.n.01",
+    "base_synset": "demand.n.01",
+    "corpus_labels": [
+      "framenet.Demands"
+    ]
+  },
+  {
+    "id": "denominator.n.01",
+    "base_synset": "denominator.n.01",
+    "corpus_labels": [
+      "framenet.Denominator"
+    ]
+  },
+  {
+    "id": "dependability.n.01",
+    "base_synset": "dependability.n.01",
+    "corpus_labels": [
+      "framenet.Reliability"
+    ]
+  },
+  {
+    "id": "dependant.n.01",
+    "base_synset": "dependant.n.01",
+    "corpus_labels": [
+      "framenet.Dependent"
+    ]
+  },
+  {
+    "id": "dependent_variable.n.01",
+    "base_synset": "dependent_variable.n.01",
+    "corpus_labels": [
+      "framenet.Dependent_variable"
+    ]
+  },
+  {
+    "id": "description.n.01+event.n.01",
+    "base_synset": "description.n.01",
+    "modifier_synset": "event.n.01",
+    "corpus_labels": [
+      "framenet.Event_description"
+    ]
+  },
+  {
+    "id": "desirability.n.01",
+    "base_synset": "desirability.n.01",
+    "corpus_labels": [
+      "framenet.Desirability"
+    ]
+  },
+  {
+    "id": "destroyer.n.01",
+    "base_synset": "destroyer.n.01",
+    "corpus_labels": [
+      "framenet.Destroyer"
+    ]
+  },
+  {
+    "id": "determinant.n.01",
+    "base_synset": "determinant.n.01",
+    "corpus_labels": [
+      "framenet.Determinant"
+    ]
+  },
+  {
+    "id": "determination.n.01",
+    "base_synset": "determination.n.01",
+    "corpus_labels": [
+      "framenet.Finding"
+    ]
+  },
+  {
+    "id": "detonator.n.01",
+    "base_synset": "detonator.n.01",
+    "corpus_labels": [
+      "framenet.Detonator"
+    ]
+  },
+  {
+    "id": "developer.n.01",
+    "base_synset": "developer.n.01",
+    "corpus_labels": [
+      "framenet.Developer"
+    ]
+  },
+  {
+    "id": "deviation.n.01",
+    "base_synset": "deviation.n.01",
+    "corpus_labels": [
+      "framenet.Deviation"
+    ]
+  },
+  {
+    "id": "device.n.01",
+    "base_synset": "device.n.01",
+    "corpus_labels": [
+      "framenet.Device"
+    ]
+  },
+  {
+    "id": "device.n.01+delivery.n.01",
+    "base_synset": "device.n.01",
+    "modifier_synset": "delivery.n.01",
+    "corpus_labels": [
+      "framenet.Delivery_device"
+    ]
+  },
+  {
+    "id": "difference.n.01",
+    "base_synset": "difference.n.01",
+    "corpus_labels": [
+      "framenet.Difference"
+    ]
+  },
+  {
+    "id": "dimension.n.01",
+    "base_synset": "dimension.n.01",
+    "corpus_labels": [
+      "framenet.Dimension"
+    ]
+  },
+  {
+    "id": "direction.n.01",
+    "base_synset": "direction.n.01",
+    "corpus_labels": [
+      "framenet.Direction",
+      "propbank.dir"
+    ]
+  },
+  {
+    "id": "directness.n.01",
+    "base_synset": "directness.n.01",
+    "corpus_labels": [
+      "framenet.Directness"
+    ]
+  },
+  {
+    "id": "discourtesy.n.03",
+    "base_synset": "discourtesy.n.03",
+    "corpus_labels": [
+      "framenet.Offense"
+    ]
+  },
+  {
+    "id": "disease.n.01",
+    "base_synset": "disease.n.01",
+    "corpus_labels": [
+      "framenet.Disease"
+    ]
+  },
+  {
+    "id": "display.n.01",
+    "base_synset": "display.n.01",
+    "corpus_labels": [
+      "framenet.Display"
+    ]
+  },
+  {
+    "id": "dispute.n.01",
+    "base_synset": "dispute.n.01",
+    "corpus_labels": [
+      "framenet.Dispute"
+    ]
+  },
+  {
+    "id": "dissenter.n.01",
+    "base_synset": "dissenter.n.01",
+    "corpus_labels": [
+      "framenet.Protester"
+    ]
+  },
+  {
+    "id": "distance.n.01",
+    "base_synset": "distance.n.01",
+    "corpus_labels": [
+      "framenet.Distance"
+    ]
+  },
+  {
+    "id": "distance.n.01+following.s.01",
+    "base_synset": "distance.n.01",
+    "modifier_synset": "following.s.01",
+    "corpus_labels": [
+      "framenet.Following_distance"
+    ]
+  },
+  {
+    "id": "distributor.n.01",
+    "base_synset": "distributor.n.01",
+    "corpus_labels": [
+      "framenet.Distributor"
+    ]
+  },
+  {
+    "id": "document.n.01",
+    "base_synset": "document.n.01",
+    "corpus_labels": [
+      "framenet.Document",
+      "framenet.Documents"
+    ]
+  },
+  {
+    "id": "dodger.n.01",
+    "base_synset": "dodger.n.01",
+    "corpus_labels": [
+      "framenet.Dodger"
+    ]
+  },
+  {
+    "id": "donor.n.01",
+    "base_synset": "donor.n.01",
+    "corpus_labels": [
+      "framenet.Donor"
+    ]
+  },
+  {
+    "id": "doodad.n.01",
+    "base_synset": "doodad.n.01",
+    "corpus_labels": [
+      "framenet.Gizmo"
+    ]
+  },
+  {
+    "id": "dough.n.01",
+    "base_synset": "dough.n.01",
+    "corpus_labels": [
+      "framenet.Dough"
+    ]
+  },
+  {
+    "id": "driver.n.01",
+    "base_synset": "driver.n.01",
+    "corpus_labels": [
+      "framenet.Driver"
+    ]
+  },
+  {
+    "id": "duration.n.01",
+    "base_synset": "duration.n.01",
+    "corpus_labels": [
+      "framenet.Duration",
+      "verbnet.Duration"
+    ]
+  },
+  {
+    "id": "duration.n.01+activity.n.01",
+    "base_synset": "duration.n.01",
+    "modifier_synset": "activity.n.01",
+    "corpus_labels": [
+      "framenet.Duration_of_activity"
+    ]
+  },
+  {
+    "id": "duration.n.01+initial.s.01",
+    "base_synset": "duration.n.01",
+    "modifier_synset": "initial.s.01",
+    "corpus_labels": [
+      "framenet.Initial_duration"
+    ]
+  },
+  {
+    "id": "duration.n.01+new.a.01",
+    "base_synset": "duration.n.01",
+    "modifier_synset": "new.a.01",
+    "corpus_labels": [
+      "framenet.New_duration"
+    ]
+  },
+  {
+    "id": "duration.n.01+state.n.01",
+    "base_synset": "duration.n.01",
+    "modifier_synset": "state.n.01",
+    "corpus_labels": [
+      "framenet.Duration_of_final_state",
+      "framenet.Duration_of_state"
+    ]
+  },
+  {
+    "id": "duty.n.01",
+    "base_synset": "duty.n.01",
+    "corpus_labels": [
+      "framenet.Duty",
+      "framenet.Obligation"
+    ]
+  },
+  {
+    "id": "earner.n.01",
+    "base_synset": "earner.n.01",
+    "corpus_labels": [
+      "framenet.Earner"
+    ]
+  },
+  {
+    "id": "economy.n.01",
+    "base_synset": "economy.n.01",
+    "corpus_labels": [
+      "framenet.Economy"
+    ]
+  },
+  {
+    "id": "egg.n.01",
+    "base_synset": "egg.n.01",
+    "corpus_labels": [
+      "framenet.Egg"
+    ]
+  },
+  {
+    "id": "ego.n.01",
+    "base_synset": "ego.n.01",
+    "corpus_labels": [
+      "framenet.Ego"
+    ]
+  },
+  {
+    "id": "ejaculation.n.01",
+    "base_synset": "ejaculation.n.01",
+    "corpus_labels": [
+      "framenet.Interjection"
+    ]
+  },
+  {
+    "id": "elapsed_time.n.01",
+    "base_synset": "elapsed_time.n.01",
+    "corpus_labels": [
+      "framenet.Elapsed_time"
+    ]
+  },
+  {
+    "id": "electricity.n.01",
+    "base_synset": "electricity.n.01",
+    "corpus_labels": [
+      "framenet.Electricity"
+    ]
+  },
+  {
+    "id": "emission.n.01",
+    "base_synset": "emission.n.01",
+    "corpus_labels": [
+      "framenet.Emission"
+    ]
+  },
+  {
+    "id": "emitter.n.01",
+    "base_synset": "emitter.n.01",
+    "corpus_labels": [
+      "framenet.Emitter"
+    ]
+  },
+  {
+    "id": "emitter.n.01+beginning.n.04",
+    "base_synset": "emitter.n.01",
+    "modifier_synset": "beginning.n.04",
+    "corpus_labels": [
+      "framenet.Source_emitter"
+    ]
+  },
+  {
+    "id": "emotion.n.01",
+    "base_synset": "emotion.n.01",
+    "corpus_labels": [
+      "framenet.Emotion"
+    ]
+  },
+  {
+    "id": "emotion.n.01+convey.v.01",
+    "base_synset": "emotion.n.01",
+    "modifier_synset": "convey.v.01",
+    "corpus_labels": [
+      "framenet.Conveyed_emotion"
+    ]
+  },
+  {
+    "id": "emotional_state.n.01",
+    "base_synset": "emotional_state.n.01",
+    "corpus_labels": [
+      "framenet.Emotional_state"
+    ]
+  },
+  {
+    "id": "employee.n.01",
+    "base_synset": "employee.n.01",
+    "corpus_labels": [
+      "framenet.Employee"
+    ]
+  },
+  {
+    "id": "employer.n.01",
+    "base_synset": "employer.n.01",
+    "corpus_labels": [
+      "framenet.Employer"
+    ]
+  },
+  {
+    "id": "employment.n.01",
+    "base_synset": "employment.n.01",
+    "corpus_labels": [
+      "framenet.Employment"
+    ]
+  },
+  {
+    "id": "encoding.n.01",
+    "base_synset": "encoding.n.01",
+    "corpus_labels": [
+      "framenet.Re-encoding"
+    ]
+  },
+  {
+    "id": "end_point.n.01",
+    "base_synset": "end_point.n.01",
+    "corpus_labels": [
+      "framenet.End_point",
+      "framenet.Endpoints"
+    ]
+  },
+  {
+    "id": "end_product.n.01",
+    "base_synset": "end_product.n.01",
+    "corpus_labels": [
+      "framenet.Output"
+    ]
+  },
+  {
+    "id": "enemy.n.01",
+    "base_synset": "enemy.n.01",
+    "corpus_labels": [
+      "framenet.Enemy"
+    ]
+  },
+  {
+    "id": "enterprise.n.01",
+    "base_synset": "enterprise.n.01",
+    "corpus_labels": [
+      "framenet.Endeavor"
+    ]
+  },
+  {
+    "id": "entity.n.01",
+    "base_synset": "entity.n.01",
+    "corpus_labels": [
+      "framenet.Entities",
+      "framenet.Entity",
+      "framenet.Entity_1",
+      "framenet.Entity_2",
+      "framenet.Trajector_entity",
+      "wordnet.something"
+    ]
+  },
+  {
+    "id": "entity.n.01+abundant.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "abundant.a.01",
+    "corpus_labels": [
+      "framenet.Abundant_entities"
+    ]
+  },
+  {
+    "id": "entity.n.01+addictive.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "addictive.a.01",
+    "corpus_labels": [
+      "framenet.Addictant"
+    ]
+  },
+  {
+    "id": "entity.n.01+affect.v.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "affect.v.01",
+    "semantic_role": "affected_role.n.01",
+    "corpus_labels": [
+      "framenet.Affected"
+    ]
+  },
+  {
+    "id": "entity.n.01+astronomic.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "astronomic.a.01",
+    "corpus_labels": [
+      "framenet.Astronomical_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+attack.v.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "attack.v.01",
+    "semantic_role": "affected_role.n.01",
+    "corpus_labels": [
+      "framenet.Attacked"
+    ]
+  },
+  {
+    "id": "entity.n.01+bad.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "bad.a.01",
+    "corpus_labels": [
+      "framenet.Bad_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+bespeak.v.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "bespeak.v.01",
+    "corpus_labels": [
+      "framenet.Indicated_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+chemical.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "chemical.a.01",
+    "corpus_labels": [
+      "framenet.Chemical_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+component.n.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "component.n.01",
+    "corpus_labels": [
+      "framenet.Component_entities"
+    ]
+  },
+  {
+    "id": "entity.n.01+controlled.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "controlled.a.01",
+    "corpus_labels": [
+      "framenet.Controlled_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+controlling.s.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "controlling.s.01",
+    "corpus_labels": [
+      "framenet.Controlling_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+dangerous.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "dangerous.a.01",
+    "corpus_labels": [
+      "framenet.Dangerous_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+dedicated.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "dedicated.a.01",
+    "corpus_labels": [
+      "framenet.Dedicated_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+defy.v.02",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "defy.v.02",
+    "corpus_labels": [
+      "framenet.Resisting_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+dependent.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "dependent.a.01",
+    "corpus_labels": [
+      "framenet.Dependent_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+described.s.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "described.s.01",
+    "corpus_labels": [
+      "framenet.Described_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+esteemed.s.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "esteemed.s.01",
+    "corpus_labels": [
+      "framenet.Honored_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+expected.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "expected.a.01",
+    "corpus_labels": [
+      "framenet.Expected_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+fake.s.02",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "fake.s.02",
+    "corpus_labels": [
+      "framenet.Simulated_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+focal.s.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "focal.s.01",
+    "corpus_labels": [
+      "framenet.Focal_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+hold.v.10",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "hold.v.10",
+    "corpus_labels": [
+      "framenet.Supported"
+    ]
+  },
+  {
+    "id": "entity.n.01+influence.v.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "influence.v.01",
+    "corpus_labels": [
+      "framenet.Influencing_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+injure.v.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "injure.v.01",
+    "corpus_labels": [
+      "framenet.Injuring_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+landmark.n.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "landmark.n.01",
+    "corpus_labels": [
+      "framenet.Landmark_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+located.s.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "located.s.01",
+    "corpus_labels": [
+      "framenet.Trajector"
+    ]
+  },
+  {
+    "id": "entity.n.01+make.v.03",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "make.v.03",
+    "corpus_labels": [
+      "framenet.Created_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+needed.s.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "needed.s.01",
+    "corpus_labels": [
+      "framenet.Required_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+new.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "new.a.01",
+    "corpus_labels": [
+      "framenet.New"
+    ]
+  },
+  {
+    "id": "entity.n.01+outstanding.s.02",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "outstanding.s.02",
+    "corpus_labels": [
+      "framenet.Salient_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+react.v.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "react.v.01",
+    "corpus_labels": [
+      "framenet.Responding_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+regulated.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "regulated.a.01",
+    "corpus_labels": [
+      "framenet.Regulated_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+sentient.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "sentient.a.01",
+    "corpus_labels": [
+      "framenet.Sentient_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+septic.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "septic.a.01",
+    "corpus_labels": [
+      "framenet.Infected_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+sought.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "sought.a.01",
+    "corpus_labels": [
+      "framenet.Sought_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+specified.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "specified.a.01",
+    "corpus_labels": [
+      "framenet.Specified_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+topical.s.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "topical.s.01",
+    "corpus_labels": [
+      "framenet.Topical_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+typify.v.02",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "typify.v.02",
+    "corpus_labels": [
+      "framenet.Represented"
+    ]
+  },
+  {
+    "id": "entity.n.01+unwanted.a.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "unwanted.a.01",
+    "corpus_labels": [
+      "framenet.Unwanted_entity"
+    ]
+  },
+  {
+    "id": "entity.n.01+valued.s.01",
+    "base_synset": "entity.n.01",
+    "modifier_synset": "valued.s.01",
+    "corpus_labels": [
+      "framenet.Valued_entity"
+    ]
+  },
+  {
+    "id": "equality.n.02",
+    "base_synset": "equality.n.02",
+    "corpus_labels": [
+      "framenet.Equivalence"
+    ]
+  },
+  {
+    "id": "escapee.n.01",
+    "base_synset": "escapee.n.01",
+    "corpus_labels": [
+      "framenet.Escapee"
+    ]
+  },
+  {
+    "id": "ethnicity.n.01",
+    "base_synset": "ethnicity.n.01",
+    "corpus_labels": [
+      "framenet.Ethnicity"
+    ]
+  },
+  {
+    "id": "evaluation.n.01",
+    "base_synset": "evaluation.n.01",
+    "corpus_labels": [
+      "framenet.Evaluation"
+    ]
+  },
+  {
+    "id": "evaluator.n.01",
+    "base_synset": "evaluator.n.01",
+    "corpus_labels": [
+      "framenet.Evaluator"
+    ]
+  },
+  {
+    "id": "event.n.01",
+    "base_synset": "event.n.01",
+    "corpus_labels": [
+      "framenet.Event",
+      "framenet.Events",
+      "framenet.Subevent",
+      "framenet.Trajector_event",
+      "verbnet.eventive"
+    ]
+  },
+  {
+    "id": "event.n.01+comparison.n.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "comparison.n.01",
+    "corpus_labels": [
+      "framenet.Comparison_event"
+    ]
+  },
+  {
+    "id": "event.n.01+concluding.s.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "concluding.s.01",
+    "corpus_labels": [
+      "framenet.Final_subevent"
+    ]
+  },
+  {
+    "id": "event.n.01+conjectural.s.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "conjectural.s.01",
+    "corpus_labels": [
+      "framenet.Hypothetical_event"
+    ]
+  },
+  {
+    "id": "event.n.01+connate.s.02",
+    "base_synset": "event.n.01",
+    "modifier_synset": "connate.s.02",
+    "corpus_labels": [
+      "framenet.Cognate_event"
+    ]
+  },
+  {
+    "id": "event.n.01+coordinated.s.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "coordinated.s.01",
+    "corpus_labels": [
+      "framenet.Coordinated_event"
+    ]
+  },
+  {
+    "id": "event.n.01+correlative.s.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "correlative.s.01",
+    "corpus_labels": [
+      "framenet.Correlated_event"
+    ]
+  },
+  {
+    "id": "event.n.01+expected.a.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "expected.a.01",
+    "corpus_labels": [
+      "framenet.Expected_event"
+    ]
+  },
+  {
+    "id": "event.n.01+falling.s.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "falling.s.01",
+    "corpus_labels": [
+      "framenet.Falling_event"
+    ]
+  },
+  {
+    "id": "event.n.01+finish.n.04",
+    "base_synset": "event.n.01",
+    "modifier_synset": "finish.n.04",
+    "corpus_labels": [
+      "framenet.Destination_event"
+    ]
+  },
+  {
+    "id": "event.n.01+following.s.02",
+    "base_synset": "event.n.01",
+    "modifier_synset": "following.s.02",
+    "corpus_labels": [
+      "framenet.Next_subevent"
+    ]
+  },
+  {
+    "id": "event.n.01+foreground.n.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "foreground.n.01",
+    "corpus_labels": [
+      "framenet.Foreground_event"
+    ]
+  },
+  {
+    "id": "event.n.01+harmful.a.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "harmful.a.01",
+    "corpus_labels": [
+      "framenet.Harmful_event"
+    ]
+  },
+  {
+    "id": "event.n.01+incorporate.v.02",
+    "base_synset": "event.n.01",
+    "modifier_synset": "incorporate.v.02",
+    "corpus_labels": [
+      "framenet.Containing_event"
+    ]
+  },
+  {
+    "id": "event.n.01+initial.s.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "initial.s.01",
+    "corpus_labels": [
+      "framenet.Initial_subevent"
+    ]
+  },
+  {
+    "id": "event.n.01+intended.a.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "intended.a.01",
+    "corpus_labels": [
+      "framenet.Intended_event"
+    ]
+  },
+  {
+    "id": "event.n.01+landmark.n.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "landmark.n.01",
+    "corpus_labels": [
+      "framenet.Landmark_event"
+    ]
+  },
+  {
+    "id": "event.n.01+noisy.a.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "noisy.a.01",
+    "corpus_labels": [
+      "framenet.Noisy_event"
+    ]
+  },
+  {
+    "id": "event.n.01+outstanding.s.02",
+    "base_synset": "event.n.01",
+    "modifier_synset": "outstanding.s.02",
+    "corpus_labels": [
+      "framenet.Salient_event"
+    ]
+  },
+  {
+    "id": "event.n.01+possible.a.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "possible.a.01",
+    "corpus_labels": [
+      "framenet.Possible_event"
+    ]
+  },
+  {
+    "id": "event.n.01+profile.v.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "profile.v.01",
+    "corpus_labels": [
+      "framenet.Profiled_event"
+    ]
+  },
+  {
+    "id": "event.n.01+related.a.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "related.a.01",
+    "corpus_labels": [
+      "framenet.Related_event"
+    ]
+  },
+  {
+    "id": "event.n.01+shaping.n.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "shaping.n.01",
+    "corpus_labels": [
+      "framenet.Defining_event"
+    ]
+  },
+  {
+    "id": "event.n.01+timed.s.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "timed.s.01",
+    "corpus_labels": [
+      "framenet.Co-timed_event"
+    ]
+  },
+  {
+    "id": "event.n.01+undesirable.a.01",
+    "base_synset": "event.n.01",
+    "modifier_synset": "undesirable.a.01",
+    "corpus_labels": [
+      "framenet.Undesirable_event"
+    ]
+  },
+  {
+    "id": "eventuality.n.01",
+    "base_synset": "eventuality.n.01",
+    "corpus_labels": [
+      "framenet.Eventuality"
+    ]
+  },
+  {
+    "id": "evidence.n.01",
+    "base_synset": "evidence.n.01",
+    "corpus_labels": [
+      "framenet.Evidence",
+      "framenet.Grounds"
+    ]
+  },
+  {
+    "id": "examination.n.01",
+    "base_synset": "examination.n.01",
+    "corpus_labels": [
+      "framenet.Examination"
+    ]
+  },
+  {
+    "id": "examiner.n.01",
+    "base_synset": "examiner.n.01",
+    "corpus_labels": [
+      "framenet.Examiner",
+      "framenet.Tester"
+    ]
+  },
+  {
+    "id": "excess.n.01",
+    "base_synset": "excess.n.01",
+    "corpus_labels": [
+      "framenet.Excess"
+    ]
+  },
+  {
+    "id": "exchanger.n.01",
+    "base_synset": "exchanger.n.01",
+    "corpus_labels": [
+      "framenet.Exchanger_1",
+      "framenet.Exchanger_2",
+      "framenet.Exchangers"
+    ]
+  },
+  {
+    "id": "execution.n.01",
+    "base_synset": "execution.n.01",
+    "corpus_labels": [
+      "framenet.Execution"
+    ]
+  },
+  {
+    "id": "executioner.n.01",
+    "base_synset": "executioner.n.01",
+    "corpus_labels": [
+      "framenet.Executioner"
+    ]
+  },
+  {
+    "id": "expectation.n.01",
+    "base_synset": "expectation.n.01",
+    "corpus_labels": [
+      "framenet.Expectation"
+    ]
+  },
+  {
+    "id": "experience.n.01",
+    "base_synset": "experience.n.01",
+    "corpus_labels": [
+      "framenet.Experience"
+    ]
+  },
+  {
+    "id": "experiment.n.01",
+    "base_synset": "experiment.n.01",
+    "corpus_labels": [
+      "framenet.Experiment"
+    ]
+  },
+  {
+    "id": "experimenter.n.01",
+    "base_synset": "experimenter.n.01",
+    "corpus_labels": [
+      "framenet.Experimenter"
+    ]
+  },
+  {
+    "id": "explanation.n.01",
+    "base_synset": "explanation.n.01",
+    "corpus_labels": [
+      "framenet.Explanation"
+    ]
+  },
+  {
+    "id": "explosive.n.01",
+    "base_synset": "explosive.n.01",
+    "corpus_labels": [
+      "framenet.Explosive"
+    ]
+  },
+  {
+    "id": "exporter.n.01",
+    "base_synset": "exporter.n.01",
+    "corpus_labels": [
+      "framenet.Exporter"
+    ]
+  },
+  {
+    "id": "expression.n.01",
+    "base_synset": "expression.n.01",
+    "corpus_labels": [
+      "framenet.Expression",
+      "framenet.Expression_1",
+      "framenet.Expression_2"
+    ]
+  },
+  {
+    "id": "extent.n.01",
+    "base_synset": "extent.n.01",
+    "corpus_labels": [
+      "framenet.Extent",
+      "propbank.Extent",
+      "propbank.ext",
+      "propbank.extent",
+      "verbnet.Extent"
+    ]
+  },
+  {
+    "id": "extent.n.01+acclaim.n.01",
+    "base_synset": "extent.n.01",
+    "modifier_synset": "acclaim.n.01",
+    "corpus_labels": [
+      "framenet.Extent_of_acclaim"
+    ]
+  },
+  {
+    "id": "facility.n.01",
+    "base_synset": "facility.n.01",
+    "corpus_labels": [
+      "framenet.Facility"
+    ]
+  },
+  {
+    "id": "fact.n.01",
+    "base_synset": "fact.n.01",
+    "corpus_labels": [
+      "framenet.Fact"
+    ]
+  },
+  {
+    "id": "fact.n.01+distinguish.v.01",
+    "base_synset": "fact.n.01",
+    "modifier_synset": "distinguish.v.01",
+    "corpus_labels": [
+      "framenet.Differentiating_fact"
+    ]
+  },
+  {
+    "id": "fact.n.01+reported.a.01",
+    "base_synset": "fact.n.01",
+    "modifier_synset": "reported.a.01",
+    "corpus_labels": [
+      "framenet.Reported_fact"
+    ]
+  },
+  {
+    "id": "factor.n.01",
+    "base_synset": "factor.n.01",
+    "corpus_labels": [
+      "framenet.Factor"
+    ]
+  },
+  {
+    "id": "factory.n.01",
+    "base_synset": "factory.n.01",
+    "corpus_labels": [
+      "framenet.Factory"
+    ]
+  },
+  {
+    "id": "faculty.n.01",
+    "base_synset": "faculty.n.01",
+    "corpus_labels": [
+      "framenet.Faculty"
+    ]
+  },
+  {
+    "id": "fastener.n.01",
+    "base_synset": "fastener.n.01",
+    "corpus_labels": [
+      "framenet.Fastener"
+    ]
+  },
+  {
+    "id": "father.n.01",
+    "base_synset": "father.n.01",
+    "corpus_labels": [
+      "framenet.Father"
+    ]
+  },
+  {
+    "id": "fatherland.n.01",
+    "base_synset": "fatherland.n.01",
+    "corpus_labels": [
+      "framenet.Country_of_origin",
+      "framenet.Homeland"
+    ]
+  },
+  {
+    "id": "feature.n.01",
+    "base_synset": "feature.n.01",
+    "corpus_labels": [
+      "framenet.Characteristic",
+      "framenet.Feature"
+    ]
+  },
+  {
+    "id": "feature.n.01+focal.s.01",
+    "base_synset": "feature.n.01",
+    "modifier_synset": "focal.s.01",
+    "corpus_labels": [
+      "framenet.Focal_feature"
+    ]
+  },
+  {
+    "id": "feature.n.01+landmark.n.01",
+    "base_synset": "feature.n.01",
+    "modifier_synset": "landmark.n.01",
+    "corpus_labels": [
+      "framenet.Landmark_feature"
+    ]
+  },
+  {
+    "id": "feature.n.01+persistent.s.01",
+    "base_synset": "feature.n.01",
+    "modifier_synset": "persistent.s.01",
+    "corpus_labels": [
+      "framenet.Persistent_characteristic"
+    ]
+  },
+  {
+    "id": "feature.n.01+relevant.a.01",
+    "base_synset": "feature.n.01",
+    "modifier_synset": "relevant.a.01",
+    "corpus_labels": [
+      "framenet.Relevant_feature"
+    ]
+  },
+  {
+    "id": "feature.n.01+unwanted.a.01",
+    "base_synset": "feature.n.01",
+    "modifier_synset": "unwanted.a.01",
+    "corpus_labels": [
+      "framenet.Unwanted_characteristics"
+    ]
+  },
+  {
+    "id": "fictional_character.n.01+state.n.01",
+    "base_synset": "fictional_character.n.01",
+    "modifier_synset": "state.n.01",
+    "corpus_labels": [
+      "framenet.Character_of_end_state"
+    ]
+  },
+  {
+    "id": "fidelity.n.01",
+    "base_synset": "fidelity.n.01",
+    "corpus_labels": [
+      "framenet.Fidelity"
+    ]
+  },
+  {
+    "id": "field.n.01",
+    "base_synset": "field.n.01",
+    "corpus_labels": [
+      "framenet.Field"
+    ]
+  },
+  {
+    "id": "figure.n.01",
+    "base_synset": "figure.n.01",
+    "corpus_labels": [
+      "framenet.Figure",
+      "framenet.Figures"
+    ]
+  },
+  {
+    "id": "fine.n.01",
+    "base_synset": "fine.n.01",
+    "corpus_labels": [
+      "framenet.Fine"
+    ]
+  },
+  {
+    "id": "finish.n.04",
+    "base_synset": "finish.n.04",
+    "corpus_labels": [
+      "propbank.Destination",
+      "propbank.destination",
+      "verbnet.Destination"
+    ]
+  },
+  {
+    "id": "fire.n.01",
+    "base_synset": "fire.n.01",
+    "corpus_labels": [
+      "framenet.Fire"
+    ]
+  },
+  {
+    "id": "fire.n.03",
+    "base_synset": "fire.n.03",
+    "corpus_labels": [
+      "framenet.Flame"
+    ]
+  },
+  {
+    "id": "firearm.n.01",
+    "base_synset": "firearm.n.01",
+    "corpus_labels": [
+      "framenet.Firearm"
+    ]
+  },
+  {
+    "id": "fireman.n.04",
+    "base_synset": "fireman.n.04",
+    "corpus_labels": [
+      "framenet.Firefighter"
+    ]
+  },
+  {
+    "id": "fluid.n.01",
+    "base_synset": "fluid.n.01",
+    "corpus_labels": [
+      "framenet.Fluid"
+    ]
+  },
+  {
+    "id": "food.n.01",
+    "base_synset": "food.n.01",
+    "corpus_labels": [
+      "framenet.Food",
+      "framenet.Ingestibles"
+    ]
+  },
+  {
+    "id": "food.n.01+produce.v.01",
+    "base_synset": "food.n.01",
+    "modifier_synset": "produce.v.01",
+    "corpus_labels": [
+      "framenet.Produced_food"
+    ]
+  },
+  {
+    "id": "footing.n.01",
+    "base_synset": "footing.n.01",
+    "corpus_labels": [
+      "framenet.Terms"
+    ]
+  },
+  {
+    "id": "footing.n.02",
+    "base_synset": "footing.n.02",
+    "corpus_labels": [
+      "framenet.Basis"
+    ]
+  },
+  {
+    "id": "footing.n.02+contract.n.01",
+    "base_synset": "footing.n.02",
+    "modifier_synset": "contract.n.01",
+    "corpus_labels": [
+      "framenet.Contract_basis"
+    ]
+  },
+  {
+    "id": "footing.n.02+legal.a.01",
+    "base_synset": "footing.n.02",
+    "modifier_synset": "legal.a.01",
+    "corpus_labels": [
+      "framenet.Legal_basis"
+    ]
+  },
+  {
+    "id": "footing.n.02+order.n.01",
+    "base_synset": "footing.n.02",
+    "modifier_synset": "order.n.01",
+    "corpus_labels": [
+      "framenet.Basis_of_order"
+    ]
+  },
+  {
+    "id": "force.n.01",
+    "base_synset": "force.n.01",
+    "corpus_labels": [
+      "framenet.Force",
+      "verbnet.force"
+    ]
+  },
+  {
+    "id": "force.n.01+communicative.a.01",
+    "base_synset": "force.n.01",
+    "modifier_synset": "communicative.a.01",
+    "corpus_labels": [
+      "framenet.Communicative_force"
+    ]
+  },
+  {
+    "id": "force.n.01+opponent.s.01",
+    "base_synset": "force.n.01",
+    "modifier_synset": "opponent.s.01",
+    "corpus_labels": [
+      "framenet.Opposing_force"
+    ]
+  },
+  {
+    "id": "force.n.04",
+    "base_synset": "force.n.04",
+    "corpus_labels": [
+      "framenet.Personnel"
+    ]
+  },
+  {
+    "id": "form.n.01",
+    "base_synset": "form.n.01",
+    "corpus_labels": [
+      "framenet.Descriptor",
+      "framenet.Form"
+    ]
+  },
+  {
+    "id": "form.n.01+decoration.n.01",
+    "base_synset": "form.n.01",
+    "modifier_synset": "decoration.n.01",
+    "corpus_labels": [
+      "framenet.Decoration_descriptor"
+    ]
+  },
+  {
+    "id": "form.n.01+manner.n.01",
+    "base_synset": "form.n.01",
+    "modifier_synset": "manner.n.01",
+    "corpus_labels": [
+      "framenet.Manner_descriptor"
+    ]
+  },
+  {
+    "id": "form.n.03",
+    "base_synset": "form.n.03",
+    "corpus_labels": [
+      "framenet.Pattern"
+    ]
+  },
+  {
+    "id": "forte.n.01",
+    "base_synset": "forte.n.01",
+    "corpus_labels": [
+      "framenet.Specialty"
+    ]
+  },
+  {
+    "id": "fortune.n.04",
+    "base_synset": "fortune.n.04",
+    "corpus_labels": [
+      "framenet.Circumstances"
+    ]
+  },
+  {
+    "id": "fortune.n.04+contrary.s.01",
+    "base_synset": "fortune.n.04",
+    "modifier_synset": "contrary.s.01",
+    "corpus_labels": [
+      "framenet.Contrary_circumstances"
+    ]
+  },
+  {
+    "id": "frequency.n.01",
+    "base_synset": "frequency.n.01",
+    "corpus_labels": [
+      "framenet.Frequency"
+    ]
+  },
+  {
+    "id": "frequency.n.01+success.n.01",
+    "base_synset": "frequency.n.01",
+    "modifier_synset": "success.n.01",
+    "corpus_labels": [
+      "framenet.Frequency_of_success"
+    ]
+  },
+  {
+    "id": "frequency.n.01+use.n.01",
+    "base_synset": "frequency.n.01",
+    "modifier_synset": "use.n.01",
+    "corpus_labels": [
+      "framenet.Frequency_of_use"
+    ]
+  },
+  {
+    "id": "front.n.01",
+    "base_synset": "front.n.01",
+    "corpus_labels": [
+      "framenet.Front"
+    ]
+  },
+  {
+    "id": "fuel.n.01",
+    "base_synset": "fuel.n.01",
+    "corpus_labels": [
+      "framenet.Fuel"
+    ]
+  },
+  {
+    "id": "fuel.n.01+flammable.s.01",
+    "base_synset": "fuel.n.01",
+    "modifier_synset": "flammable.s.01",
+    "semantic_role": "affected_role.n.01",
+    "corpus_labels": [
+      "framenet.Flammables"
+    ]
+  },
+  {
+    "id": "fugitive.n.01",
+    "base_synset": "fugitive.n.01",
+    "corpus_labels": [
+      "framenet.Fugitive"
+    ]
+  },
+  {
+    "id": "function.n.01",
+    "base_synset": "function.n.01",
+    "corpus_labels": [
+      "framenet.Function"
+    ]
+  },
+  {
+    "id": "function.n.03",
+    "base_synset": "function.n.03",
+    "corpus_labels": [
+      "framenet.Role"
+    ]
+  },
+  {
+    "id": "function.n.03+participant.n.01",
+    "base_synset": "function.n.03",
+    "modifier_synset": "participant.n.01",
+    "corpus_labels": [
+      "framenet.Role_of_focal_participant"
+    ]
+  },
+  {
+    "id": "gambler.n.01",
+    "base_synset": "gambler.n.01",
+    "corpus_labels": [
+      "framenet.Gambler"
+    ]
+  },
+  {
+    "id": "game.n.01",
+    "base_synset": "game.n.01",
+    "corpus_labels": [
+      "framenet.Game"
+    ]
+  },
+  {
+    "id": "garment.n.01",
+    "base_synset": "garment.n.01",
+    "corpus_labels": [
+      "framenet.Garment",
+      "verbnet.garment"
+    ]
+  },
+  {
+    "id": "gatherer.n.01",
+    "base_synset": "gatherer.n.01",
+    "corpus_labels": [
+      "framenet.Gatherer"
+    ]
+  },
+  {
+    "id": "genre.n.01",
+    "base_synset": "genre.n.01",
+    "corpus_labels": [
+      "framenet.Genre"
+    ]
+  },
+  {
+    "id": "gift.n.01",
+    "base_synset": "gift.n.01",
+    "corpus_labels": [
+      "framenet.Gift"
+    ]
+  },
+  {
+    "id": "goal.n.01",
+    "base_synset": "goal.n.01",
+    "corpus_labels": [
+      "framenet.Goal",
+      "propbank.Goal",
+      "propbank.goal",
+      "propbank.gol",
+      "verbnet.Goal"
+    ]
+  },
+  {
+    "id": "goal.n.01+coveted.s.01",
+    "base_synset": "goal.n.01",
+    "modifier_synset": "coveted.s.01",
+    "corpus_labels": [
+      "framenet.Desired_goal"
+    ]
+  },
+  {
+    "id": "goal.n.01+intended.a.01",
+    "base_synset": "goal.n.01",
+    "modifier_synset": "intended.a.01",
+    "corpus_labels": [
+      "framenet.Intended_goal"
+    ]
+  },
+  {
+    "id": "goal.n.01+temperature.n.01",
+    "base_synset": "goal.n.01",
+    "modifier_synset": "temperature.n.01",
+    "corpus_labels": [
+      "framenet.Temperature_goal"
+    ]
+  },
+  {
+    "id": "godhead.n.01",
+    "base_synset": "godhead.n.01",
+    "corpus_labels": [
+      "framenet.Creator"
+    ]
+  },
+  {
+    "id": "good.n.01",
+    "base_synset": "good.n.01",
+    "corpus_labels": [
+      "framenet.Goods"
+    ]
+  },
+  {
+    "id": "governed.n.01",
+    "base_synset": "governed.n.01",
+    "corpus_labels": [
+      "framenet.Governed"
+    ]
+  },
+  {
+    "id": "government.n.01",
+    "base_synset": "government.n.01",
+    "corpus_labels": [
+      "framenet.Authorities"
+    ]
+  },
+  {
+    "id": "graph.n.01",
+    "base_synset": "graph.n.01",
+    "corpus_labels": [
+      "framenet.Graph"
+    ]
+  },
+  {
+    "id": "group.n.01",
+    "base_synset": "group.n.01",
+    "corpus_labels": [
+      "framenet.Group"
+    ]
+  },
+  {
+    "id": "group.n.01+control.n.01",
+    "base_synset": "group.n.01",
+    "modifier_synset": "control.n.01",
+    "corpus_labels": [
+      "framenet.Control_group"
+    ]
+  },
+  {
+    "id": "group.n.01+impermanent.a.01",
+    "base_synset": "group.n.01",
+    "modifier_synset": "impermanent.a.01",
+    "corpus_labels": [
+      "framenet.Temporary_group"
+    ]
+  },
+  {
+    "id": "group.n.01+target.n.01",
+    "base_synset": "group.n.01",
+    "modifier_synset": "target.n.01",
+    "corpus_labels": [
+      "framenet.Target_group"
+    ]
+  },
+  {
+    "id": "group.n.01+treatment.n.01",
+    "base_synset": "group.n.01",
+    "modifier_synset": "treatment.n.01",
+    "corpus_labels": [
+      "framenet.Treatment_group"
+    ]
+  },
+  {
+    "id": "guest.n.01",
+    "base_synset": "guest.n.01",
+    "corpus_labels": [
+      "framenet.Guest"
+    ]
+  },
+  {
+    "id": "gun_trigger.n.01",
+    "base_synset": "gun_trigger.n.01",
+    "corpus_labels": [
+      "framenet.Trigger"
+    ]
+  },
+  {
+    "id": "hair.n.01",
+    "base_synset": "hair.n.01",
+    "corpus_labels": [
+      "framenet.Hair"
+    ]
+  },
+  {
+    "id": "handiness.n.02",
+    "base_synset": "handiness.n.02",
+    "corpus_labels": [
+      "framenet.Accessibility"
+    ]
+  },
+  {
+    "id": "handle.n.01",
+    "base_synset": "handle.n.01",
+    "corpus_labels": [
+      "framenet.Handle"
+    ]
+  },
+  {
+    "id": "hearer.n.01",
+    "base_synset": "hearer.n.01",
+    "corpus_labels": [
+      "framenet.Hearer"
+    ]
+  },
+  {
+    "id": "hiding_place.n.01",
+    "base_synset": "hiding_place.n.01",
+    "corpus_labels": [
+      "framenet.Hiding_place"
+    ]
+  },
+  {
+    "id": "hindrance.n.01",
+    "base_synset": "hindrance.n.01",
+    "corpus_labels": [
+      "framenet.Hindrance"
+    ]
+  },
+  {
+    "id": "hindrance.n.01+potential.a.01",
+    "base_synset": "hindrance.n.01",
+    "modifier_synset": "potential.a.01",
+    "corpus_labels": [
+      "framenet.Potential_hindrance"
+    ]
+  },
+  {
+    "id": "holder.n.01",
+    "base_synset": "holder.n.01",
+    "corpus_labels": [
+      "framenet.Holder"
+    ]
+  },
+  {
+    "id": "homo.n.02",
+    "base_synset": "homo.n.02",
+    "corpus_labels": [
+      "framenet.Human",
+      "verbnet.human"
+    ]
+  },
+  {
+    "id": "host.n.01",
+    "base_synset": "host.n.01",
+    "corpus_labels": [
+      "framenet.Host"
+    ]
+  },
+  {
+    "id": "hunter.n.01",
+    "base_synset": "hunter.n.01",
+    "corpus_labels": [
+      "framenet.Hunter"
+    ]
+  },
+  {
+    "id": "hypothesis.n.01",
+    "base_synset": "hypothesis.n.01",
+    "corpus_labels": [
+      "framenet.Hypothesis"
+    ]
+  },
+  {
+    "id": "idea.n.01",
+    "base_synset": "idea.n.01",
+    "corpus_labels": [
+      "framenet.Idea"
+    ]
+  },
+  {
+    "id": "idea.n.01+new.a.01",
+    "base_synset": "idea.n.01",
+    "modifier_synset": "new.a.01",
+    "corpus_labels": [
+      "framenet.New_idea"
+    ]
+  },
+  {
+    "id": "identity.n.01",
+    "base_synset": "identity.n.01",
+    "corpus_labels": [
+      "framenet.Identity"
+    ]
+  },
+  {
+    "id": "idiosyncrasy.n.01",
+    "base_synset": "idiosyncrasy.n.01",
+    "corpus_labels": [
+      "framenet.Idiosyncrasy"
+    ]
+  },
+  {
+    "id": "image.n.01",
+    "base_synset": "image.n.01",
+    "corpus_labels": [
+      "framenet.Image"
+    ]
+  },
+  {
+    "id": "importer.n.01",
+    "base_synset": "importer.n.01",
+    "corpus_labels": [
+      "framenet.Importer"
+    ]
+  },
+  {
+    "id": "impression.n.01",
+    "base_synset": "impression.n.01",
+    "corpus_labels": [
+      "framenet.Impression"
+    ]
+  },
+  {
+    "id": "incident.n.01",
+    "base_synset": "incident.n.01",
+    "corpus_labels": [
+      "framenet.Incident"
+    ]
+  },
+  {
+    "id": "increase.n.03",
+    "base_synset": "increase.n.03",
+    "corpus_labels": [
+      "framenet.Increment"
+    ]
+  },
+  {
+    "id": "independent_variable.n.01",
+    "base_synset": "independent_variable.n.01",
+    "corpus_labels": [
+      "framenet.Independent_variable"
+    ]
+  },
+  {
+    "id": "index.n.02",
+    "base_synset": "index.n.02",
+    "corpus_labels": [
+      "framenet.Indicator"
+    ]
+  },
+  {
+    "id": "infection.n.01",
+    "base_synset": "infection.n.01",
+    "corpus_labels": [
+      "framenet.Infection"
+    ]
+  },
+  {
+    "id": "inference.n.01",
+    "base_synset": "inference.n.01",
+    "corpus_labels": [
+      "framenet.Inference"
+    ]
+  },
+  {
+    "id": "influence.n.01",
+    "base_synset": "influence.n.01",
+    "corpus_labels": [
+      "framenet.Influence"
+    ]
+  },
+  {
+    "id": "information.n.01",
+    "base_synset": "information.n.01",
+    "corpus_labels": [
+      "framenet.Information"
+    ]
+  },
+  {
+    "id": "informer.n.01",
+    "base_synset": "informer.n.01",
+    "corpus_labels": [
+      "framenet.Informer"
+    ]
+  },
+  {
+    "id": "infrastructure.n.01",
+    "base_synset": "infrastructure.n.01",
+    "corpus_labels": [
+      "framenet.Infrastructure"
+    ]
+  },
+  {
+    "id": "ingredient.n.01",
+    "base_synset": "ingredient.n.01",
+    "corpus_labels": [
+      "framenet.Ingredients"
+    ]
+  },
+  {
+    "id": "injury.n.01",
+    "base_synset": "injury.n.01",
+    "corpus_labels": [
+      "framenet.Injury"
+    ]
+  },
+  {
+    "id": "inmate.n.01",
+    "base_synset": "inmate.n.01",
+    "corpus_labels": [
+      "framenet.Inmates"
+    ]
+  },
+  {
+    "id": "input_signal.n.01",
+    "base_synset": "input_signal.n.01",
+    "corpus_labels": [
+      "framenet.Input"
+    ]
+  },
+  {
+    "id": "inquirer.n.01",
+    "base_synset": "inquirer.n.01",
+    "corpus_labels": [
+      "framenet.Questioner"
+    ]
+  },
+  {
+    "id": "inside.n.01",
+    "base_synset": "inside.n.01",
+    "corpus_labels": [
+      "framenet.Interior"
+    ]
+  },
+  {
+    "id": "inspector.n.01",
+    "base_synset": "inspector.n.01",
+    "corpus_labels": [
+      "framenet.Inspector"
+    ]
+  },
+  {
+    "id": "institution.n.01",
+    "base_synset": "institution.n.01",
+    "corpus_labels": [
+      "framenet.Institution"
+    ]
+  },
+  {
+    "id": "instrumental_role.n.01",
+    "base_synset": "instrumental_role.n.01",
+    "corpus_labels": [
+      "framenet.Instrument",
+      "propbank.Instrument",
+      "propbank.instrument",
+      "verbnet.Instrument"
+    ]
+  },
+  {
+    "id": "instrumental_role.n.01+fiscal.a.01",
+    "base_synset": "instrumental_role.n.01",
+    "modifier_synset": "fiscal.a.01",
+    "corpus_labels": [
+      "framenet.Financial_instrument"
+    ]
+  },
+  {
+    "id": "instrumental_role.n.01+heating.n.01",
+    "base_synset": "instrumental_role.n.01",
+    "modifier_synset": "heating.n.01",
+    "corpus_labels": [
+      "framenet.Heating_instrument"
+    ]
+  },
+  {
+    "id": "insulator.n.01",
+    "base_synset": "insulator.n.01",
+    "corpus_labels": [
+      "framenet.Insulator"
+    ]
+  },
+  {
+    "id": "interceptor.n.01",
+    "base_synset": "interceptor.n.01",
+    "corpus_labels": [
+      "framenet.Interceptor"
+    ]
+  },
+  {
+    "id": "interest.n.01",
+    "base_synset": "interest.n.01",
+    "corpus_labels": [
+      "framenet.Interest"
+    ]
+  },
+  {
+    "id": "interior_designer.n.01",
+    "base_synset": "interior_designer.n.01",
+    "corpus_labels": [
+      "framenet.Designer"
+    ]
+  },
+  {
+    "id": "interlocutor.n.01",
+    "base_synset": "interlocutor.n.01",
+    "corpus_labels": [
+      "framenet.Interlocutor",
+      "framenet.Interlocutor_1",
+      "framenet.Interlocutor_2",
+      "framenet.Interlocutors"
+    ]
+  },
+  {
+    "id": "interruption.n.02+fire.n.01",
+    "base_synset": "interruption.n.02",
+    "modifier_synset": "fire.n.01",
+    "corpus_labels": [
+      "framenet.Fire_break"
+    ]
+  },
+  {
+    "id": "intervention.n.01",
+    "base_synset": "intervention.n.01",
+    "corpus_labels": [
+      "framenet.Intervention"
+    ]
+  },
+  {
+    "id": "invader.n.01",
+    "base_synset": "invader.n.01",
+    "corpus_labels": [
+      "framenet.Invader"
+    ]
+  },
+  {
+    "id": "issue.n.01",
+    "base_synset": "issue.n.01",
+    "corpus_labels": [
+      "framenet.Issue"
+    ]
+  },
+  {
+    "id": "issuer.n.01",
+    "base_synset": "issuer.n.01",
+    "corpus_labels": [
+      "framenet.Issuer"
+    ]
+  },
+  {
+    "id": "item.n.01",
+    "base_synset": "item.n.01",
+    "corpus_labels": [
+      "framenet.Item",
+      "framenet.Item_1",
+      "framenet.Item_2",
+      "framenet.Items"
+    ]
+  },
+  {
+    "id": "item.n.01+affiliated.s.01",
+    "base_synset": "item.n.01",
+    "modifier_synset": "affiliated.s.01",
+    "corpus_labels": [
+      "framenet.Connected_item"
+    ]
+  },
+  {
+    "id": "item.n.01+profile.v.01",
+    "base_synset": "item.n.01",
+    "modifier_synset": "profile.v.01",
+    "corpus_labels": [
+      "framenet.Profiled_item"
+    ]
+  },
+  {
+    "id": "item.n.01+sent.a.01",
+    "base_synset": "item.n.01",
+    "modifier_synset": "sent.a.01",
+    "corpus_labels": [
+      "framenet.Sent_item"
+    ]
+  },
+  {
+    "id": "item.n.01+standard.a.01",
+    "base_synset": "item.n.01",
+    "modifier_synset": "standard.a.01",
+    "corpus_labels": [
+      "framenet.Standard_item"
+    ]
+  },
+  {
+    "id": "iteration.n.01",
+    "base_synset": "iteration.n.01",
+    "corpus_labels": [
+      "framenet.Iterations"
+    ]
+  },
+  {
+    "id": "iteration.n.01+particular.s.01",
+    "base_synset": "iteration.n.01",
+    "modifier_synset": "particular.s.01",
+    "corpus_labels": [
+      "framenet.Particular_iteration"
+    ]
+  },
+  {
+    "id": "jesus.n.01",
+    "base_synset": "jesus.n.01",
+    "corpus_labels": [
+      "framenet.Deliverer"
+    ]
+  },
+  {
+    "id": "joker.n.01",
+    "base_synset": "joker.n.01",
+    "corpus_labels": [
+      "framenet.Joker"
+    ]
+  },
+  {
+    "id": "journey.n.01",
+    "base_synset": "journey.n.01",
+    "corpus_labels": [
+      "framenet.Journey"
+    ]
+  },
+  {
+    "id": "judge.n.01",
+    "base_synset": "judge.n.01",
+    "corpus_labels": [
+      "framenet.Judge"
+    ]
+  },
+  {
+    "id": "judges.n.01",
+    "base_synset": "judges.n.01",
+    "corpus_labels": [
+      "framenet.Judges"
+    ]
+  },
+  {
+    "id": "judgment.n.01",
+    "base_synset": "judgment.n.01",
+    "corpus_labels": [
+      "framenet.Judgment"
+    ]
+  },
+  {
+    "id": "juncture.n.01",
+    "base_synset": "juncture.n.01",
+    "corpus_labels": [
+      "framenet.Occasion"
+    ]
+  },
+  {
+    "id": "juncture.n.01+focal.s.01",
+    "base_synset": "juncture.n.01",
+    "modifier_synset": "focal.s.01",
+    "corpus_labels": [
+      "framenet.Focal_occasion"
+    ]
+  },
+  {
+    "id": "juncture.n.01+landmark.n.01",
+    "base_synset": "juncture.n.01",
+    "modifier_synset": "landmark.n.01",
+    "corpus_labels": [
+      "framenet.Landmark_occasion"
+    ]
+  },
+  {
+    "id": "juncture.n.01+mention.n.01",
+    "base_synset": "juncture.n.01",
+    "modifier_synset": "mention.n.01",
+    "corpus_labels": [
+      "framenet.Reference_occasion"
+    ]
+  },
+  {
+    "id": "jury.n.01",
+    "base_synset": "jury.n.01",
+    "corpus_labels": [
+      "framenet.Jury"
+    ]
+  },
+  {
+    "id": "key.n.01",
+    "base_synset": "key.n.01",
+    "corpus_labels": [
+      "framenet.Key"
+    ]
+  },
+  {
+    "id": "killer.n.01",
+    "base_synset": "killer.n.01",
+    "corpus_labels": [
+      "framenet.Killer"
+    ]
+  },
+  {
+    "id": "knot.n.01",
+    "base_synset": "knot.n.01",
+    "corpus_labels": [
+      "framenet.Knot"
+    ]
+  },
+  {
+    "id": "label.n.01",
+    "base_synset": "label.n.01",
+    "corpus_labels": [
+      "framenet.Label"
+    ]
+  },
+  {
+    "id": "land.n.01",
+    "base_synset": "land.n.01",
+    "corpus_labels": [
+      "framenet.Land"
+    ]
+  },
+  {
+    "id": "land.n.04",
+    "base_synset": "land.n.04",
+    "corpus_labels": [
+      "framenet.Ground"
+    ]
+  },
+  {
+    "id": "landmark.n.01",
+    "base_synset": "landmark.n.01",
+    "corpus_labels": [
+      "framenet.Landmark"
+    ]
+  },
+  {
+    "id": "language.n.01",
+    "base_synset": "language.n.01",
+    "corpus_labels": [
+      "framenet.Language"
+    ]
+  },
+  {
+    "id": "law.n.01",
+    "base_synset": "law.n.01",
+    "corpus_labels": [
+      "framenet.Law"
+    ]
+  },
+  {
+    "id": "leader.n.01",
+    "base_synset": "leader.n.01",
+    "corpus_labels": [
+      "framenet.Leader"
+    ]
+  },
+  {
+    "id": "leader.n.01+new.a.01",
+    "base_synset": "leader.n.01",
+    "modifier_synset": "new.a.01",
+    "corpus_labels": [
+      "framenet.New_leader"
+    ]
+  },
+  {
+    "id": "leader.n.01+old.a.01",
+    "base_synset": "leader.n.01",
+    "modifier_synset": "old.a.01",
+    "corpus_labels": [
+      "framenet.Old_leader"
+    ]
+  },
+  {
+    "id": "leadership.n.01+current.a.01",
+    "base_synset": "leadership.n.01",
+    "modifier_synset": "current.a.01",
+    "corpus_labels": [
+      "framenet.Current_leadership"
+    ]
+  },
+  {
+    "id": "leaseholder.n.01",
+    "base_synset": "leaseholder.n.01",
+    "corpus_labels": [
+      "framenet.Lessee"
+    ]
+  },
+  {
+    "id": "legal_power.n.01",
+    "base_synset": "legal_power.n.01",
+    "corpus_labels": [
+      "framenet.Jurisdiction"
+    ]
+  },
+  {
+    "id": "legal_power.n.01+crime.n.01",
+    "base_synset": "legal_power.n.01",
+    "modifier_synset": "crime.n.01",
+    "corpus_labels": [
+      "framenet.Crime_jurisdiction"
+    ]
+  },
+  {
+    "id": "legal_power.n.01+current.a.01",
+    "base_synset": "legal_power.n.01",
+    "modifier_synset": "current.a.01",
+    "corpus_labels": [
+      "framenet.Current_jurisdiction"
+    ]
+  },
+  {
+    "id": "lender.n.01",
+    "base_synset": "lender.n.01",
+    "corpus_labels": [
+      "framenet.Lender",
+      "framenet.Loaner"
+    ]
+  },
+  {
+    "id": "length.n.01",
+    "base_synset": "length.n.01",
+    "corpus_labels": [
+      "framenet.Length"
+    ]
+  },
+  {
+    "id": "length.n.01+time.n.01",
+    "base_synset": "length.n.01",
+    "modifier_synset": "time.n.01",
+    "corpus_labels": [
+      "framenet.Time_length"
+    ]
+  },
+  {
+    "id": "lessor.n.01",
+    "base_synset": "lessor.n.01",
+    "corpus_labels": [
+      "framenet.Lessor"
+    ]
+  },
+  {
+    "id": "life_style.n.01",
+    "base_synset": "life_style.n.01",
+    "corpus_labels": [
+      "framenet.Lifestyle"
+    ]
+  },
+  {
+    "id": "light.n.01",
+    "base_synset": "light.n.01",
+    "corpus_labels": [
+      "framenet.Light"
+    ]
+  },
+  {
+    "id": "limit.n.01",
+    "base_synset": "limit.n.01",
+    "corpus_labels": [
+      "framenet.Limit1",
+      "framenet.Limit2",
+      "framenet.Limits"
+    ]
+  },
+  {
+    "id": "limit.n.01+consideration.n.01",
+    "base_synset": "limit.n.01",
+    "modifier_synset": "consideration.n.01",
+    "corpus_labels": [
+      "framenet.Limits_of_consideration"
+    ]
+  },
+  {
+    "id": "liquid.n.01",
+    "base_synset": "liquid.n.01",
+    "corpus_labels": [
+      "framenet.Liquid"
+    ]
+  },
+  {
+    "id": "living_thing.n.01",
+    "base_synset": "living_thing.n.01",
+    "corpus_labels": [
+      "framenet.Living_thing",
+      "verbnet.animate"
+    ]
+  },
+  {
+    "id": "living_thing.n.01+biotic.a.01",
+    "base_synset": "living_thing.n.01",
+    "modifier_synset": "biotic.a.01",
+    "corpus_labels": [
+      "verbnet.biotic"
+    ]
+  },
+  {
+    "id": "loan.n.01",
+    "base_synset": "loan.n.01",
+    "corpus_labels": [
+      "framenet.Loan"
+    ]
+  },
+  {
+    "id": "location.n.01",
+    "base_synset": "location.n.01",
+    "corpus_labels": [
+      "framenet.Location",
+      "framenet.Locative_relation",
+      "framenet.Orientational_location",
+      "propbank.Location",
+      "propbank.location",
+      "verbnet.Location",
+      "verbnet.location"
+    ]
+  },
+  {
+    "id": "location.n.01+affiliated.s.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "affiliated.s.01",
+    "corpus_labels": [
+      "framenet.Connected_locations"
+    ]
+  },
+  {
+    "id": "location.n.01+appearance.n.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "appearance.n.01",
+    "corpus_labels": [
+      "framenet.Location_of_appearance"
+    ]
+  },
+  {
+    "id": "location.n.01+attacker.n.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "attacker.n.01",
+    "corpus_labels": [
+      "framenet.Location_of_assailant"
+    ]
+  },
+  {
+    "id": "location.n.01+beginning.n.04",
+    "base_synset": "location.n.01",
+    "modifier_synset": "beginning.n.04",
+    "corpus_labels": [
+      "framenet.Location_of_sound_source"
+    ]
+  },
+  {
+    "id": "location.n.01+body.n.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "body.n.01",
+    "corpus_labels": [
+      "framenet.Body_location"
+    ]
+  },
+  {
+    "id": "location.n.01+changeless.s.02",
+    "base_synset": "location.n.01",
+    "modifier_synset": "changeless.s.02",
+    "corpus_labels": [
+      "framenet.Constant_location"
+    ]
+  },
+  {
+    "id": "location.n.01+event.n.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "event.n.01",
+    "corpus_labels": [
+      "framenet.Location_of_event"
+    ]
+  },
+  {
+    "id": "location.n.01+exhausting.s.02",
+    "base_synset": "location.n.01",
+    "modifier_synset": "exhausting.s.02",
+    "corpus_labels": [
+      "framenet.Intended_wearing_location"
+    ]
+  },
+  {
+    "id": "location.n.01+fixed.s.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "fixed.s.01",
+    "corpus_labels": [
+      "framenet.Fixed_location"
+    ]
+  },
+  {
+    "id": "location.n.01+host.n.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "host.n.01",
+    "corpus_labels": [
+      "framenet.Host_location"
+    ]
+  },
+  {
+    "id": "location.n.01+initial.s.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "initial.s.01",
+    "corpus_labels": [
+      "propbank.Initial_Location",
+      "propbank.initial_location",
+      "verbnet.Initial_Location"
+    ]
+  },
+  {
+    "id": "location.n.01+normal.a.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "normal.a.01",
+    "corpus_labels": [
+      "framenet.Normal_location"
+    ]
+  },
+  {
+    "id": "location.n.01+parturiency.n.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "parturiency.n.01",
+    "corpus_labels": [
+      "framenet.Location_of_confinement"
+    ]
+  },
+  {
+    "id": "location.n.01+relative.a.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "relative.a.01",
+    "corpus_labels": [
+      "framenet.Relative_location"
+    ]
+  },
+  {
+    "id": "location.n.01+representation.n.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "representation.n.01",
+    "corpus_labels": [
+      "framenet.Location_of_representation"
+    ]
+  },
+  {
+    "id": "location.n.01+retention.n.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "retention.n.01",
+    "corpus_labels": [
+      "framenet.Holding_location"
+    ]
+  },
+  {
+    "id": "location.n.01+supporter.n.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "supporter.n.01",
+    "corpus_labels": [
+      "framenet.Location_of_protagonist"
+    ]
+  },
+  {
+    "id": "location.n.01+target.n.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "target.n.01",
+    "corpus_labels": [
+      "framenet.Target_location"
+    ]
+  },
+  {
+    "id": "location.n.01+textual.a.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "textual.a.01",
+    "corpus_labels": [
+      "framenet.Textual_location"
+    ]
+  },
+  {
+    "id": "location.n.01+undesirable.a.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "undesirable.a.01",
+    "corpus_labels": [
+      "framenet.Undesirable_location"
+    ]
+  },
+  {
+    "id": "location.n.01+useful.a.01",
+    "base_synset": "location.n.01",
+    "modifier_synset": "useful.a.01",
+    "corpus_labels": [
+      "framenet.Useful_location"
+    ]
+  },
+  {
+    "id": "locative_role.n.01",
+    "base_synset": "locative_role.n.01",
+    "corpus_labels": [
+      "propbank.loc"
+    ]
+  },
+  {
+    "id": "lodger.n.01",
+    "base_synset": "lodger.n.01",
+    "corpus_labels": [
+      "framenet.Lodger"
+    ]
+  },
+  {
+    "id": "loser.n.01",
+    "base_synset": "loser.n.01",
+    "corpus_labels": [
+      "framenet.Loser"
+    ]
+  },
+  {
+    "id": "machine.n.01",
+    "base_synset": "machine.n.01",
+    "corpus_labels": [
+      "verbnet.machine"
+    ]
+  },
+  {
+    "id": "maker.n.01+noise.n.01",
+    "base_synset": "maker.n.01",
+    "modifier_synset": "noise.n.01",
+    "corpus_labels": [
+      "framenet.Noise_maker"
+    ]
+  },
+  {
+    "id": "maker.n.01+sound.a.01",
+    "base_synset": "maker.n.01",
+    "modifier_synset": "sound.a.01",
+    "corpus_labels": [
+      "framenet.Sound_maker"
+    ]
+  },
+  {
+    "id": "manifestation.n.01+bias.n.01",
+    "base_synset": "manifestation.n.01",
+    "modifier_synset": "bias.n.01",
+    "corpus_labels": [
+      "framenet.Manifestation_of_bias"
+    ]
+  },
+  {
+    "id": "manner.n.01",
+    "base_synset": "manner.n.01",
+    "corpus_labels": [
+      "framenet.Manner",
+      "framenet.Style",
+      "propbank.mnr",
+      "verbnet.Manner"
+    ]
+  },
+  {
+    "id": "manner.n.01+transportation.n.02",
+    "base_synset": "manner.n.01",
+    "modifier_synset": "transportation.n.02",
+    "corpus_labels": [
+      "framenet.Mode_of_transfer"
+    ]
+  },
+  {
+    "id": "manner.n.01+transportation_system.n.01",
+    "base_synset": "manner.n.01",
+    "modifier_synset": "transportation_system.n.01",
+    "corpus_labels": [
+      "framenet.Mode_of_transportation"
+    ]
+  },
+  {
+    "id": "manufacturer.n.02",
+    "base_synset": "manufacturer.n.02",
+    "corpus_labels": [
+      "framenet.Producer"
+    ]
+  },
+  {
+    "id": "margin.n.01",
+    "base_synset": "margin.n.01",
+    "corpus_labels": [
+      "framenet.Margin"
+    ]
+  },
+  {
+    "id": "mark.n.01",
+    "base_synset": "mark.n.01",
+    "corpus_labels": [
+      "framenet.Score"
+    ]
+  },
+  {
+    "id": "mark.n.01+body.n.01",
+    "base_synset": "mark.n.01",
+    "modifier_synset": "body.n.01",
+    "corpus_labels": [
+      "framenet.Body_mark"
+    ]
+  },
+  {
+    "id": "marker.n.01",
+    "base_synset": "marker.n.01",
+    "corpus_labels": [
+      "framenet.Marker"
+    ]
+  },
+  {
+    "id": "marker.n.01+matter-of-fact.s.02",
+    "base_synset": "marker.n.01",
+    "modifier_synset": "matter-of-fact.s.02",
+    "corpus_labels": [
+      "framenet.Pragmatic_marker"
+    ]
+  },
+  {
+    "id": "market.n.01",
+    "base_synset": "market.n.01",
+    "corpus_labels": [
+      "framenet.Market"
+    ]
+  },
+  {
+    "id": "mass.n.01",
+    "base_synset": "mass.n.01",
+    "corpus_labels": [
+      "framenet.Mass"
+    ]
+  },
+  {
+    "id": "master.n.06",
+    "base_synset": "master.n.06",
+    "corpus_labels": [
+      "framenet.Original"
+    ]
+  },
+  {
+    "id": "match.n.01+alliance.n.03",
+    "base_synset": "match.n.01",
+    "modifier_synset": "alliance.n.03",
+    "corpus_labels": [
+      "framenet.Alignment_match"
+    ]
+  },
+  {
+    "id": "material.n.01",
+    "base_synset": "material.n.01",
+    "corpus_labels": [
+      "framenet.Material",
+      "framenet.Stuff",
+      "propbank.Material",
+      "propbank.material",
+      "verbnet.Material"
+    ]
+  },
+  {
+    "id": "material.n.01+beginning.n.04",
+    "base_synset": "material.n.01",
+    "modifier_synset": "beginning.n.04",
+    "corpus_labels": [
+      "framenet.Source_material"
+    ]
+  },
+  {
+    "id": "matter.n.01",
+    "base_synset": "matter.n.01",
+    "corpus_labels": [
+      "framenet.Matter"
+    ]
+  },
+  {
+    "id": "meaning.n.01",
+    "base_synset": "meaning.n.01",
+    "corpus_labels": [
+      "framenet.Meaning"
+    ]
+  },
+  {
+    "id": "means.n.01",
+    "base_synset": "means.n.01",
+    "corpus_labels": [
+      "framenet.Means"
+    ]
+  },
+  {
+    "id": "means.n.01+communication.n.01",
+    "base_synset": "means.n.01",
+    "modifier_synset": "communication.n.01",
+    "corpus_labels": [
+      "framenet.Means_of_communication"
+    ]
+  },
+  {
+    "id": "means.n.01+conveyance.n.03",
+    "base_synset": "means.n.01",
+    "modifier_synset": "conveyance.n.03",
+    "corpus_labels": [
+      "framenet.Transport_means"
+    ]
+  },
+  {
+    "id": "means.n.01+gathering.n.01",
+    "base_synset": "means.n.01",
+    "modifier_synset": "gathering.n.01",
+    "corpus_labels": [
+      "framenet.Means_of_gathering"
+    ]
+  },
+  {
+    "id": "means.n.01+gesture.n.02",
+    "base_synset": "means.n.01",
+    "modifier_synset": "gesture.n.02",
+    "corpus_labels": [
+      "framenet.Means_of_motion"
+    ]
+  },
+  {
+    "id": "means.n.01+propulsion.n.01",
+    "base_synset": "means.n.01",
+    "modifier_synset": "propulsion.n.01",
+    "corpus_labels": [
+      "framenet.Means_of_propulsion"
+    ]
+  },
+  {
+    "id": "means.n.01+transportation.n.02",
+    "base_synset": "means.n.01",
+    "modifier_synset": "transportation.n.02",
+    "corpus_labels": [
+      "framenet.Means_of_transfer"
+    ]
+  },
+  {
+    "id": "means.n.01+travel.n.01",
+    "base_synset": "means.n.01",
+    "modifier_synset": "travel.n.01",
+    "corpus_labels": [
+      "framenet.Travel_means"
+    ]
+  },
+  {
+    "id": "measure.n.01",
+    "base_synset": "measure.n.01",
+    "corpus_labels": [
+      "framenet.Measure"
+    ]
+  },
+  {
+    "id": "measure.n.02",
+    "base_synset": "measure.n.02",
+    "corpus_labels": [
+      "framenet.Quantity"
+    ]
+  },
+  {
+    "id": "measure.n.02+denote.v.01",
+    "base_synset": "measure.n.02",
+    "modifier_synset": "denote.v.01",
+    "corpus_labels": [
+      "framenet.Denoted_quantity"
+    ]
+  },
+  {
+    "id": "measure.n.02+mention.n.01",
+    "base_synset": "measure.n.02",
+    "modifier_synset": "mention.n.01",
+    "corpus_labels": [
+      "framenet.Reference_quantity"
+    ]
+  },
+  {
+    "id": "measurement.n.01",
+    "base_synset": "measurement.n.01",
+    "corpus_labels": [
+      "framenet.Measurement"
+    ]
+  },
+  {
+    "id": "mediator.n.01",
+    "base_synset": "mediator.n.01",
+    "corpus_labels": [
+      "framenet.Intermediary"
+    ]
+  },
+  {
+    "id": "medic.n.01",
+    "base_synset": "medic.n.01",
+    "corpus_labels": [
+      "framenet.Medic"
+    ]
+  },
+  {
+    "id": "medical_center.n.01",
+    "base_synset": "medical_center.n.01",
+    "corpus_labels": [
+      "framenet.Medical_center"
+    ]
+  },
+  {
+    "id": "medicine.n.02",
+    "base_synset": "medicine.n.02",
+    "corpus_labels": [
+      "framenet.Medication"
+    ]
+  },
+  {
+    "id": "medium.n.01",
+    "base_synset": "medium.n.01",
+    "corpus_labels": [
+      "framenet.Medium"
+    ]
+  },
+  {
+    "id": "medium.n.01+obscure.v.01",
+    "base_synset": "medium.n.01",
+    "modifier_synset": "obscure.v.01",
+    "corpus_labels": [
+      "framenet.Obscuring_medium"
+    ]
+  },
+  {
+    "id": "member.n.01",
+    "base_synset": "member.n.01",
+    "corpus_labels": [
+      "framenet.Member",
+      "framenet.Member_1",
+      "framenet.Member_2",
+      "framenet.Members"
+    ]
+  },
+  {
+    "id": "member.n.01+existing.s.01",
+    "base_synset": "member.n.01",
+    "modifier_synset": "existing.s.01",
+    "corpus_labels": [
+      "framenet.Existing_member"
+    ]
+  },
+  {
+    "id": "member.n.01+group.n.01",
+    "base_synset": "member.n.01",
+    "modifier_synset": "group.n.01",
+    "corpus_labels": [
+      "framenet.Control_group_member"
+    ]
+  },
+  {
+    "id": "member.n.01+new.a.01",
+    "base_synset": "member.n.01",
+    "modifier_synset": "new.a.01",
+    "corpus_labels": [
+      "framenet.New_member"
+    ]
+  },
+  {
+    "id": "mention.n.01",
+    "base_synset": "mention.n.01",
+    "corpus_labels": [
+      "framenet.Reference"
+    ]
+  },
+  {
+    "id": "merchandise.n.01",
+    "base_synset": "merchandise.n.01",
+    "corpus_labels": [
+      "framenet.Product",
+      "framenet.Products",
+      "propbank.Product",
+      "propbank.product",
+      "verbnet.Product"
+    ]
+  },
+  {
+    "id": "merchandise.n.01+behavior.n.01",
+    "base_synset": "merchandise.n.01",
+    "modifier_synset": "behavior.n.01",
+    "corpus_labels": [
+      "framenet.Behavior_product"
+    ]
+  },
+  {
+    "id": "message.n.01",
+    "base_synset": "message.n.01",
+    "corpus_labels": [
+      "framenet.Message"
+    ]
+  },
+  {
+    "id": "method.n.01",
+    "base_synset": "method.n.01",
+    "corpus_labels": [
+      "framenet.Method"
+    ]
+  },
+  {
+    "id": "militant.n.01",
+    "base_synset": "militant.n.01",
+    "corpus_labels": [
+      "framenet.Activists"
+    ]
+  },
+  {
+    "id": "miner.n.01",
+    "base_synset": "miner.n.01",
+    "corpus_labels": [
+      "framenet.Miner"
+    ]
+  },
+  {
+    "id": "mineral.n.01",
+    "base_synset": "mineral.n.01",
+    "corpus_labels": [
+      "framenet.Mineral"
+    ]
+  },
+  {
+    "id": "misbehavior.n.01",
+    "base_synset": "misbehavior.n.01",
+    "corpus_labels": [
+      "framenet.Misdeed"
+    ]
+  },
+  {
+    "id": "mismatch.n.01+alliance.n.03",
+    "base_synset": "mismatch.n.01",
+    "modifier_synset": "alliance.n.03",
+    "corpus_labels": [
+      "framenet.Alignment_mismatch"
+    ]
+  },
+  {
+    "id": "misrepresentation.n.01",
+    "base_synset": "misrepresentation.n.01",
+    "corpus_labels": [
+      "framenet.Deception"
+    ]
+  },
+  {
+    "id": "monetary_value.n.01",
+    "base_synset": "monetary_value.n.01",
+    "corpus_labels": [
+      "framenet.Price"
+    ]
+  },
+  {
+    "id": "money.n.01",
+    "base_synset": "money.n.01",
+    "corpus_labels": [
+      "framenet.Money"
+    ]
+  },
+  {
+    "id": "mother.n.01",
+    "base_synset": "mother.n.01",
+    "corpus_labels": [
+      "framenet.Mother"
+    ]
+  },
+  {
+    "id": "mover.n.01+self.a.01",
+    "base_synset": "mover.n.01",
+    "modifier_synset": "self.a.01",
+    "corpus_labels": [
+      "framenet.Self_mover"
+    ]
+  },
+  {
+    "id": "multiplier.n.01",
+    "base_synset": "multiplier.n.01",
+    "corpus_labels": [
+      "framenet.Multiplier"
+    ]
+  },
+  {
+    "id": "name.n.01",
+    "base_synset": "name.n.01",
+    "corpus_labels": [
+      "framenet.Name"
+    ]
+  },
+  {
+    "id": "name.n.01+business.n.01",
+    "base_synset": "name.n.01",
+    "modifier_synset": "business.n.01",
+    "corpus_labels": [
+      "framenet.Business_name"
+    ]
+  },
+  {
+    "id": "name.n.01+collection.n.01",
+    "base_synset": "name.n.01",
+    "modifier_synset": "collection.n.01",
+    "corpus_labels": [
+      "framenet.Collection_name"
+    ]
+  },
+  {
+    "id": "namesake.n.01",
+    "base_synset": "namesake.n.01",
+    "corpus_labels": [
+      "framenet.Namesake"
+    ]
+  },
+  {
+    "id": "nationality.n.01",
+    "base_synset": "nationality.n.01",
+    "corpus_labels": [
+      "framenet.Nationality"
+    ]
+  },
+  {
+    "id": "net_income.n.01",
+    "base_synset": "net_income.n.01",
+    "corpus_labels": [
+      "framenet.Earnings"
+    ]
+  },
+  {
+    "id": "network.n.01",
+    "base_synset": "network.n.01",
+    "corpus_labels": [
+      "framenet.Network"
+    ]
+  },
+  {
+    "id": "node.n.01",
+    "base_synset": "node.n.01",
+    "corpus_labels": [
+      "framenet.Nodes"
+    ]
+  },
+  {
+    "id": "norm.n.01",
+    "base_synset": "norm.n.01",
+    "corpus_labels": [
+      "framenet.Norm"
+    ]
+  },
+  {
+    "id": "number.n.01",
+    "base_synset": "number.n.01",
+    "corpus_labels": [
+      "framenet.Number"
+    ]
+  },
+  {
+    "id": "number.n.01+concluding.s.01",
+    "base_synset": "number.n.01",
+    "modifier_synset": "concluding.s.01",
+    "corpus_labels": [
+      "framenet.Final_number"
+    ]
+  },
+  {
+    "id": "number.n.01+initial.s.01",
+    "base_synset": "number.n.01",
+    "modifier_synset": "initial.s.01",
+    "corpus_labels": [
+      "framenet.Initial_number"
+    ]
+  },
+  {
+    "id": "number.n.01+possibility.n.01",
+    "base_synset": "number.n.01",
+    "modifier_synset": "possibility.n.01",
+    "corpus_labels": [
+      "framenet.Number_of_possibilities"
+    ]
+  },
+  {
+    "id": "numbers.n.01",
+    "base_synset": "numbers.n.01",
+    "corpus_labels": [
+      "framenet.Numbers"
+    ]
+  },
+  {
+    "id": "numerator.n.01",
+    "base_synset": "numerator.n.01",
+    "corpus_labels": [
+      "framenet.Numerator"
+    ]
+  },
+  {
+    "id": "object.n.01",
+    "base_synset": "object.n.01",
+    "corpus_labels": [
+      "framenet.Object",
+      "framenet.Physical_object"
+    ]
+  },
+  {
+    "id": "object.n.01+concealed.s.01",
+    "base_synset": "object.n.01",
+    "modifier_synset": "concealed.s.01",
+    "corpus_labels": [
+      "framenet.Hidden_object"
+    ]
+  },
+  {
+    "id": "object.n.01+eclipse.v.02",
+    "base_synset": "object.n.01",
+    "modifier_synset": "eclipse.v.02",
+    "corpus_labels": [
+      "framenet.Eclipsed"
+    ]
+  },
+  {
+    "id": "object.n.01+elongate.s.02",
+    "base_synset": "object.n.01",
+    "modifier_synset": "elongate.s.02",
+    "corpus_labels": [
+      "verbnet.elongated"
+    ]
+  },
+  {
+    "id": "object.n.01+flexible.a.02",
+    "base_synset": "object.n.01",
+    "modifier_synset": "flexible.a.02",
+    "corpus_labels": [
+      "verbnet.nonrigid"
+    ]
+  },
+  {
+    "id": "object.n.01+inactive.s.10",
+    "base_synset": "object.n.01",
+    "modifier_synset": "inactive.s.10",
+    "corpus_labels": [
+      "framenet.Static_object"
+    ]
+  },
+  {
+    "id": "object.n.01+incorporate.v.02",
+    "base_synset": "object.n.01",
+    "modifier_synset": "incorporate.v.02",
+    "corpus_labels": [
+      "framenet.Containing_object"
+    ]
+  },
+  {
+    "id": "object.n.01+pointed.a.01",
+    "base_synset": "object.n.01",
+    "modifier_synset": "pointed.a.01",
+    "corpus_labels": [
+      "verbnet.pointy"
+    ]
+  },
+  {
+    "id": "obstruction.n.01",
+    "base_synset": "obstruction.n.01",
+    "corpus_labels": [
+      "framenet.Obstruction"
+    ]
+  },
+  {
+    "id": "odds.n.01",
+    "base_synset": "odds.n.01",
+    "corpus_labels": [
+      "framenet.Odds"
+    ]
+  },
+  {
+    "id": "offerer.n.01",
+    "base_synset": "offerer.n.01",
+    "corpus_labels": [
+      "framenet.Offerer"
+    ]
+  },
+  {
+    "id": "official.n.01",
+    "base_synset": "official.n.01",
+    "corpus_labels": [
+      "framenet.Official"
+    ]
+  },
+  {
+    "id": "offspring.n.01",
+    "base_synset": "offspring.n.01",
+    "corpus_labels": [
+      "framenet.Offspring"
+    ]
+  },
+  {
+    "id": "old.n.01",
+    "base_synset": "old.n.01",
+    "corpus_labels": [
+      "framenet.Old"
+    ]
+  },
+  {
+    "id": "operator.n.01",
+    "base_synset": "operator.n.01",
+    "corpus_labels": [
+      "framenet.Operator"
+    ]
+  },
+  {
+    "id": "operator.n.02",
+    "base_synset": "operator.n.02",
+    "corpus_labels": [
+      "framenet.Manipulator"
+    ]
+  },
+  {
+    "id": "opinion.n.01",
+    "base_synset": "opinion.n.01",
+    "corpus_labels": [
+      "framenet.Opinion"
+    ]
+  },
+  {
+    "id": "opportunity.n.01",
+    "base_synset": "opportunity.n.01",
+    "corpus_labels": [
+      "framenet.Opportunity"
+    ]
+  },
+  {
+    "id": "opposition.n.04",
+    "base_synset": "opposition.n.04",
+    "corpus_labels": [
+      "framenet.Opponent"
+    ]
+  },
+  {
+    "id": "option.n.01",
+    "base_synset": "option.n.01",
+    "corpus_labels": [
+      "framenet.Option_1",
+      "framenet.Option_2",
+      "framenet.Options"
+    ]
+  },
+  {
+    "id": "option.n.02+contrasting.s.01",
+    "base_synset": "option.n.02",
+    "modifier_synset": "contrasting.s.01",
+    "corpus_labels": [
+      "framenet.Contrasting_alternative"
+    ]
+  },
+  {
+    "id": "option.n.02+profile.v.01",
+    "base_synset": "option.n.02",
+    "modifier_synset": "profile.v.01",
+    "corpus_labels": [
+      "framenet.Profiled_alternative"
+    ]
+  },
+  {
+    "id": "order.n.01+current.a.01",
+    "base_synset": "order.n.01",
+    "modifier_synset": "current.a.01",
+    "corpus_labels": [
+      "framenet.Current_order"
+    ]
+  },
+  {
+    "id": "order.n.01+new.a.01",
+    "base_synset": "order.n.01",
+    "modifier_synset": "new.a.01",
+    "corpus_labels": [
+      "framenet.New_order"
+    ]
+  },
+  {
+    "id": "order.n.01+old.a.01",
+    "base_synset": "order.n.01",
+    "modifier_synset": "old.a.01",
+    "corpus_labels": [
+      "framenet.Old_order"
+    ]
+  },
+  {
+    "id": "ordinal_number.n.01",
+    "base_synset": "ordinal_number.n.01",
+    "corpus_labels": [
+      "framenet.Ordinality"
+    ]
+  },
+  {
+    "id": "organism.n.01",
+    "base_synset": "organism.n.01",
+    "corpus_labels": [
+      "framenet.Organism"
+    ]
+  },
+  {
+    "id": "organization.n.01",
+    "base_synset": "organization.n.01",
+    "corpus_labels": [
+      "framenet.Organization",
+      "verbnet.organization"
+    ]
+  },
+  {
+    "id": "organization.n.01+illicit.a.01",
+    "base_synset": "organization.n.01",
+    "modifier_synset": "illicit.a.01",
+    "corpus_labels": [
+      "framenet.Illicit_organization"
+    ]
+  },
+  {
+    "id": "organization.n.01+military.a.01",
+    "base_synset": "organization.n.01",
+    "modifier_synset": "military.a.01",
+    "corpus_labels": [
+      "framenet.Military_organization"
+    ]
+  },
+  {
+    "id": "organization.n.01+parent.n.01",
+    "base_synset": "organization.n.01",
+    "modifier_synset": "parent.n.01",
+    "corpus_labels": [
+      "framenet.Parent_organization"
+    ]
+  },
+  {
+    "id": "orientation.n.01",
+    "base_synset": "orientation.n.01",
+    "corpus_labels": [
+      "framenet.Orientation"
+    ]
+  },
+  {
+    "id": "outside.n.01",
+    "base_synset": "outside.n.01",
+    "corpus_labels": [
+      "framenet.Exterior"
+    ]
+  },
+  {
+    "id": "owner.n.01",
+    "base_synset": "owner.n.01",
+    "corpus_labels": [
+      "framenet.Owner",
+      "framenet.Proprietor"
+    ]
+  },
+  {
+    "id": "owner.n.01+money.n.01",
+    "base_synset": "owner.n.01",
+    "modifier_synset": "money.n.01",
+    "corpus_labels": [
+      "framenet.Money_owner"
+    ]
+  },
+  {
+    "id": "owner.n.01+original.s.01",
+    "base_synset": "owner.n.01",
+    "modifier_synset": "original.s.01",
+    "corpus_labels": [
+      "framenet.Original_owner"
+    ]
+  },
+  {
+    "id": "owner.n.02",
+    "base_synset": "owner.n.02",
+    "corpus_labels": [
+      "framenet.Possessor"
+    ]
+  },
+  {
+    "id": "owner.n.02+container.n.01",
+    "base_synset": "owner.n.02",
+    "modifier_synset": "container.n.01",
+    "corpus_labels": [
+      "framenet.Container_possessor"
+    ]
+  },
+  {
+    "id": "paradigm.n.01",
+    "base_synset": "paradigm.n.01",
+    "corpus_labels": [
+      "framenet.Paradigm"
+    ]
+  },
+  {
+    "id": "parameter.n.01",
+    "base_synset": "parameter.n.01",
+    "corpus_labels": [
+      "framenet.Parameter"
+    ]
+  },
+  {
+    "id": "parent.n.01",
+    "base_synset": "parent.n.01",
+    "corpus_labels": [
+      "framenet.Parents"
+    ]
+  },
+  {
+    "id": "part.n.01",
+    "base_synset": "part.n.01",
+    "corpus_labels": [
+      "framenet.Part",
+      "framenet.Part_1",
+      "framenet.Part_2",
+      "framenet.Portion"
+    ]
+  },
+  {
+    "id": "part.n.01+building.n.01",
+    "base_synset": "part.n.01",
+    "modifier_synset": "building.n.01",
+    "corpus_labels": [
+      "framenet.Building_part"
+    ]
+  },
+  {
+    "id": "part.n.01+form.n.01",
+    "base_synset": "part.n.01",
+    "modifier_synset": "form.n.01",
+    "corpus_labels": [
+      "framenet.Part_of_form"
+    ]
+  },
+  {
+    "id": "part.n.01+vehicle.n.01",
+    "base_synset": "part.n.01",
+    "modifier_synset": "vehicle.n.01",
+    "corpus_labels": [
+      "verbnet.vehicle_part"
+    ]
+  },
+  {
+    "id": "part.n.03+body.n.01",
+    "base_synset": "part.n.03",
+    "modifier_synset": "body.n.01",
+    "corpus_labels": [
+      "wordnet.body_part"
+    ]
+  },
+  {
+    "id": "participant.n.01",
+    "base_synset": "participant.n.01",
+    "corpus_labels": [
+      "framenet.Co-participant",
+      "framenet.Participant",
+      "framenet.Participant1",
+      "framenet.Participant2",
+      "framenet.Participant_1",
+      "framenet.Participant_2",
+      "framenet.Participants"
+    ]
+  },
+  {
+    "id": "participant.n.01+focal.s.01",
+    "base_synset": "participant.n.01",
+    "modifier_synset": "focal.s.01",
+    "corpus_labels": [
+      "framenet.Focal_participant"
+    ]
+  },
+  {
+    "id": "parts.n.01",
+    "base_synset": "parts.n.01",
+    "corpus_labels": [
+      "framenet.Parts"
+    ]
+  },
+  {
+    "id": "parts.n.01+constituent.s.01",
+    "base_synset": "parts.n.01",
+    "modifier_synset": "constituent.s.01",
+    "corpus_labels": [
+      "framenet.Constituent_parts"
+    ]
+  },
+  {
+    "id": "party.n.01",
+    "base_synset": "party.n.01",
+    "corpus_labels": [
+      "framenet.Parties",
+      "framenet.Party",
+      "framenet.Party_1",
+      "framenet.Party_2"
+    ]
+  },
+  {
+    "id": "party.n.01+affected.a.01",
+    "base_synset": "party.n.01",
+    "modifier_synset": "affected.a.01",
+    "corpus_labels": [
+      "framenet.Affected_party"
+    ]
+  },
+  {
+    "id": "party.n.01+interested.a.01",
+    "base_synset": "party.n.01",
+    "modifier_synset": "interested.a.01",
+    "corpus_labels": [
+      "framenet.Interested_party"
+    ]
+  },
+  {
+    "id": "party.n.01+obligated.a.01",
+    "base_synset": "party.n.01",
+    "modifier_synset": "obligated.a.01",
+    "corpus_labels": [
+      "framenet.Obligated_party"
+    ]
+  },
+  {
+    "id": "party.n.01+owe.v.01",
+    "base_synset": "party.n.01",
+    "modifier_synset": "owe.v.01",
+    "corpus_labels": [
+      "framenet.Owed_party"
+    ]
+  },
+  {
+    "id": "party.n.01+profit.v.01",
+    "base_synset": "party.n.01",
+    "modifier_synset": "profit.v.01",
+    "corpus_labels": [
+      "framenet.Benefited_party"
+    ]
+  },
+  {
+    "id": "party.n.01+responsible.a.01",
+    "base_synset": "party.n.01",
+    "modifier_synset": "responsible.a.01",
+    "corpus_labels": [
+      "framenet.Responsible_party"
+    ]
+  },
+  {
+    "id": "passive_voice.n.01+perceiver.n.01",
+    "base_synset": "passive_voice.n.01",
+    "modifier_synset": "perceiver.n.01",
+    "corpus_labels": [
+      "framenet.Perceiver_passive"
+    ]
+  },
+  {
+    "id": "path.n.03",
+    "base_synset": "path.n.03",
+    "corpus_labels": [
+      "framenet.Itinerary",
+      "framenet.Route"
+    ]
+  },
+  {
+    "id": "patrol.n.01",
+    "base_synset": "patrol.n.01",
+    "corpus_labels": [
+      "framenet.Patrol"
+    ]
+  },
+  {
+    "id": "payer.n.01",
+    "base_synset": "payer.n.01",
+    "corpus_labels": [
+      "framenet.Payer"
+    ]
+  },
+  {
+    "id": "payment.n.01",
+    "base_synset": "payment.n.01",
+    "corpus_labels": [
+      "framenet.Payment"
+    ]
+  },
+  {
+    "id": "penal_institution.n.01",
+    "base_synset": "penal_institution.n.01",
+    "corpus_labels": [
+      "framenet.Penal_institution"
+    ]
+  },
+  {
+    "id": "perceiver.n.01",
+    "base_synset": "perceiver.n.01",
+    "corpus_labels": [
+      "framenet.Perceiver",
+      "framenet.Perceiver_agentive"
+    ]
+  },
+  {
+    "id": "perceiver.n.01+intended.a.01",
+    "base_synset": "perceiver.n.01",
+    "modifier_synset": "intended.a.01",
+    "corpus_labels": [
+      "framenet.Intended_perceiver"
+    ]
+  },
+  {
+    "id": "perceiver.n.01+potential.a.01",
+    "base_synset": "perceiver.n.01",
+    "modifier_synset": "potential.a.01",
+    "corpus_labels": [
+      "framenet.Potential_observer"
+    ]
+  },
+  {
+    "id": "percept.n.01",
+    "base_synset": "percept.n.01",
+    "corpus_labels": [
+      "framenet.Percept"
+    ]
+  },
+  {
+    "id": "performance.n.01",
+    "base_synset": "performance.n.01",
+    "corpus_labels": [
+      "framenet.Performance"
+    ]
+  },
+  {
+    "id": "performer.n.01",
+    "base_synset": "performer.n.01",
+    "corpus_labels": [
+      "framenet.Performer",
+      "framenet.Performer1",
+      "framenet.Performer2"
+    ]
+  },
+  {
+    "id": "perpetrator.n.01",
+    "base_synset": "perpetrator.n.01",
+    "corpus_labels": [
+      "framenet.Perpetrator"
+    ]
+  },
+  {
+    "id": "person.n.01",
+    "base_synset": "person.n.01",
+    "corpus_labels": [
+      "framenet.Individual",
+      "framenet.Individual_1",
+      "framenet.Individual_2",
+      "framenet.Individuals",
+      "framenet.Person"
+    ]
+  },
+  {
+    "id": "person.n.01+accompanied.a.02",
+    "base_synset": "person.n.01",
+    "modifier_synset": "accompanied.a.02",
+    "corpus_labels": [
+      "framenet.Attended_person"
+    ]
+  },
+  {
+    "id": "person.n.01+adorned.a.01",
+    "base_synset": "person.n.01",
+    "modifier_synset": "adorned.a.01",
+    "corpus_labels": [
+      "framenet.Decorated_individual"
+    ]
+  },
+  {
+    "id": "person.n.01+dependent.a.01",
+    "base_synset": "person.n.01",
+    "modifier_synset": "dependent.a.01",
+    "corpus_labels": [
+      "framenet.Dependent_individual"
+    ]
+  },
+  {
+    "id": "person.n.01+execute.v.01",
+    "base_synset": "person.n.01",
+    "modifier_synset": "execute.v.01",
+    "semantic_role": "affected_role.n.01",
+    "corpus_labels": [
+      "framenet.Executed"
+    ]
+  },
+  {
+    "id": "person.n.01+needed.s.01",
+    "base_synset": "person.n.01",
+    "modifier_synset": "needed.s.01",
+    "corpus_labels": [
+      "framenet.Required_individual"
+    ]
+  },
+  {
+    "id": "person.n.01+other.a.01",
+    "base_synset": "person.n.01",
+    "modifier_synset": "other.a.01",
+    "corpus_labels": [
+      "framenet.Other"
+    ]
+  },
+  {
+    "id": "person.n.01+treated.a.01",
+    "base_synset": "person.n.01",
+    "modifier_synset": "treated.a.01",
+    "corpus_labels": [
+      "framenet.Treated_individual"
+    ]
+  },
+  {
+    "id": "phase.n.01",
+    "base_synset": "phase.n.01",
+    "corpus_labels": [
+      "framenet.Phase"
+    ]
+  },
+  {
+    "id": "phase.n.01+preparatory.s.01",
+    "base_synset": "phase.n.01",
+    "modifier_synset": "preparatory.s.01",
+    "corpus_labels": [
+      "framenet.Preparatory_phase"
+    ]
+  },
+  {
+    "id": "phenomenon.n.01",
+    "base_synset": "phenomenon.n.01",
+    "corpus_labels": [
+      "framenet.Phenomena",
+      "framenet.Phenomenon",
+      "framenet.Phenomenon_1",
+      "framenet.Phenomenon_2"
+    ]
+  },
+  {
+    "id": "phenomenon.n.01+bespeak.v.01",
+    "base_synset": "phenomenon.n.01",
+    "modifier_synset": "bespeak.v.01",
+    "corpus_labels": [
+      "framenet.Indicated"
+    ]
+  },
+  {
+    "id": "phenomenon.n.01+future.a.01",
+    "base_synset": "phenomenon.n.01",
+    "modifier_synset": "future.a.01",
+    "corpus_labels": [
+      "framenet.Future_phenomenon"
+    ]
+  },
+  {
+    "id": "phenomenon.n.01+predictive.s.01",
+    "base_synset": "phenomenon.n.01",
+    "modifier_synset": "predictive.s.01",
+    "corpus_labels": [
+      "framenet.Predictive_phenomenon"
+    ]
+  },
+  {
+    "id": "phenomenon.n.01+sought.a.01",
+    "base_synset": "phenomenon.n.01",
+    "modifier_synset": "sought.a.01",
+    "corpus_labels": [
+      "framenet.Sought_phenomenon"
+    ]
+  },
+  {
+    "id": "physical_entity.n.01",
+    "base_synset": "physical_entity.n.01",
+    "corpus_labels": [
+      "framenet.Physical_entity",
+      "verbnet.concrete"
+    ]
+  },
+  {
+    "id": "physical_entity.n.01+compare.v.03",
+    "base_synset": "physical_entity.n.01",
+    "modifier_synset": "compare.v.03",
+    "corpus_labels": [
+      "framenet.Comparand"
+    ]
+  },
+  {
+    "id": "picker.n.01",
+    "base_synset": "picker.n.01",
+    "corpus_labels": [
+      "framenet.Selector"
+    ]
+  },
+  {
+    "id": "picture.n.01",
+    "base_synset": "picture.n.01",
+    "corpus_labels": [
+      "framenet.Picture"
+    ]
+  },
+  {
+    "id": "piece.n.01",
+    "base_synset": "piece.n.01",
+    "corpus_labels": [
+      "framenet.Piece",
+      "framenet.Pieces"
+    ]
+  },
+  {
+    "id": "pivot.n.01",
+    "base_synset": "pivot.n.01",
+    "corpus_labels": [
+      "propbank.Pivot",
+      "propbank.pivot",
+      "verbnet.Pivot"
+    ]
+  },
+  {
+    "id": "plan.n.01",
+    "base_synset": "plan.n.01",
+    "corpus_labels": [
+      "framenet.Plan"
+    ]
+  },
+  {
+    "id": "plant.n.01",
+    "base_synset": "plant.n.01",
+    "corpus_labels": [
+      "framenet.Plant"
+    ]
+  },
+  {
+    "id": "player.n.01",
+    "base_synset": "player.n.01",
+    "corpus_labels": [
+      "framenet.Player"
+    ]
+  },
+  {
+    "id": "plural.n.01",
+    "base_synset": "plural.n.01",
+    "corpus_labels": [
+      "verbnet.plural"
+    ]
+  },
+  {
+    "id": "point.n.01+contact.n.01",
+    "base_synset": "point.n.01",
+    "modifier_synset": "contact.n.01",
+    "corpus_labels": [
+      "framenet.Point_of_contact"
+    ]
+  },
+  {
+    "id": "point.n.01+fire.n.02",
+    "base_synset": "point.n.01",
+    "modifier_synset": "fire.n.02",
+    "corpus_labels": [
+      "framenet.Firing_point"
+    ]
+  },
+  {
+    "id": "point_of_view.n.01",
+    "base_synset": "point_of_view.n.01",
+    "corpus_labels": [
+      "framenet.Point_of_view",
+      "framenet.Viewpoint"
+    ]
+  },
+  {
+    "id": "population.n.01",
+    "base_synset": "population.n.01",
+    "corpus_labels": [
+      "framenet.Population"
+    ]
+  },
+  {
+    "id": "portal.n.01",
+    "base_synset": "portal.n.01",
+    "corpus_labels": [
+      "framenet.Portal"
+    ]
+  },
+  {
+    "id": "portal.n.01+container.n.01",
+    "base_synset": "portal.n.01",
+    "modifier_synset": "container.n.01",
+    "corpus_labels": [
+      "framenet.Container_portal"
+    ]
+  },
+  {
+    "id": "position.n.01",
+    "base_synset": "position.n.01",
+    "corpus_labels": [
+      "framenet.Position"
+    ]
+  },
+  {
+    "id": "possession.n.01",
+    "base_synset": "possession.n.01",
+    "corpus_labels": [
+      "framenet.Possession"
+    ]
+  },
+  {
+    "id": "possibility.n.01",
+    "base_synset": "possibility.n.01",
+    "corpus_labels": [
+      "framenet.Possibilities"
+    ]
+  },
+  {
+    "id": "possibility.n.01+opposite.s.01",
+    "base_synset": "possibility.n.01",
+    "modifier_synset": "opposite.s.01",
+    "corpus_labels": [
+      "framenet.Opposite_possibility"
+    ]
+  },
+  {
+    "id": "possibility.n.01+profile.v.01",
+    "base_synset": "possibility.n.01",
+    "modifier_synset": "profile.v.01",
+    "corpus_labels": [
+      "framenet.Profiled_possibility"
+    ]
+  },
+  {
+    "id": "post.n.01",
+    "base_synset": "post.n.01",
+    "corpus_labels": [
+      "framenet.Post"
+    ]
+  },
+  {
+    "id": "practice.n.01",
+    "base_synset": "practice.n.01",
+    "corpus_labels": [
+      "framenet.Practice"
+    ]
+  },
+  {
+    "id": "practitioner.n.01",
+    "base_synset": "practitioner.n.01",
+    "corpus_labels": [
+      "framenet.Practitioner"
+    ]
+  },
+  {
+    "id": "precipitation.n.01",
+    "base_synset": "precipitation.n.01",
+    "corpus_labels": [
+      "framenet.Precipitation"
+    ]
+  },
+  {
+    "id": "preciseness.n.02",
+    "base_synset": "preciseness.n.02",
+    "corpus_labels": [
+      "framenet.Precision"
+    ]
+  },
+  {
+    "id": "predicate.n.01",
+    "base_synset": "predicate.n.01",
+    "corpus_labels": [
+      "framenet.Predicate",
+      "propbank.Predicate",
+      "propbank.prd",
+      "propbank.predicate",
+      "verbnet.Predicate"
+    ]
+  },
+  {
+    "id": "presentation.n.01",
+    "base_synset": "presentation.n.01",
+    "corpus_labels": [
+      "framenet.Presentation"
+    ]
+  },
+  {
+    "id": "principle.n.01",
+    "base_synset": "principle.n.01",
+    "corpus_labels": [
+      "framenet.Principle"
+    ]
+  },
+  {
+    "id": "principle.n.01+binding.s.01",
+    "base_synset": "principle.n.01",
+    "modifier_synset": "binding.s.01",
+    "corpus_labels": [
+      "framenet.Binding_principle"
+    ]
+  },
+  {
+    "id": "principle.n.05",
+    "base_synset": "principle.n.05",
+    "corpus_labels": [
+      "framenet.Precept"
+    ]
+  },
+  {
+    "id": "prison.n.01",
+    "base_synset": "prison.n.01",
+    "corpus_labels": [
+      "framenet.Prison"
+    ]
+  },
+  {
+    "id": "prisoner.n.01",
+    "base_synset": "prisoner.n.01",
+    "corpus_labels": [
+      "framenet.Captive",
+      "framenet.Prisoner"
+    ]
+  },
+  {
+    "id": "prize.n.01",
+    "base_synset": "prize.n.01",
+    "corpus_labels": [
+      "framenet.Prize"
+    ]
+  },
+  {
+    "id": "problem.n.01",
+    "base_synset": "problem.n.01",
+    "corpus_labels": [
+      "framenet.Problem"
+    ]
+  },
+  {
+    "id": "procedure.n.01",
+    "base_synset": "procedure.n.01",
+    "corpus_labels": [
+      "framenet.Process"
+    ]
+  },
+  {
+    "id": "production.n.01",
+    "base_synset": "production.n.01",
+    "corpus_labels": [
+      "framenet.Production"
+    ]
+  },
+  {
+    "id": "professional.n.01",
+    "base_synset": "professional.n.01",
+    "corpus_labels": [
+      "framenet.Professional"
+    ]
+  },
+  {
+    "id": "professional.n.01+medical.a.01",
+    "base_synset": "professional.n.01",
+    "modifier_synset": "medical.a.01",
+    "corpus_labels": [
+      "framenet.Medical_professional"
+    ]
+  },
+  {
+    "id": "profile.n.01+temporal.s.01",
+    "base_synset": "profile.n.01",
+    "modifier_synset": "temporal.s.01",
+    "corpus_labels": [
+      "framenet.Temporal_profile"
+    ]
+  },
+  {
+    "id": "projectile.n.01",
+    "base_synset": "projectile.n.01",
+    "corpus_labels": [
+      "framenet.Projectile"
+    ]
+  },
+  {
+    "id": "prop.n.01+case.n.01",
+    "base_synset": "prop.n.01",
+    "modifier_synset": "case.n.01",
+    "corpus_labels": [
+      "framenet.Instance_prop"
+    ]
+  },
+  {
+    "id": "prop.n.01+part.n.01",
+    "base_synset": "prop.n.01",
+    "modifier_synset": "part.n.01",
+    "corpus_labels": [
+      "framenet.Part_prop"
+    ]
+  },
+  {
+    "id": "prop.n.01+piece.n.01",
+    "base_synset": "prop.n.01",
+    "modifier_synset": "piece.n.01",
+    "corpus_labels": [
+      "framenet.Piece_prop"
+    ]
+  },
+  {
+    "id": "prop.n.01+q.n.01",
+    "base_synset": "prop.n.01",
+    "modifier_synset": "q.n.01",
+    "corpus_labels": [
+      "framenet.Q_prop"
+    ]
+  },
+  {
+    "id": "prop.n.01+shape.n.01",
+    "base_synset": "prop.n.01",
+    "modifier_synset": "shape.n.01",
+    "corpus_labels": [
+      "framenet.Shape_prop"
+    ]
+  },
+  {
+    "id": "property.n.01",
+    "base_synset": "property.n.01",
+    "corpus_labels": [
+      "framenet.Property"
+    ]
+  },
+  {
+    "id": "property.n.01+aggregate.s.01",
+    "base_synset": "property.n.01",
+    "modifier_synset": "aggregate.s.01",
+    "corpus_labels": [
+      "framenet.Aggregate_property"
+    ]
+  },
+  {
+    "id": "property.n.01+hair.n.01",
+    "base_synset": "property.n.01",
+    "modifier_synset": "hair.n.01",
+    "corpus_labels": [
+      "framenet.Hair_property"
+    ]
+  },
+  {
+    "id": "property.n.01+item.n.01",
+    "base_synset": "property.n.01",
+    "modifier_synset": "item.n.01",
+    "corpus_labels": [
+      "framenet.Item_property"
+    ]
+  },
+  {
+    "id": "property.n.01+subpart.n.01",
+    "base_synset": "property.n.01",
+    "modifier_synset": "subpart.n.01",
+    "corpus_labels": [
+      "framenet.Subpart_property"
+    ]
+  },
+  {
+    "id": "property.n.01+tested.s.01",
+    "base_synset": "property.n.01",
+    "modifier_synset": "tested.s.01",
+    "corpus_labels": [
+      "framenet.Tested_property"
+    ]
+  },
+  {
+    "id": "property.n.01+type.n.01",
+    "base_synset": "property.n.01",
+    "modifier_synset": "type.n.01",
+    "corpus_labels": [
+      "framenet.Type_property"
+    ]
+  },
+  {
+    "id": "property.n.04",
+    "base_synset": "property.n.04",
+    "corpus_labels": [
+      "framenet.Attribute",
+      "propbank.Attribute",
+      "propbank.attribute",
+      "verbnet.Attribute"
+    ]
+  },
+  {
+    "id": "property.n.04+centripetal.s.03",
+    "base_synset": "property.n.04",
+    "modifier_synset": "centripetal.s.03",
+    "corpus_labels": [
+      "framenet.Sensory_attribute"
+    ]
+  },
+  {
+    "id": "property.n.04+gradable.s.01",
+    "base_synset": "property.n.04",
+    "modifier_synset": "gradable.s.01",
+    "corpus_labels": [
+      "framenet.Gradable_attribute"
+    ]
+  },
+  {
+    "id": "property.n.04+profile.v.01",
+    "base_synset": "property.n.04",
+    "modifier_synset": "profile.v.01",
+    "corpus_labels": [
+      "framenet.Profiled_attribute"
+    ]
+  },
+  {
+    "id": "property.n.04+standard.a.01",
+    "base_synset": "property.n.04",
+    "modifier_synset": "standard.a.01",
+    "corpus_labels": [
+      "framenet.Standard_attribute"
+    ]
+  },
+  {
+    "id": "proposal.n.01",
+    "base_synset": "proposal.n.01",
+    "corpus_labels": [
+      "framenet.Proposal"
+    ]
+  },
+  {
+    "id": "proposition.n.01",
+    "base_synset": "proposition.n.01",
+    "corpus_labels": [
+      "framenet.Proposition",
+      "propbank.Proposition"
+    ]
+  },
+  {
+    "id": "proposition.n.01+contradict.v.01",
+    "base_synset": "proposition.n.01",
+    "modifier_synset": "contradict.v.01",
+    "corpus_labels": [
+      "framenet.Negated_proposition"
+    ]
+  },
+  {
+    "id": "prosecution.n.01",
+    "base_synset": "prosecution.n.01",
+    "corpus_labels": [
+      "framenet.Prosecution"
+    ]
+  },
+  {
+    "id": "protection.n.01",
+    "base_synset": "protection.n.01",
+    "corpus_labels": [
+      "framenet.Protection"
+    ]
+  },
+  {
+    "id": "publisher.n.01",
+    "base_synset": "publisher.n.01",
+    "corpus_labels": [
+      "framenet.Publisher"
+    ]
+  },
+  {
+    "id": "punishment.n.01",
+    "base_synset": "punishment.n.01",
+    "corpus_labels": [
+      "framenet.Punishment"
+    ]
+  },
+  {
+    "id": "punishment.n.01+new.a.01",
+    "base_synset": "punishment.n.01",
+    "modifier_synset": "new.a.01",
+    "corpus_labels": [
+      "framenet.New_punishment"
+    ]
+  },
+  {
+    "id": "punishment.n.01+original.s.01",
+    "base_synset": "punishment.n.01",
+    "modifier_synset": "original.s.01",
+    "corpus_labels": [
+      "framenet.Original_punishment"
+    ]
+  },
+  {
+    "id": "purpose.n.01",
+    "base_synset": "purpose.n.01",
+    "corpus_labels": [
+      "framenet.Purpose",
+      "propbank.prp"
+    ]
+  },
+  {
+    "id": "purpose.n.01+bigger.s.01",
+    "base_synset": "purpose.n.01",
+    "modifier_synset": "bigger.s.01",
+    "corpus_labels": [
+      "framenet.Larger_purpose"
+    ]
+  },
+  {
+    "id": "purpose.n.01+built-in.s.01",
+    "base_synset": "purpose.n.01",
+    "modifier_synset": "built-in.s.01",
+    "corpus_labels": [
+      "framenet.Inherent_purpose"
+    ]
+  },
+  {
+    "id": "purpose.n.01+donor.n.01",
+    "base_synset": "purpose.n.01",
+    "modifier_synset": "donor.n.01",
+    "corpus_labels": [
+      "framenet.Purpose_of_donor"
+    ]
+  },
+  {
+    "id": "purpose.n.01+event.n.01",
+    "base_synset": "purpose.n.01",
+    "modifier_synset": "event.n.01",
+    "corpus_labels": [
+      "framenet.Purpose_of_event"
+    ]
+  },
+  {
+    "id": "purpose.n.01+imposed.s.01",
+    "base_synset": "purpose.n.01",
+    "modifier_synset": "imposed.s.01",
+    "corpus_labels": [
+      "framenet.Imposed_purpose"
+    ]
+  },
+  {
+    "id": "purpose.n.01+subject.n.01",
+    "base_synset": "purpose.n.01",
+    "modifier_synset": "subject.n.01",
+    "corpus_labels": [
+      "framenet.Purpose_of_theme"
+    ]
+  },
+  {
+    "id": "pursuer.n.01",
+    "base_synset": "pursuer.n.01",
+    "corpus_labels": [
+      "framenet.Pursuer"
+    ]
+  },
+  {
+    "id": "qualification.n.01",
+    "base_synset": "qualification.n.01",
+    "corpus_labels": [
+      "framenet.Qualification"
+    ]
+  },
+  {
+    "id": "qualifier.n.01+color.a.01",
+    "base_synset": "qualifier.n.01",
+    "modifier_synset": "color.a.01",
+    "corpus_labels": [
+      "framenet.Color_qualifier"
+    ]
+  },
+  {
+    "id": "qualifier.n.01+position.n.01",
+    "base_synset": "qualifier.n.01",
+    "modifier_synset": "position.n.01",
+    "corpus_labels": [
+      "framenet.Position_qualifier"
+    ]
+  },
+  {
+    "id": "quality.n.01",
+    "base_synset": "quality.n.01",
+    "corpus_labels": [
+      "framenet.Quality"
+    ]
+  },
+  {
+    "id": "quality.n.01+concluding.s.01",
+    "base_synset": "quality.n.01",
+    "modifier_synset": "concluding.s.01",
+    "corpus_labels": [
+      "framenet.Final_quality"
+    ]
+  },
+  {
+    "id": "quality.n.01+initial.s.01",
+    "base_synset": "quality.n.01",
+    "modifier_synset": "initial.s.01",
+    "corpus_labels": [
+      "framenet.Initial_quality"
+    ]
+  },
+  {
+    "id": "quantification.n.01+region.n.01",
+    "base_synset": "quantification.n.01",
+    "modifier_synset": "region.n.01",
+    "corpus_labels": [
+      "framenet.Region_quantification"
+    ]
+  },
+  {
+    "id": "question.n.01",
+    "base_synset": "question.n.01",
+    "corpus_labels": [
+      "framenet.Question",
+      "verbnet.question"
+    ]
+  },
+  {
+    "id": "quotation_mark.n.01",
+    "base_synset": "quotation_mark.n.01",
+    "corpus_labels": [
+      "framenet.Quote"
+    ]
+  },
+  {
+    "id": "radio_beam.n.01",
+    "base_synset": "radio_beam.n.01",
+    "corpus_labels": [
+      "framenet.Beam"
+    ]
+  },
+  {
+    "id": "rank.n.01",
+    "base_synset": "rank.n.01",
+    "corpus_labels": [
+      "framenet.Rank"
+    ]
+  },
+  {
+    "id": "rate.n.01",
+    "base_synset": "rate.n.01",
+    "corpus_labels": [
+      "framenet.Rate"
+    ]
+  },
+  {
+    "id": "rate_of_exchange.n.01",
+    "base_synset": "rate_of_exchange.n.01",
+    "corpus_labels": [
+      "framenet.Exchange_rate"
+    ]
+  },
+  {
+    "id": "ratio.n.01",
+    "base_synset": "ratio.n.01",
+    "corpus_labels": [
+      "framenet.Ratio"
+    ]
+  },
+  {
+    "id": "reader.n.01",
+    "base_synset": "reader.n.01",
+    "corpus_labels": [
+      "framenet.Reader"
+    ]
+  },
+  {
+    "id": "realization.n.01+formal.a.01",
+    "base_synset": "realization.n.01",
+    "modifier_synset": "formal.a.01",
+    "corpus_labels": [
+      "framenet.Formal_realization"
+    ]
+  },
+  {
+    "id": "reason.n.01",
+    "base_synset": "reason.n.01",
+    "corpus_labels": [
+      "framenet.Reason"
+    ]
+  },
+  {
+    "id": "rebel.n.01",
+    "base_synset": "rebel.n.01",
+    "corpus_labels": [
+      "framenet.Rebel"
+    ]
+  },
+  {
+    "id": "recipient_role.n.01",
+    "base_synset": "recipient_role.n.01",
+    "corpus_labels": [
+      "framenet.Recipient",
+      "framenet.Recipients",
+      "propbank.Recipient",
+      "propbank.recipient",
+      "verbnet.Recipient"
+    ]
+  },
+  {
+    "id": "recipient_role.n.01+potential.a.01",
+    "base_synset": "recipient_role.n.01",
+    "modifier_synset": "potential.a.01",
+    "corpus_labels": [
+      "framenet.Potential_recipient"
+    ]
+  },
+  {
+    "id": "reciprocation.n.01",
+    "base_synset": "reciprocation.n.01",
+    "corpus_labels": [
+      "framenet.Reciprocation"
+    ]
+  },
+  {
+    "id": "recognition.n.03+academic.a.01",
+    "base_synset": "recognition.n.03",
+    "modifier_synset": "academic.a.01",
+    "corpus_labels": [
+      "framenet.Intended_academic_credit"
+    ]
+  },
+  {
+    "id": "recompense.n.01",
+    "base_synset": "recompense.n.01",
+    "corpus_labels": [
+      "framenet.Countertransfer"
+    ]
+  },
+  {
+    "id": "record.n.01",
+    "base_synset": "record.n.01",
+    "corpus_labels": [
+      "framenet.Record"
+    ]
+  },
+  {
+    "id": "recorder.n.01",
+    "base_synset": "recorder.n.01",
+    "corpus_labels": [
+      "framenet.Recorder"
+    ]
+  },
+  {
+    "id": "reference_point.n.01",
+    "base_synset": "reference_point.n.01",
+    "corpus_labels": [
+      "framenet.Reference_point"
+    ]
+  },
+  {
+    "id": "referent.n.01",
+    "base_synset": "referent.n.01",
+    "corpus_labels": [
+      "framenet.Referent"
+    ]
+  },
+  {
+    "id": "referent.n.01+intended.a.01",
+    "base_synset": "referent.n.01",
+    "modifier_synset": "intended.a.01",
+    "corpus_labels": [
+      "framenet.Intended_referent"
+    ]
+  },
+  {
+    "id": "referent.n.01+unsolved.a.01",
+    "base_synset": "referent.n.01",
+    "modifier_synset": "unsolved.a.01",
+    "corpus_labels": [
+      "framenet.Unresolved_referent"
+    ]
+  },
+  {
+    "id": "reflexive_pronoun.n.01",
+    "base_synset": "reflexive_pronoun.n.01",
+    "corpus_labels": [
+      "propbank.reflexive",
+      "verbnet.Reflexive"
+    ]
+  },
+  {
+    "id": "refreshment.n.01",
+    "base_synset": "refreshment.n.01",
+    "corpus_labels": [
+      "framenet.Refreshment"
+    ]
+  },
+  {
+    "id": "region.n.01",
+    "base_synset": "region.n.01",
+    "corpus_labels": [
+      "framenet.Subregion",
+      "verbnet.region"
+    ]
+  },
+  {
+    "id": "region.n.01+body_part.n.01",
+    "base_synset": "region.n.01",
+    "modifier_synset": "body_part.n.01",
+    "corpus_labels": [
+      "framenet.Subregion_bodypart"
+    ]
+  },
+  {
+    "id": "region.n.01+enclosed.a.01",
+    "base_synset": "region.n.01",
+    "modifier_synset": "enclosed.a.01",
+    "corpus_labels": [
+      "framenet.Enclosed_region"
+    ]
+  },
+  {
+    "id": "region.n.01+political.a.01",
+    "base_synset": "region.n.01",
+    "modifier_synset": "political.a.01",
+    "corpus_labels": [
+      "framenet.Political_region"
+    ]
+  },
+  {
+    "id": "region.n.01+profile.v.01",
+    "base_synset": "region.n.01",
+    "modifier_synset": "profile.v.01",
+    "corpus_labels": [
+      "framenet.Distant_profiled_region",
+      "framenet.Near_profiled_region",
+      "framenet.Profiled_region"
+    ]
+  },
+  {
+    "id": "relation.n.01",
+    "base_synset": "relation.n.01",
+    "corpus_labels": [
+      "framenet.Relation"
+    ]
+  },
+  {
+    "id": "relationship.n.01",
+    "base_synset": "relationship.n.01",
+    "corpus_labels": [
+      "framenet.Relationship"
+    ]
+  },
+  {
+    "id": "relative.n.01",
+    "base_synset": "relative.n.01",
+    "corpus_labels": [
+      "framenet.Alter",
+      "framenet.Relatives"
+    ]
+  },
+  {
+    "id": "relay.n.01",
+    "base_synset": "relay.n.01",
+    "corpus_labels": [
+      "framenet.Relay"
+    ]
+  },
+  {
+    "id": "religion.n.01",
+    "base_synset": "religion.n.01",
+    "corpus_labels": [
+      "framenet.Religion"
+    ]
+  },
+  {
+    "id": "remainder.n.01",
+    "base_synset": "remainder.n.01",
+    "corpus_labels": [
+      "framenet.Remainder",
+      "framenet.Rest"
+    ]
+  },
+  {
+    "id": "representation.n.01",
+    "base_synset": "representation.n.01",
+    "corpus_labels": [
+      "framenet.Representation"
+    ]
+  },
+  {
+    "id": "representation.n.01+beginning.n.04",
+    "base_synset": "representation.n.01",
+    "modifier_synset": "beginning.n.04",
+    "corpus_labels": [
+      "framenet.Source_representation"
+    ]
+  },
+  {
+    "id": "representation.n.01+target.n.01",
+    "base_synset": "representation.n.01",
+    "modifier_synset": "target.n.01",
+    "corpus_labels": [
+      "framenet.Target_representation"
+    ]
+  },
+  {
+    "id": "representative.n.01",
+    "base_synset": "representative.n.01",
+    "corpus_labels": [
+      "framenet.Representative"
+    ]
+  },
+  {
+    "id": "request.n.01+expected.a.01",
+    "base_synset": "request.n.01",
+    "modifier_synset": "expected.a.01",
+    "corpus_labels": [
+      "framenet.Expected_request"
+    ]
+  },
+  {
+    "id": "requirement.n.01",
+    "base_synset": "requirement.n.01",
+    "corpus_labels": [
+      "framenet.Requirement",
+      "framenet.Requirements"
+    ]
+  },
+  {
+    "id": "research_worker.n.01",
+    "base_synset": "research_worker.n.01",
+    "corpus_labels": [
+      "framenet.Investigator",
+      "framenet.Researcher"
+    ]
+  },
+  {
+    "id": "residence.n.01",
+    "base_synset": "residence.n.01",
+    "corpus_labels": [
+      "framenet.Residence"
+    ]
+  },
+  {
+    "id": "resident.n.01",
+    "base_synset": "resident.n.01",
+    "corpus_labels": [
+      "framenet.Co_resident",
+      "framenet.Occupant",
+      "framenet.Resident",
+      "framenet.Residents"
+    ]
+  },
+  {
+    "id": "resident.n.01+bespeak.v.01",
+    "base_synset": "resident.n.01",
+    "modifier_synset": "bespeak.v.01",
+    "corpus_labels": [
+      "framenet.Indicated_resident"
+    ]
+  },
+  {
+    "id": "resident.n.01+known.a.01",
+    "base_synset": "resident.n.01",
+    "modifier_synset": "known.a.01",
+    "corpus_labels": [
+      "framenet.Known_resident"
+    ]
+  },
+  {
+    "id": "resource.n.01",
+    "base_synset": "resource.n.01",
+    "corpus_labels": [
+      "framenet.Resource"
+    ]
+  },
+  {
+    "id": "respondent.n.02",
+    "base_synset": "respondent.n.02",
+    "corpus_labels": [
+      "framenet.Responder"
+    ]
+  },
+  {
+    "id": "response.n.01",
+    "base_synset": "response.n.01",
+    "corpus_labels": [
+      "framenet.Response"
+    ]
+  },
+  {
+    "id": "result.n.03",
+    "base_synset": "result.n.03",
+    "corpus_labels": [
+      "framenet.Outcome"
+    ]
+  },
+  {
+    "id": "result.n.03+bad.a.01",
+    "base_synset": "result.n.03",
+    "modifier_synset": "bad.a.01",
+    "corpus_labels": [
+      "framenet.Bad_outcome"
+    ]
+  },
+  {
+    "id": "resultant_role.n.01",
+    "base_synset": "resultant_role.n.01",
+    "corpus_labels": [
+      "framenet.Result",
+      "propbank.Result",
+      "propbank.result",
+      "verbnet.Result"
+    ]
+  },
+  {
+    "id": "rider.n.01",
+    "base_synset": "rider.n.01",
+    "corpus_labels": [
+      "framenet.Rider"
+    ]
+  },
+  {
+    "id": "right.n.01",
+    "base_synset": "right.n.01",
+    "corpus_labels": [
+      "framenet.Right"
+    ]
+  },
+  {
+    "id": "rival.n.01",
+    "base_synset": "rival.n.01",
+    "corpus_labels": [
+      "framenet.Competitor",
+      "framenet.Competitors"
+    ]
+  },
+  {
+    "id": "road.n.01",
+    "base_synset": "road.n.01",
+    "corpus_labels": [
+      "framenet.Road"
+    ]
+  },
+  {
+    "id": "roadway.n.01",
+    "base_synset": "roadway.n.01",
+    "corpus_labels": [
+      "framenet.Roadway"
+    ]
+  },
+  {
+    "id": "root.n.01+etymological.a.01",
+    "base_synset": "root.n.01",
+    "modifier_synset": "etymological.a.01",
+    "corpus_labels": [
+      "framenet.Etymological_root"
+    ]
+  },
+  {
+    "id": "rope.n.01",
+    "base_synset": "rope.n.01",
+    "corpus_labels": [
+      "framenet.Rope"
+    ]
+  },
+  {
+    "id": "rule.n.01",
+    "base_synset": "rule.n.01",
+    "corpus_labels": [
+      "framenet.Rule"
+    ]
+  },
+  {
+    "id": "scale.n.01",
+    "base_synset": "scale.n.01",
+    "corpus_labels": [
+      "framenet.Scale"
+    ]
+  },
+  {
+    "id": "scene.n.01",
+    "base_synset": "scene.n.01",
+    "corpus_labels": [
+      "framenet.Scene"
+    ]
+  },
+  {
+    "id": "scope.n.01+option.n.01",
+    "base_synset": "scope.n.01",
+    "modifier_synset": "option.n.01",
+    "corpus_labels": [
+      "framenet.Range_of_options"
+    ]
+  },
+  {
+    "id": "scope.n.01+value.n.01",
+    "base_synset": "scope.n.01",
+    "modifier_synset": "value.n.01",
+    "corpus_labels": [
+      "framenet.Value_range"
+    ]
+  },
+  {
+    "id": "script.n.01",
+    "base_synset": "script.n.01",
+    "corpus_labels": [
+      "framenet.Script"
+    ]
+  },
+  {
+    "id": "seat.n.01",
+    "base_synset": "seat.n.01",
+    "corpus_labels": [
+      "framenet.Seat"
+    ]
+  },
+  {
+    "id": "seat.n.01+emotion.n.01",
+    "base_synset": "seat.n.01",
+    "modifier_synset": "emotion.n.01",
+    "corpus_labels": [
+      "framenet.Seat_of_emotion"
+    ]
+  },
+  {
+    "id": "security.n.01",
+    "base_synset": "security.n.01",
+    "corpus_labels": [
+      "framenet.Security"
+    ]
+  },
+  {
+    "id": "seeker.n.01",
+    "base_synset": "seeker.n.01",
+    "corpus_labels": [
+      "framenet.Searcher",
+      "framenet.Seeker"
+    ]
+  },
+  {
+    "id": "seller.n.01",
+    "base_synset": "seller.n.01",
+    "corpus_labels": [
+      "framenet.Seller"
+    ]
+  },
+  {
+    "id": "sender.n.01",
+    "base_synset": "sender.n.01",
+    "corpus_labels": [
+      "framenet.Sender"
+    ]
+  },
+  {
+    "id": "sentence.n.01",
+    "base_synset": "sentence.n.01",
+    "corpus_labels": [
+      "framenet.Sentence"
+    ]
+  },
+  {
+    "id": "sentence.n.01+possible.a.01",
+    "base_synset": "sentence.n.01",
+    "modifier_synset": "possible.a.01",
+    "corpus_labels": [
+      "framenet.Possible_sentence"
+    ]
+  },
+  {
+    "id": "service.n.01+exchange.n.01",
+    "base_synset": "service.n.01",
+    "modifier_synset": "exchange.n.01",
+    "corpus_labels": [
+      "framenet.Exchange_service"
+    ]
+  },
+  {
+    "id": "services.n.01",
+    "base_synset": "services.n.01",
+    "corpus_labels": [
+      "framenet.Services"
+    ]
+  },
+  {
+    "id": "set.n.01",
+    "base_synset": "set.n.01",
+    "corpus_labels": [
+      "framenet.Set",
+      "framenet.Superset"
+    ]
+  },
+  {
+    "id": "set.n.01+add.v.01",
+    "base_synset": "set.n.01",
+    "modifier_synset": "add.v.01",
+    "corpus_labels": [
+      "framenet.Added_set"
+    ]
+  },
+  {
+    "id": "set.n.01+case.n.01",
+    "base_synset": "set.n.01",
+    "modifier_synset": "case.n.01",
+    "corpus_labels": [
+      "framenet.Set_of_instances"
+    ]
+  },
+  {
+    "id": "set.n.01+comparison.n.01",
+    "base_synset": "set.n.01",
+    "modifier_synset": "comparison.n.01",
+    "corpus_labels": [
+      "framenet.Comparison_set"
+    ]
+  },
+  {
+    "id": "set.n.01+contrast.n.01",
+    "base_synset": "set.n.01",
+    "modifier_synset": "contrast.n.01",
+    "corpus_labels": [
+      "framenet.Contrast_set"
+    ]
+  },
+  {
+    "id": "set.n.01+initial.s.01",
+    "base_synset": "set.n.01",
+    "modifier_synset": "initial.s.01",
+    "corpus_labels": [
+      "framenet.Initial_set"
+    ]
+  },
+  {
+    "id": "setting.n.01+temperature.n.01",
+    "base_synset": "setting.n.01",
+    "modifier_synset": "temperature.n.01",
+    "corpus_labels": [
+      "framenet.Temperature_setting"
+    ]
+  },
+  {
+    "id": "settler.n.01",
+    "base_synset": "settler.n.01",
+    "corpus_labels": [
+      "framenet.Colonists"
+    ]
+  },
+  {
+    "id": "shape.n.01",
+    "base_synset": "shape.n.01",
+    "corpus_labels": [
+      "framenet.Shape"
+    ]
+  },
+  {
+    "id": "shape.n.01+way.n.05",
+    "base_synset": "shape.n.01",
+    "modifier_synset": "way.n.05",
+    "corpus_labels": [
+      "framenet.Path_shape"
+    ]
+  },
+  {
+    "id": "shopper.n.01",
+    "base_synset": "shopper.n.01",
+    "corpus_labels": [
+      "framenet.Shopper"
+    ]
+  },
+  {
+    "id": "sick_person.n.01",
+    "base_synset": "sick_person.n.01",
+    "corpus_labels": [
+      "framenet.Sufferer"
+    ]
+  },
+  {
+    "id": "side.n.01",
+    "base_synset": "side.n.01",
+    "corpus_labels": [
+      "framenet.Side",
+      "framenet.Side_1",
+      "framenet.Side_2",
+      "framenet.Sides"
+    ]
+  },
+  {
+    "id": "side.n.01+loyal.a.01",
+    "base_synset": "side.n.01",
+    "modifier_synset": "loyal.a.01",
+    "corpus_labels": [
+      "framenet.Loyal_side"
+    ]
+  },
+  {
+    "id": "side_effect.n.01",
+    "base_synset": "side_effect.n.01",
+    "corpus_labels": [
+      "framenet.Side_effects"
+    ]
+  },
+  {
+    "id": "sign.n.01",
+    "base_synset": "sign.n.01",
+    "corpus_labels": [
+      "framenet.Sign",
+      "framenet.Sign_1",
+      "framenet.Sign_2",
+      "framenet.Signs"
+    ]
+  },
+  {
+    "id": "signature.n.01",
+    "base_synset": "signature.n.01",
+    "corpus_labels": [
+      "framenet.Signature"
+    ]
+  },
+  {
+    "id": "signer.n.02",
+    "base_synset": "signer.n.02",
+    "corpus_labels": [
+      "framenet.Signatory"
+    ]
+  },
+  {
+    "id": "situation.n.01",
+    "base_synset": "situation.n.01",
+    "corpus_labels": [
+      "framenet.Situation",
+      "framenet.State_of_affairs"
+    ]
+  },
+  {
+    "id": "situation.n.01+actual.s.04",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "actual.s.04",
+    "corpus_labels": [
+      "framenet.Factual_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+attendant.s.02",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "attendant.s.02",
+    "corpus_labels": [
+      "framenet.Resultant_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+beneficial.s.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "beneficial.s.01",
+    "corpus_labels": [
+      "framenet.Beneficial_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+compulsory.s.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "compulsory.s.01",
+    "corpus_labels": [
+      "framenet.Required"
+    ]
+  },
+  {
+    "id": "situation.n.01+concluding.s.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "concluding.s.01",
+    "corpus_labels": [
+      "framenet.Final_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+controlling.s.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "controlling.s.01",
+    "corpus_labels": [
+      "framenet.Controlling_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+dangerous.a.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "dangerous.a.01",
+    "corpus_labels": [
+      "framenet.Dangerous_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+debar.v.02",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "debar.v.02",
+    "corpus_labels": [
+      "framenet.Averted_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+dependent.a.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "dependent.a.01",
+    "corpus_labels": [
+      "framenet.Dependent_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+desirable.a.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "desirable.a.01",
+    "corpus_labels": [
+      "framenet.Desirable_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+enable.v.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "enable.v.01",
+    "corpus_labels": [
+      "framenet.Enabled_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+extenuate.v.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "extenuate.v.01",
+    "corpus_labels": [
+      "framenet.Mitigating_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+forbidden.s.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "forbidden.s.01",
+    "corpus_labels": [
+      "framenet.Forbidden"
+    ]
+  },
+  {
+    "id": "situation.n.01+harmful.a.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "harmful.a.01",
+    "corpus_labels": [
+      "framenet.Harmful_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+influence.v.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "influence.v.01",
+    "corpus_labels": [
+      "framenet.Influencing_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+initial.s.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "initial.s.01",
+    "corpus_labels": [
+      "framenet.Initial_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+needed.s.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "needed.s.01",
+    "corpus_labels": [
+      "framenet.Required_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+new.a.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "new.a.01",
+    "corpus_labels": [
+      "framenet.New_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+uncertain.a.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "uncertain.a.01",
+    "corpus_labels": [
+      "framenet.Uncertain_situation"
+    ]
+  },
+  {
+    "id": "situation.n.01+undesirable.a.01",
+    "base_synset": "situation.n.01",
+    "modifier_synset": "undesirable.a.01",
+    "corpus_labels": [
+      "framenet.Undesirable_situation"
+    ]
+  },
+  {
+    "id": "size.n.01",
+    "base_synset": "size.n.01",
+    "corpus_labels": [
+      "framenet.Size"
+    ]
+  },
+  {
+    "id": "size.n.01+consequence.n.01",
+    "base_synset": "size.n.01",
+    "modifier_synset": "consequence.n.01",
+    "corpus_labels": [
+      "framenet.Result_size"
+    ]
+  },
+  {
+    "id": "size.n.01+initial.s.01",
+    "base_synset": "size.n.01",
+    "modifier_synset": "initial.s.01",
+    "corpus_labels": [
+      "framenet.Initial_size"
+    ]
+  },
+  {
+    "id": "skill.n.01",
+    "base_synset": "skill.n.01",
+    "corpus_labels": [
+      "framenet.Skill"
+    ]
+  },
+  {
+    "id": "sleeper.n.01",
+    "base_synset": "sleeper.n.01",
+    "corpus_labels": [
+      "framenet.Sleeper"
+    ]
+  },
+  {
+    "id": "social_event.n.01",
+    "base_synset": "social_event.n.01",
+    "corpus_labels": [
+      "framenet.Social_event"
+    ]
+  },
+  {
+    "id": "society.n.01",
+    "base_synset": "society.n.01",
+    "corpus_labels": [
+      "framenet.Society"
+    ]
+  },
+  {
+    "id": "solid.n.01",
+    "base_synset": "solid.n.01",
+    "corpus_labels": [
+      "verbnet.solid"
+    ]
+  },
+  {
+    "id": "sound.n.01",
+    "base_synset": "sound.n.01",
+    "corpus_labels": [
+      "framenet.Sound",
+      "verbnet.sound"
+    ]
+  },
+  {
+    "id": "sound.n.01+component.n.01",
+    "base_synset": "sound.n.01",
+    "modifier_synset": "component.n.01",
+    "corpus_labels": [
+      "framenet.Component_sound"
+    ]
+  },
+  {
+    "id": "span.n.01+time.n.01",
+    "base_synset": "span.n.01",
+    "modifier_synset": "time.n.01",
+    "corpus_labels": [
+      "framenet.Time_span"
+    ]
+  },
+  {
+    "id": "speaker.n.01",
+    "base_synset": "speaker.n.01",
+    "corpus_labels": [
+      "framenet.Speaker"
+    ]
+  },
+  {
+    "id": "specification.n.01",
+    "base_synset": "specification.n.01",
+    "corpus_labels": [
+      "framenet.Specification"
+    ]
+  },
+  {
+    "id": "speed.n.01",
+    "base_synset": "speed.n.01",
+    "corpus_labels": [
+      "framenet.Speed"
+    ]
+  },
+  {
+    "id": "sphere.n.01",
+    "base_synset": "sphere.n.01",
+    "corpus_labels": [
+      "framenet.Domain"
+    ]
+  },
+  {
+    "id": "sphere.n.01+relevance.n.01",
+    "base_synset": "sphere.n.01",
+    "modifier_synset": "relevance.n.01",
+    "corpus_labels": [
+      "framenet.Domain_of_relevance"
+    ]
+  },
+  {
+    "id": "spouse.n.01",
+    "base_synset": "spouse.n.01",
+    "corpus_labels": [
+      "framenet.Partner_1",
+      "framenet.Partner_2",
+      "framenet.Partners"
+    ]
+  },
+  {
+    "id": "standard.n.01",
+    "base_synset": "standard.n.01",
+    "corpus_labels": [
+      "framenet.Criteria",
+      "framenet.Criterion",
+      "framenet.Standard"
+    ]
+  },
+  {
+    "id": "standing.n.01",
+    "base_synset": "standing.n.01",
+    "corpus_labels": [
+      "framenet.Standing"
+    ]
+  },
+  {
+    "id": "start.n.01+temperature.n.01",
+    "base_synset": "start.n.01",
+    "modifier_synset": "temperature.n.01",
+    "corpus_labels": [
+      "framenet.Temperature_start"
+    ]
+  },
+  {
+    "id": "state.n.02",
+    "base_synset": "state.n.02",
+    "corpus_labels": [
+      "framenet.Depictive",
+      "framenet.State",
+      "verbnet.state"
+    ]
+  },
+  {
+    "id": "state.n.02+anterior.s.02",
+    "base_synset": "state.n.02",
+    "modifier_synset": "anterior.s.02",
+    "corpus_labels": [
+      "framenet.Prior_state"
+    ]
+  },
+  {
+    "id": "state.n.02+concluding.s.01",
+    "base_synset": "state.n.02",
+    "modifier_synset": "concluding.s.01",
+    "corpus_labels": [
+      "framenet.Final_state"
+    ]
+  },
+  {
+    "id": "state.n.02+dependent.a.01",
+    "base_synset": "state.n.02",
+    "modifier_synset": "dependent.a.01",
+    "corpus_labels": [
+      "framenet.Dependent_state"
+    ]
+  },
+  {
+    "id": "state.n.02+initial.s.01",
+    "base_synset": "state.n.02",
+    "modifier_synset": "initial.s.01",
+    "corpus_labels": [
+      "framenet.Initial_state",
+      "verbnet.Initial_State"
+    ]
+  },
+  {
+    "id": "state.n.02+personal_business.n.01",
+    "base_synset": "state.n.02",
+    "modifier_synset": "personal_business.n.01",
+    "corpus_labels": [
+      "framenet.Conceded_state_of_affairs",
+      "framenet.Desired_state_of_affairs"
+    ]
+  },
+  {
+    "id": "state.n.02+post.n.01",
+    "base_synset": "state.n.02",
+    "modifier_synset": "post.n.01",
+    "corpus_labels": [
+      "framenet.Post_state"
+    ]
+  },
+  {
+    "id": "state.n.02+represent.v.01",
+    "base_synset": "state.n.02",
+    "modifier_synset": "represent.v.01",
+    "corpus_labels": [
+      "framenet.State_of_represented"
+    ]
+  },
+  {
+    "id": "state.n.02+sleep.n.01",
+    "base_synset": "state.n.02",
+    "modifier_synset": "sleep.n.01",
+    "corpus_labels": [
+      "framenet.Sleep_state"
+    ]
+  },
+  {
+    "id": "state.n.02+typify.v.02",
+    "base_synset": "state.n.02",
+    "modifier_synset": "typify.v.02",
+    "corpus_labels": [
+      "framenet.Depictive_of_represented"
+    ]
+  },
+  {
+    "id": "state.n.04+current.a.01",
+    "base_synset": "state.n.04",
+    "modifier_synset": "current.a.01",
+    "corpus_labels": [
+      "framenet.Current_country"
+    ]
+  },
+  {
+    "id": "state.n.04+outstanding.s.02",
+    "base_synset": "state.n.04",
+    "modifier_synset": "outstanding.s.02",
+    "corpus_labels": [
+      "framenet.Discourse_salient_country"
+    ]
+  },
+  {
+    "id": "station.n.01",
+    "base_synset": "station.n.01",
+    "corpus_labels": [
+      "framenet.Station"
+    ]
+  },
+  {
+    "id": "status.n.01",
+    "base_synset": "status.n.01",
+    "corpus_labels": [
+      "framenet.Status"
+    ]
+  },
+  {
+    "id": "status.n.01+new.a.01",
+    "base_synset": "status.n.01",
+    "modifier_synset": "new.a.01",
+    "corpus_labels": [
+      "framenet.New_status"
+    ]
+  },
+  {
+    "id": "status.n.01+payment.n.01",
+    "base_synset": "status.n.01",
+    "modifier_synset": "payment.n.01",
+    "corpus_labels": [
+      "framenet.Payment_status"
+    ]
+  },
+  {
+    "id": "stimulation.n.02",
+    "base_synset": "stimulation.n.02",
+    "corpus_labels": [
+      "framenet.Stimulus",
+      "propbank.Stimulus",
+      "propbank.stimulus",
+      "verbnet.Stimulus"
+    ]
+  },
+  {
+    "id": "stock.n.01",
+    "base_synset": "stock.n.01",
+    "corpus_labels": [
+      "framenet.Stock"
+    ]
+  },
+  {
+    "id": "stockholder.n.01",
+    "base_synset": "stockholder.n.01",
+    "corpus_labels": [
+      "framenet.Shareholder"
+    ]
+  },
+  {
+    "id": "strength.n.01",
+    "base_synset": "strength.n.01",
+    "corpus_labels": [
+      "framenet.Strength"
+    ]
+  },
+  {
+    "id": "student.n.01",
+    "base_synset": "student.n.01",
+    "corpus_labels": [
+      "framenet.Student"
+    ]
+  },
+  {
+    "id": "studio.n.01",
+    "base_synset": "studio.n.01",
+    "corpus_labels": [
+      "framenet.Studio"
+    ]
+  },
+  {
+    "id": "subgroup.n.01",
+    "base_synset": "subgroup.n.01",
+    "corpus_labels": [
+      "framenet.Subgroup"
+    ]
+  },
+  {
+    "id": "subject.n.01",
+    "base_synset": "subject.n.01",
+    "corpus_labels": [
+      "framenet.Cotheme",
+      "framenet.Subject",
+      "framenet.Subjects",
+      "framenet.Theme",
+      "framenet.Theme_1",
+      "framenet.Theme_2",
+      "framenet.Themes",
+      "framenet.Topic",
+      "propbank.Theme",
+      "propbank.Topic",
+      "propbank.co-theme",
+      "propbank.theme",
+      "propbank.topic",
+      "verbnet.Co-Theme",
+      "verbnet.Theme",
+      "verbnet.Topic"
+    ]
+  },
+  {
+    "id": "subject.n.01+aggregate.s.01",
+    "base_synset": "subject.n.01",
+    "modifier_synset": "aggregate.s.01",
+    "corpus_labels": [
+      "framenet.Mass_theme"
+    ]
+  },
+  {
+    "id": "subordinate.n.01",
+    "base_synset": "subordinate.n.01",
+    "corpus_labels": [
+      "framenet.Subordinate"
+    ]
+  },
+  {
+    "id": "subpart.n.01",
+    "base_synset": "subpart.n.01",
+    "corpus_labels": [
+      "framenet.Subpart"
+    ]
+  },
+  {
+    "id": "subscriber.n.01",
+    "base_synset": "subscriber.n.01",
+    "corpus_labels": [
+      "framenet.Ratifier"
+    ]
+  },
+  {
+    "id": "subset.n.01",
+    "base_synset": "subset.n.01",
+    "corpus_labels": [
+      "framenet.Subset"
+    ]
+  },
+  {
+    "id": "substance.n.01",
+    "base_synset": "substance.n.01",
+    "corpus_labels": [
+      "framenet.Substance",
+      "verbnet.substance"
+    ]
+  },
+  {
+    "id": "substance.n.01+toxic.a.01",
+    "base_synset": "substance.n.01",
+    "modifier_synset": "toxic.a.01",
+    "corpus_labels": [
+      "framenet.Toxic_substance"
+    ]
+  },
+  {
+    "id": "sum.n.01",
+    "base_synset": "sum.n.01",
+    "corpus_labels": [
+      "framenet.Amount",
+      "framenet.Sum_1",
+      "framenet.Sum_2"
+    ]
+  },
+  {
+    "id": "sum.n.01+advancement.n.03",
+    "base_synset": "sum.n.01",
+    "modifier_synset": "advancement.n.03",
+    "corpus_labels": [
+      "framenet.Amount_of_progress"
+    ]
+  },
+  {
+    "id": "sum.n.01+discussion.n.01",
+    "base_synset": "sum.n.01",
+    "modifier_synset": "discussion.n.01",
+    "corpus_labels": [
+      "framenet.Amount_of_discussion"
+    ]
+  },
+  {
+    "id": "sum.n.01+information.n.01",
+    "base_synset": "sum.n.01",
+    "modifier_synset": "information.n.01",
+    "corpus_labels": [
+      "framenet.Amount_of_information"
+    ]
+  },
+  {
+    "id": "sum.n.01+reassurance.n.01",
+    "base_synset": "sum.n.01",
+    "modifier_synset": "reassurance.n.01",
+    "corpus_labels": [
+      "framenet.Amount_of_reassurance"
+    ]
+  },
+  {
+    "id": "sum.n.05",
+    "base_synset": "sum.n.05",
+    "corpus_labels": [
+      "framenet.Aggregate",
+      "framenet.Total"
+    ]
+  },
+  {
+    "id": "summary.n.01",
+    "base_synset": "summary.n.01",
+    "corpus_labels": [
+      "framenet.Summary"
+    ]
+  },
+  {
+    "id": "superior.n.01",
+    "base_synset": "superior.n.01",
+    "corpus_labels": [
+      "framenet.Superior"
+    ]
+  },
+  {
+    "id": "supplication.n.02",
+    "base_synset": "supplication.n.02",
+    "corpus_labels": [
+      "framenet.Plea"
+    ]
+  },
+  {
+    "id": "supplier.n.01",
+    "base_synset": "supplier.n.01",
+    "corpus_labels": [
+      "framenet.Supplier"
+    ]
+  },
+  {
+    "id": "supplier.n.01+service.n.01",
+    "base_synset": "supplier.n.01",
+    "modifier_synset": "service.n.01",
+    "corpus_labels": [
+      "framenet.Service_provider"
+    ]
+  },
+  {
+    "id": "supply.n.01",
+    "base_synset": "supply.n.01",
+    "corpus_labels": [
+      "framenet.Supply"
+    ]
+  },
+  {
+    "id": "support.n.01",
+    "base_synset": "support.n.01",
+    "corpus_labels": [
+      "framenet.Support"
+    ]
+  },
+  {
+    "id": "supporter.n.01",
+    "base_synset": "supporter.n.01",
+    "corpus_labels": [
+      "framenet.Protagonist",
+      "framenet.Protagonist_1",
+      "framenet.Protagonist_2",
+      "framenet.Protagonists",
+      "framenet.Supporter"
+    ]
+  },
+  {
+    "id": "surface.n.01",
+    "base_synset": "surface.n.01",
+    "corpus_labels": [
+      "framenet.Surface"
+    ]
+  },
+  {
+    "id": "surface.n.01+immune.s.03",
+    "base_synset": "surface.n.01",
+    "modifier_synset": "immune.s.03",
+    "corpus_labels": [
+      "framenet.Resistant_surface"
+    ]
+  },
+  {
+    "id": "surrenderer.n.01",
+    "base_synset": "surrenderer.n.01",
+    "corpus_labels": [
+      "framenet.Surrenderer"
+    ]
+  },
+  {
+    "id": "survivor.n.01",
+    "base_synset": "survivor.n.01",
+    "corpus_labels": [
+      "framenet.Survivor"
+    ]
+  },
+  {
+    "id": "suspect.n.01",
+    "base_synset": "suspect.n.01",
+    "corpus_labels": [
+      "framenet.Suspect"
+    ]
+  },
+  {
+    "id": "suspension.n.04",
+    "base_synset": "suspension.n.04",
+    "corpus_labels": [
+      "framenet.Hiatus"
+    ]
+  },
+  {
+    "id": "symbol.n.01+beginning.n.04",
+    "base_synset": "symbol.n.01",
+    "modifier_synset": "beginning.n.04",
+    "corpus_labels": [
+      "framenet.Source_symbol"
+    ]
+  },
+  {
+    "id": "symbol.n.01+target.n.01",
+    "base_synset": "symbol.n.01",
+    "modifier_synset": "target.n.01",
+    "corpus_labels": [
+      "framenet.Target_symbol"
+    ]
+  },
+  {
+    "id": "symptom.n.01",
+    "base_synset": "symptom.n.01",
+    "corpus_labels": [
+      "framenet.Symptom"
+    ]
+  },
+  {
+    "id": "system.n.01",
+    "base_synset": "system.n.01",
+    "corpus_labels": [
+      "framenet.System"
+    ]
+  },
+  {
+    "id": "system.n.01+body.n.01",
+    "base_synset": "system.n.01",
+    "modifier_synset": "body.n.01",
+    "corpus_labels": [
+      "framenet.Body_system"
+    ]
+  },
+  {
+    "id": "target.n.01",
+    "base_synset": "target.n.01",
+    "corpus_labels": [
+      "framenet.Target",
+      "framenet.Targeted"
+    ]
+  },
+  {
+    "id": "target.n.01+empathy.n.01",
+    "base_synset": "target.n.01",
+    "modifier_synset": "empathy.n.01",
+    "corpus_labels": [
+      "framenet.Empathy_target"
+    ]
+  },
+  {
+    "id": "tax_assessor.n.01",
+    "base_synset": "tax_assessor.n.01",
+    "corpus_labels": [
+      "framenet.Assessor"
+    ]
+  },
+  {
+    "id": "teacher.n.01",
+    "base_synset": "teacher.n.01",
+    "corpus_labels": [
+      "framenet.Teacher"
+    ]
+  },
+  {
+    "id": "team.n.01",
+    "base_synset": "team.n.01",
+    "corpus_labels": [
+      "framenet.Team"
+    ]
+  },
+  {
+    "id": "temperature.n.01",
+    "base_synset": "temperature.n.01",
+    "corpus_labels": [
+      "framenet.Temperature"
+    ]
+  },
+  {
+    "id": "temperature.n.01+concluding.s.01",
+    "base_synset": "temperature.n.01",
+    "modifier_synset": "concluding.s.01",
+    "corpus_labels": [
+      "framenet.Final_temperature"
+    ]
+  },
+  {
+    "id": "temperature.n.01+initial.s.01",
+    "base_synset": "temperature.n.01",
+    "modifier_synset": "initial.s.01",
+    "corpus_labels": [
+      "framenet.Initial_temperature"
+    ]
+  },
+  {
+    "id": "temperature_change.n.01",
+    "base_synset": "temperature_change.n.01",
+    "corpus_labels": [
+      "framenet.Temperature_change"
+    ]
+  },
+  {
+    "id": "temporal_role.n.01",
+    "base_synset": "temporal_role.n.01",
+    "corpus_labels": [
+      "propbank.tmp"
+    ]
+  },
+  {
+    "id": "term.n.01",
+    "base_synset": "term.n.01",
+    "corpus_labels": [
+      "framenet.Term",
+      "framenet.Term1",
+      "framenet.Term2",
+      "framenet.Term_1",
+      "framenet.Term_2"
+    ]
+  },
+  {
+    "id": "term.n.01+address.n.01",
+    "base_synset": "term.n.01",
+    "modifier_synset": "address.n.01",
+    "corpus_labels": [
+      "framenet.Address_term"
+    ]
+  },
+  {
+    "id": "term.n.01+sentence.n.01",
+    "base_synset": "term.n.01",
+    "modifier_synset": "sentence.n.01",
+    "corpus_labels": [
+      "framenet.Term_of_sentence"
+    ]
+  },
+  {
+    "id": "terminus_a_quo.n.01",
+    "base_synset": "terminus_a_quo.n.01",
+    "corpus_labels": [
+      "framenet.Starting_point"
+    ]
+  },
+  {
+    "id": "terrorist.n.01",
+    "base_synset": "terrorist.n.01",
+    "corpus_labels": [
+      "framenet.Terrorist"
+    ]
+  },
+  {
+    "id": "testee.n.01",
+    "base_synset": "testee.n.01",
+    "corpus_labels": [
+      "framenet.Examinee"
+    ]
+  },
+  {
+    "id": "text.n.01",
+    "base_synset": "text.n.01",
+    "corpus_labels": [
+      "framenet.Text"
+    ]
+  },
+  {
+    "id": "text.n.01+incorporate.v.02",
+    "base_synset": "text.n.01",
+    "modifier_synset": "incorporate.v.02",
+    "corpus_labels": [
+      "framenet.Containing_text"
+    ]
+  },
+  {
+    "id": "therapist.n.01",
+    "base_synset": "therapist.n.01",
+    "corpus_labels": [
+      "framenet.Healer"
+    ]
+  },
+  {
+    "id": "time.n.01",
+    "base_synset": "time.n.01",
+    "corpus_labels": [
+      "framenet.Time",
+      "verbnet.time"
+    ]
+  },
+  {
+    "id": "time.n.01+concluding.s.01",
+    "base_synset": "time.n.01",
+    "modifier_synset": "concluding.s.01",
+    "corpus_labels": [
+      "verbnet.Final_Time"
+    ]
+  },
+  {
+    "id": "time.n.01+creation.n.01",
+    "base_synset": "time.n.01",
+    "modifier_synset": "creation.n.01",
+    "corpus_labels": [
+      "framenet.Time_of_creation"
+    ]
+  },
+  {
+    "id": "time.n.01+end.n.01",
+    "base_synset": "time.n.01",
+    "modifier_synset": "end.n.01",
+    "corpus_labels": [
+      "framenet.End_time"
+    ]
+  },
+  {
+    "id": "time.n.01+event.n.01",
+    "base_synset": "time.n.01",
+    "modifier_synset": "event.n.01",
+    "corpus_labels": [
+      "framenet.Time_of_event"
+    ]
+  },
+  {
+    "id": "time.n.01+eventuality.n.01",
+    "base_synset": "time.n.01",
+    "modifier_synset": "eventuality.n.01",
+    "corpus_labels": [
+      "framenet.Time_of_eventuality"
+    ]
+  },
+  {
+    "id": "time.n.01+execution.n.06",
+    "base_synset": "time.n.01",
+    "modifier_synset": "execution.n.06",
+    "corpus_labels": [
+      "framenet.Time_of_implementation"
+    ]
+  },
+  {
+    "id": "time.n.01+finish.n.04",
+    "base_synset": "time.n.01",
+    "modifier_synset": "finish.n.04",
+    "corpus_labels": [
+      "framenet.Destination_time"
+    ]
+  },
+  {
+    "id": "time.n.01+focal.s.01",
+    "base_synset": "time.n.01",
+    "modifier_synset": "focal.s.01",
+    "corpus_labels": [
+      "framenet.Focal_time"
+    ]
+  },
+  {
+    "id": "time.n.01+landmark.n.01",
+    "base_synset": "time.n.01",
+    "modifier_synset": "landmark.n.01",
+    "corpus_labels": [
+      "framenet.Landmark_time"
+    ]
+  },
+  {
+    "id": "time.n.01+phenomenon.n.01",
+    "base_synset": "time.n.01",
+    "modifier_synset": "phenomenon.n.01",
+    "corpus_labels": [
+      "framenet.Time_of_phenomenon"
+    ]
+  },
+  {
+    "id": "time.n.01+relative.a.01",
+    "base_synset": "time.n.01",
+    "modifier_synset": "relative.a.01",
+    "corpus_labels": [
+      "framenet.Relative_time"
+    ]
+  },
+  {
+    "id": "time.n.01+scheduled.a.01",
+    "base_synset": "time.n.01",
+    "modifier_synset": "scheduled.a.01",
+    "corpus_labels": [
+      "framenet.Scheduled_time"
+    ]
+  },
+  {
+    "id": "time.n.01+start.n.01",
+    "base_synset": "time.n.01",
+    "modifier_synset": "start.n.01",
+    "corpus_labels": [
+      "framenet.Start_time"
+    ]
+  },
+  {
+    "id": "time_interval.n.01",
+    "base_synset": "time_interval.n.01",
+    "corpus_labels": [
+      "framenet.Interval"
+    ]
+  },
+  {
+    "id": "time_period.n.01",
+    "base_synset": "time_period.n.01",
+    "corpus_labels": [
+      "framenet.Period",
+      "framenet.Time_period",
+      "framenet.Timespan",
+      "framenet.Trajector_period"
+    ]
+  },
+  {
+    "id": "time_period.n.01+being.n.01",
+    "base_synset": "time_period.n.01",
+    "modifier_synset": "being.n.01",
+    "corpus_labels": [
+      "framenet.Period_of_existence"
+    ]
+  },
+  {
+    "id": "time_period.n.01+iteration.n.01",
+    "base_synset": "time_period.n.01",
+    "modifier_synset": "iteration.n.01",
+    "corpus_labels": [
+      "framenet.Period_of_iterations"
+    ]
+  },
+  {
+    "id": "time_period.n.01+landmark.n.01",
+    "base_synset": "time_period.n.01",
+    "modifier_synset": "landmark.n.01",
+    "corpus_labels": [
+      "framenet.Landmark_period"
+    ]
+  },
+  {
+    "id": "time_period.n.01+transitional.a.01",
+    "base_synset": "time_period.n.01",
+    "modifier_synset": "transitional.a.01",
+    "corpus_labels": [
+      "framenet.Transitional_period"
+    ]
+  },
+  {
+    "id": "timetable.n.01",
+    "base_synset": "timetable.n.01",
+    "corpus_labels": [
+      "framenet.Timetable"
+    ]
+  },
+  {
+    "id": "title.n.01",
+    "base_synset": "title.n.01",
+    "corpus_labels": [
+      "framenet.Title"
+    ]
+  },
+  {
+    "id": "tool.n.01",
+    "base_synset": "tool.n.01",
+    "corpus_labels": [
+      "framenet.Tool",
+      "framenet.Tools"
+    ]
+  },
+  {
+    "id": "tool.n.01+new.a.01",
+    "base_synset": "tool.n.01",
+    "modifier_synset": "new.a.01",
+    "corpus_labels": [
+      "framenet.New_tool"
+    ]
+  },
+  {
+    "id": "tool.n.01+old.a.01",
+    "base_synset": "tool.n.01",
+    "modifier_synset": "old.a.01",
+    "corpus_labels": [
+      "framenet.Old_tool"
+    ]
+  },
+  {
+    "id": "topographic_point.n.01",
+    "base_synset": "topographic_point.n.01",
+    "corpus_labels": [
+      "framenet.Place"
+    ]
+  },
+  {
+    "id": "topographic_point.n.01+employment.n.01",
+    "base_synset": "topographic_point.n.01",
+    "modifier_synset": "employment.n.01",
+    "corpus_labels": [
+      "framenet.Place_of_employment"
+    ]
+  },
+  {
+    "id": "topographic_point.n.01+operation.n.01",
+    "base_synset": "topographic_point.n.01",
+    "modifier_synset": "operation.n.01",
+    "corpus_labels": [
+      "framenet.Place_of_operation"
+    ]
+  },
+  {
+    "id": "tourist.n.01",
+    "base_synset": "tourist.n.01",
+    "corpus_labels": [
+      "framenet.Tourist"
+    ]
+  },
+  {
+    "id": "trade_name.n.01",
+    "base_synset": "trade_name.n.01",
+    "corpus_labels": [
+      "framenet.Brand"
+    ]
+  },
+  {
+    "id": "trajectory.n.01",
+    "base_synset": "trajectory.n.01",
+    "corpus_labels": [
+      "propbank.Trajectory",
+      "propbank.trajectory",
+      "verbnet.Trajectory"
+    ]
+  },
+  {
+    "id": "transcript.n.02",
+    "base_synset": "transcript.n.02",
+    "corpus_labels": [
+      "framenet.Copy"
+    ]
+  },
+  {
+    "id": "transferor.n.01",
+    "base_synset": "transferor.n.01",
+    "corpus_labels": [
+      "framenet.Transferors"
+    ]
+  },
+  {
+    "id": "trap.n.01",
+    "base_synset": "trap.n.01",
+    "corpus_labels": [
+      "framenet.Trap"
+    ]
+  },
+  {
+    "id": "traveler.n.01",
+    "base_synset": "traveler.n.01",
+    "corpus_labels": [
+      "framenet.Traveler",
+      "framenet.Traveller"
+    ]
+  },
+  {
+    "id": "treatment.n.01",
+    "base_synset": "treatment.n.01",
+    "corpus_labels": [
+      "framenet.Treatment"
+    ]
+  },
+  {
+    "id": "type.n.01",
+    "base_synset": "type.n.01",
+    "corpus_labels": [
+      "framenet.Subtype",
+      "framenet.Type"
+    ]
+  },
+  {
+    "id": "type.n.01+dedicated.a.01",
+    "base_synset": "type.n.01",
+    "modifier_synset": "dedicated.a.01",
+    "corpus_labels": [
+      "framenet.Dedicated_type"
+    ]
+  },
+  {
+    "id": "type.n.01+market.n.01",
+    "base_synset": "type.n.01",
+    "modifier_synset": "market.n.01",
+    "corpus_labels": [
+      "framenet.Market_type"
+    ]
+  },
+  {
+    "id": "type.n.01+possession.n.01",
+    "base_synset": "type.n.01",
+    "modifier_synset": "possession.n.01",
+    "corpus_labels": [
+      "framenet.Type_of_possession"
+    ]
+  },
+  {
+    "id": "type.n.01+relation.n.01",
+    "base_synset": "type.n.01",
+    "modifier_synset": "relation.n.01",
+    "corpus_labels": [
+      "framenet.Relation_type"
+    ]
+  },
+  {
+    "id": "undertaking.n.01",
+    "base_synset": "undertaking.n.01",
+    "corpus_labels": [
+      "framenet.Project",
+      "framenet.Task",
+      "framenet.Undertaking"
+    ]
+  },
+  {
+    "id": "unit_of_measurement.n.01",
+    "base_synset": "unit_of_measurement.n.01",
+    "corpus_labels": [
+      "framenet.Unit"
+    ]
+  },
+  {
+    "id": "use.n.01",
+    "base_synset": "use.n.01",
+    "corpus_labels": [
+      "framenet.Use"
+    ]
+  },
+  {
+    "id": "user.n.01",
+    "base_synset": "user.n.01",
+    "corpus_labels": [
+      "framenet.User"
+    ]
+  },
+  {
+    "id": "value.n.01",
+    "base_synset": "value.n.01",
+    "corpus_labels": [
+      "framenet.Value",
+      "framenet.Value_1",
+      "framenet.Value_2",
+      "propbank.Value",
+      "propbank.value",
+      "verbnet.Value"
+    ]
+  },
+  {
+    "id": "value.n.01+concluding.s.01",
+    "base_synset": "value.n.01",
+    "modifier_synset": "concluding.s.01",
+    "corpus_labels": [
+      "framenet.Final_value"
+    ]
+  },
+  {
+    "id": "value.n.01+initial.s.01",
+    "base_synset": "value.n.01",
+    "modifier_synset": "initial.s.01",
+    "corpus_labels": [
+      "framenet.Initial_value"
+    ]
+  },
+  {
+    "id": "value.n.01+intermediate.a.01",
+    "base_synset": "value.n.01",
+    "modifier_synset": "intermediate.a.01",
+    "corpus_labels": [
+      "framenet.Intermediate_value"
+    ]
+  },
+  {
+    "id": "value.n.01+target.n.01",
+    "base_synset": "value.n.01",
+    "modifier_synset": "target.n.01",
+    "corpus_labels": [
+      "framenet.Target_value"
+    ]
+  },
+  {
+    "id": "vantage_point.n.01",
+    "base_synset": "vantage_point.n.01",
+    "corpus_labels": [
+      "framenet.Vantage_point"
+    ]
+  },
+  {
+    "id": "variable.n.01",
+    "base_synset": "variable.n.01",
+    "corpus_labels": [
+      "framenet.Co-variable",
+      "framenet.Variable"
+    ]
+  },
+  {
+    "id": "variable.n.01+controlling.s.01",
+    "base_synset": "variable.n.01",
+    "modifier_synset": "controlling.s.01",
+    "corpus_labels": [
+      "framenet.Controlling_variable"
+    ]
+  },
+  {
+    "id": "variable.n.01+correlative.s.01",
+    "base_synset": "variable.n.01",
+    "modifier_synset": "correlative.s.01",
+    "corpus_labels": [
+      "framenet.Correlated_variable"
+    ]
+  },
+  {
+    "id": "variable.n.01+influence.v.01",
+    "base_synset": "variable.n.01",
+    "modifier_synset": "influence.v.01",
+    "corpus_labels": [
+      "framenet.Influencing_variable"
+    ]
+  },
+  {
+    "id": "vehicle.n.01",
+    "base_synset": "vehicle.n.01",
+    "corpus_labels": [
+      "framenet.Vehicle",
+      "framenet.Vehicles",
+      "verbnet.vehicle"
+    ]
+  },
+  {
+    "id": "venue.n.01",
+    "base_synset": "venue.n.01",
+    "corpus_labels": [
+      "framenet.Locale",
+      "framenet.Locus",
+      "framenet.Venue"
+    ]
+  },
+  {
+    "id": "victim.n.01",
+    "base_synset": "victim.n.01",
+    "corpus_labels": [
+      "framenet.Maleficiary",
+      "framenet.Victim"
+    ]
+  },
+  {
+    "id": "visitor.n.01",
+    "base_synset": "visitor.n.01",
+    "corpus_labels": [
+      "framenet.Visitor"
+    ]
+  },
+  {
+    "id": "voice.n.01",
+    "base_synset": "voice.n.01",
+    "corpus_labels": [
+      "framenet.Voice"
+    ]
+  },
+  {
+    "id": "volume.n.01",
+    "base_synset": "volume.n.01",
+    "corpus_labels": [
+      "framenet.Volume"
+    ]
+  },
+  {
+    "id": "way.n.05",
+    "base_synset": "way.n.05",
+    "corpus_labels": [
+      "framenet.Path",
+      "verbnet.Path"
+    ]
+  },
+  {
+    "id": "way.n.05+entry.n.01",
+    "base_synset": "way.n.05",
+    "modifier_synset": "entry.n.01",
+    "corpus_labels": [
+      "framenet.Entry_path"
+    ]
+  },
+  {
+    "id": "way.n.05+gaze.n.01",
+    "base_synset": "way.n.05",
+    "modifier_synset": "gaze.n.01",
+    "corpus_labels": [
+      "framenet.Path_of_gaze"
+    ]
+  },
+  {
+    "id": "way.n.05+original.s.01",
+    "base_synset": "way.n.05",
+    "modifier_synset": "original.s.01",
+    "corpus_labels": [
+      "framenet.Original_path"
+    ]
+  },
+  {
+    "id": "weapon.n.01",
+    "base_synset": "weapon.n.01",
+    "corpus_labels": [
+      "framenet.Weapon"
+    ]
+  },
+  {
+    "id": "wearer.n.01",
+    "base_synset": "wearer.n.01",
+    "corpus_labels": [
+      "framenet.Wearer"
+    ]
+  },
+  {
+    "id": "weather.n.01",
+    "base_synset": "weather.n.01",
+    "corpus_labels": [
+      "framenet.Weather"
+    ]
+  },
+  {
+    "id": "whiner.n.01",
+    "base_synset": "whiner.n.01",
+    "corpus_labels": [
+      "framenet.Complainer"
+    ]
+  },
+  {
+    "id": "whole.n.01",
+    "base_synset": "whole.n.01",
+    "corpus_labels": [
+      "framenet.Whole"
+    ]
+  },
+  {
+    "id": "winner.n.01",
+    "base_synset": "winner.n.01",
+    "corpus_labels": [
+      "framenet.Winner"
+    ]
+  },
+  {
+    "id": "witness.n.01",
+    "base_synset": "witness.n.01",
+    "corpus_labels": [
+      "framenet.Witness"
+    ]
+  },
+  {
+    "id": "word_picture.n.01",
+    "base_synset": "word_picture.n.01",
+    "corpus_labels": [
+      "framenet.Characterization"
+    ]
+  },
+  {
+    "id": "work.n.01",
+    "base_synset": "work.n.01",
+    "corpus_labels": [
+      "framenet.Work"
+    ]
+  },
+  {
+    "id": "writer.n.01",
+    "base_synset": "writer.n.01",
+    "corpus_labels": [
+      "framenet.Author"
+    ]
+  },
+  {
+    "id": "wrong.n.01",
+    "base_synset": "wrong.n.01",
+    "corpus_labels": [
+      "framenet.Wrong"
+    ]
+  },
+  {
+    "id": "wrongdoer.n.01",
+    "base_synset": "wrongdoer.n.01",
+    "corpus_labels": [
+      "framenet.Offender",
+      "framenet.Wrongdoer"
+    ]
+  }
+]

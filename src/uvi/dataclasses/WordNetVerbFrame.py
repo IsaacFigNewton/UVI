@@ -7,10 +7,9 @@ sequence of Universal Dependencies-style tokens:
     {
       "corpus_keys": {"wordnet": "8"},
       "frame": [
-        {"lemma": null, "upos": "NOUN", "xpos": "NN", "feats": {"Number": "Sing"},
-         "suffix": null, "deprel": "nsubj", "phrase": "NP", "base_synset": "agent.n.01"},
-        {"lemma": null, "upos": "VERB", "xpos": null, "feats": {"VerbForm": "Fin"},
-         "suffix": null, "deprel": "root", "head": true},
+        {"deprel": "nsubj", "base_synset": "agent.n.01"},
+        {"upos": "VERB", "xpos": null, "phrase": null, "feats": {"VerbForm": "Fin"},
+         "deprel": "root", "head": true},
         ...
       ]
     }

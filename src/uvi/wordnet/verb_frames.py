@@ -13,6 +13,7 @@ import re
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Sequence, Union
 
+from ..dataclasses.FrameEntity import FrameEntity
 from ..dataclasses.WordNetVerbFrame import WordNetVerbFrame
 from .deprels import assign_deprels
 from .ud_tokens import INFINITIVE_TO, UD_TOKENS
@@ -39,11 +40,15 @@ def frame_to_ud(frame: str) -> List[Dict[str, Any]]:
     for i, (tok, deprel) in enumerate(zip(tokens, assign_deprels(tokens))):
         nxt = tokens[i + 1].lower() if i + 1 < len(tokens) else None
         if tok.lower() == "to" and nxt == "infinitive":
-            entity = dict(INFINITIVE_TO, feats={})
+            entity = dict(INFINITIVE_TO)
         else:
-            entry = UD_TOKENS[tok.lower()]
-            entity = dict(entry, feats=dict(entry["feats"]))
+            entity = dict(UD_TOKENS[tok.lower()])
+            if "feats" in entity:
+                entity["feats"] = dict(entity["feats"])
         entity["deprel"] = deprel
+        entity_id = FrameEntity.make_id(entity.get("base_synset"), entity.get("modifier_synset"))
+        if entity_id is not None:
+            entity["id"] = entity_id
         entities.append(entity)
     return entities
 
