@@ -14,6 +14,7 @@ Each label is split into three parts:
 
 How each part is found:
 
+- All three: a hand-picked entry in constants.LABEL_REPLACEMENTS, if the label has one.
 - Base: an override from LABEL_OVERRIDES, else the whole label if WordNet has it as a noun,
   else the longest noun at the end of the part before "_of_". A thematic-role sense is
   preferred when the noun has one (Patient -> affected_role.n.01). Agent nouns WordNet lacks
@@ -31,7 +32,8 @@ from typing import Dict, FrozenSet, Iterable, Optional, Sequence, Tuple
 import pandas as pd
 from nltk.corpus import wordnet as wn
 
-from . import tables
+from . import constants, tables
+from .extract import split_label
 
 SYNSET_NAME = re.compile(r".+\.[nvasr]\.\d{2}")
 
@@ -40,7 +42,7 @@ SYNSET_NAME = re.compile(r".+\.[nvasr]\.\d{2}")
 class LabelAnalysis:
     """How one frame entity label maps to WordNet."""
     key: str                               # normalized label
-    match: str                             # how the base was found: override, exact, head, agentive, unmapped
+    match: str                             # how it was found: replacement, override, exact, head, agentive, unmapped
     base_lemma: Optional[str] = None
     base_synset: Optional[str] = None
     modifier_lemma: Optional[str] = None
@@ -105,12 +107,30 @@ def verb_stem(word: str) -> Tuple[Optional[str], Optional[object]]:
 
 
 def analyze_label(label: str) -> LabelAnalysis:
-    """Split a frame entity label into base synset, modifier synset and semantic role."""
-    key = normalize(label)
+    """
+    Split a frame entity label into base synset, modifier synset and semantic role.
+
+    label may carry a corpus prefix ("framenet.Body_location"); it is ignored here,
+    so the same label maps the same way in every corpus.
+    """
+    key = normalize(split_label(label)[1])
     out = {"key": key, "match": "unmapped", "semantic_role": tables.SEMANTIC_ROLES.get(key)}
 
     def set_base(lemma, synset, how):
         out.update(base_lemma=lemma, base_synset=synset.name() if synset else None, match=how)
+
+    if key in constants.LABEL_REPLACEMENTS:
+        base, modifier, role = constants.LABEL_REPLACEMENTS[key]
+        base_synset = wn.synset(base) if base else None
+        modifier_synset = wn.synset(modifier) if modifier else None
+        return LabelAnalysis(
+            key=key, match="replacement",
+            base_lemma=base_synset.lemma_names()[0] if base_synset else None,
+            base_synset=base,
+            modifier_lemma=modifier_synset.lemma_names()[0] if modifier_synset else None,
+            modifier_synset=modifier,
+            semantic_role=role or out["semantic_role"],
+        )
 
     if key in tables.LABEL_OVERRIDES:
         target = tables.LABEL_OVERRIDES[key]

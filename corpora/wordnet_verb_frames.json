@@ -1,7 +1,7 @@
 [
   {
     "corpus_keys": {
-      "wordnet": 1
+      "wordnet": "1"
     },
     "frame": [
       {
@@ -12,8 +12,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": null,
@@ -23,13 +24,14 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 2
+      "wordnet": "2"
     },
     "frame": [
       {
@@ -40,8 +42,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -51,13 +54,14 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 3
+      "wordnet": "3"
     },
     "frame": [
       {
@@ -72,6 +76,7 @@
           "PronType": "Prs"
         },
         "suffix": null,
+        "deprel": "expl",
         "expletive": true
       },
       {
@@ -85,7 +90,8 @@
           "Tense": "Pres",
           "VerbForm": "Fin"
         },
-        "suffix": null
+        "suffix": null,
+        "deprel": "aux"
       },
       {
         "lemma": null,
@@ -97,13 +103,14 @@
           "Aspect": "Prog"
         },
         "suffix": "ing",
+        "deprel": "root",
         "head": true
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 4
+      "wordnet": "4"
     },
     "frame": [
       {
@@ -114,8 +121,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": "be",
@@ -128,7 +136,8 @@
           "Tense": "Pres",
           "VerbForm": "Fin"
         },
-        "suffix": null
+        "suffix": null,
+        "deprel": "aux"
       },
       {
         "lemma": null,
@@ -140,6 +149,7 @@
           "Aspect": "Prog"
         },
         "suffix": "ing",
+        "deprel": "root",
         "head": true
       },
       {
@@ -148,13 +158,14 @@
         "xpos": null,
         "feats": {},
         "suffix": null,
+        "deprel": "obl",
         "phrase": "PP"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 5
+      "wordnet": "5"
     },
     "frame": [
       {
@@ -165,8 +176,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": null,
@@ -176,6 +188,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -186,8 +199,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": null,
@@ -197,13 +211,14 @@
           "Degree": "Pos"
         },
         "suffix": null,
+        "deprel": "xcomp",
         "phrase": "ADJP"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 5
+      "wordnet": "5"
     },
     "frame": [
       {
@@ -214,8 +229,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": null,
@@ -225,6 +241,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -235,8 +252,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": null,
@@ -244,13 +262,14 @@
         "xpos": "NN",
         "feats": {},
         "suffix": null,
+        "deprel": "xcomp",
         "phrase": "NP"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 6
+      "wordnet": "6"
     },
     "frame": [
       {
@@ -261,8 +280,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": null,
@@ -272,6 +292,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -282,13 +303,14 @@
           "Degree": "Pos"
         },
         "suffix": null,
+        "deprel": "xcomp",
         "phrase": "ADJP"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 6
+      "wordnet": "6"
     },
     "frame": [
       {
@@ -299,8 +321,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": null,
@@ -310,6 +333,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -318,13 +342,14 @@
         "xpos": "NN",
         "feats": {},
         "suffix": null,
+        "deprel": "xcomp",
         "phrase": "NP"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 7
+      "wordnet": "7"
     },
     "frame": [
       {
@@ -335,8 +360,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -346,6 +372,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -356,13 +383,14 @@
           "Degree": "Pos"
         },
         "suffix": null,
+        "deprel": "xcomp",
         "phrase": "ADJP"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 8
+      "wordnet": "8"
     },
     "frame": [
       {
@@ -373,8 +401,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -384,6 +413,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -394,14 +424,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 9
+      "wordnet": "9"
     },
     "frame": [
       {
@@ -412,8 +443,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -423,6 +455,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -433,14 +466,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 10
+      "wordnet": "10"
     },
     "frame": [
       {
@@ -451,8 +485,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": null,
@@ -462,6 +497,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -472,14 +508,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 11
+      "wordnet": "11"
     },
     "frame": [
       {
@@ -490,8 +527,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": null,
@@ -501,6 +539,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -511,14 +550,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 12
+      "wordnet": "12"
     },
     "frame": [
       {
@@ -529,8 +569,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": null,
@@ -540,6 +581,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -547,7 +589,8 @@
         "upos": "ADP",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "case"
       },
       {
         "lemma": null,
@@ -557,14 +600,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obl",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 13
+      "wordnet": "13"
     },
     "frame": [
       {
@@ -575,8 +619,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -586,6 +631,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -593,7 +639,8 @@
         "upos": "ADP",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "case"
       },
       {
         "lemma": null,
@@ -603,14 +650,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obl",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 14
+      "wordnet": "14"
     },
     "frame": [
       {
@@ -621,8 +669,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -632,6 +681,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -642,8 +692,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "iobj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -653,14 +704,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 15
+      "wordnet": "15"
     },
     "frame": [
       {
@@ -671,8 +723,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -682,6 +735,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -692,15 +746,17 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": "to",
         "upos": "ADP",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "case"
       },
       {
         "lemma": null,
@@ -710,14 +766,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obl",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 16
+      "wordnet": "16"
     },
     "frame": [
       {
@@ -728,8 +785,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -739,6 +797,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -749,15 +808,17 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": "from",
         "upos": "ADP",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "case"
       },
       {
         "lemma": null,
@@ -767,14 +828,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obl",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 17
+      "wordnet": "17"
     },
     "frame": [
       {
@@ -785,8 +847,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -796,6 +859,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -806,15 +870,17 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": "with",
         "upos": "ADP",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "case"
       },
       {
         "lemma": null,
@@ -824,14 +890,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obl",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 18
+      "wordnet": "18"
     },
     "frame": [
       {
@@ -842,8 +909,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -853,6 +921,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -863,15 +932,17 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": "of",
         "upos": "ADP",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "case"
       },
       {
         "lemma": null,
@@ -881,14 +952,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obl",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 19
+      "wordnet": "19"
     },
     "frame": [
       {
@@ -899,8 +971,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -910,6 +983,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -920,15 +994,17 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": "on",
         "upos": "ADP",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "case"
       },
       {
         "lemma": null,
@@ -938,14 +1014,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obl",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 20
+      "wordnet": "20"
     },
     "frame": [
       {
@@ -956,8 +1033,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -967,6 +1045,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -977,8 +1056,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -986,13 +1066,14 @@
         "xpos": null,
         "feats": {},
         "suffix": null,
+        "deprel": "obl",
         "phrase": "PP"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 21
+      "wordnet": "21"
     },
     "frame": [
       {
@@ -1003,8 +1084,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1014,6 +1096,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1024,8 +1107,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": null,
@@ -1033,13 +1117,14 @@
         "xpos": null,
         "feats": {},
         "suffix": null,
+        "deprel": "obl",
         "phrase": "PP"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 22
+      "wordnet": "22"
     },
     "frame": [
       {
@@ -1050,8 +1135,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1061,6 +1147,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1069,13 +1156,14 @@
         "xpos": null,
         "feats": {},
         "suffix": null,
+        "deprel": "obl",
         "phrase": "PP"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 23
+      "wordnet": "23"
     },
     "frame": [
       {
@@ -1086,15 +1174,17 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nmod:poss",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": "'s",
         "upos": "PART",
         "xpos": "POS",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "case"
       },
       {
         "lemma": null,
@@ -1104,8 +1194,10 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "part.n.03"
+        "base_synset": "part.n.03",
+        "modifier_synset": "body.n.01"
       },
       {
         "lemma": null,
@@ -1115,13 +1207,14 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 24
+      "wordnet": "24"
     },
     "frame": [
       {
@@ -1132,8 +1225,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1143,6 +1237,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1153,15 +1248,17 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": "to",
         "upos": "PART",
         "xpos": "TO",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "mark"
       },
       {
         "lemma": null,
@@ -1170,13 +1267,14 @@
         "feats": {
           "VerbForm": "Inf"
         },
-        "suffix": null
+        "suffix": null,
+        "deprel": "xcomp"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 25
+      "wordnet": "25"
     },
     "frame": [
       {
@@ -1187,8 +1285,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1198,6 +1297,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1208,8 +1308,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1218,13 +1319,14 @@
         "feats": {
           "VerbForm": "Inf"
         },
-        "suffix": null
+        "suffix": null,
+        "deprel": "xcomp"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 26
+      "wordnet": "26"
     },
     "frame": [
       {
@@ -1235,8 +1337,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1246,6 +1349,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1253,7 +1357,8 @@
         "upos": "SCONJ",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "mark"
       },
       {
         "lemma": null,
@@ -1263,13 +1368,14 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "ccomp",
         "phrase": "S"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 27
+      "wordnet": "27"
     },
     "frame": [
       {
@@ -1280,8 +1386,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1291,6 +1398,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1298,7 +1406,8 @@
         "upos": "ADP",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "case"
       },
       {
         "lemma": null,
@@ -1308,14 +1417,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obl",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 28
+      "wordnet": "28"
     },
     "frame": [
       {
@@ -1326,8 +1436,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1337,6 +1448,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1344,7 +1456,8 @@
         "upos": "PART",
         "xpos": "TO",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "mark"
       },
       {
         "lemma": null,
@@ -1353,13 +1466,14 @@
         "feats": {
           "VerbForm": "Inf"
         },
-        "suffix": null
+        "suffix": null,
+        "deprel": "xcomp"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 29
+      "wordnet": "29"
     },
     "frame": [
       {
@@ -1370,8 +1484,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1381,6 +1496,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1388,7 +1504,8 @@
         "upos": "SCONJ",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "mark"
       },
       {
         "lemma": null,
@@ -1397,13 +1514,14 @@
         "feats": {
           "VerbForm": "Inf"
         },
-        "suffix": null
+        "suffix": null,
+        "deprel": "ccomp"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 30
+      "wordnet": "30"
     },
     "frame": [
       {
@@ -1414,8 +1532,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1425,6 +1544,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1435,15 +1555,17 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": "into",
         "upos": "ADP",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "mark"
       },
       {
         "lemma": null,
@@ -1452,7 +1574,8 @@
         "feats": {
           "VerbForm": "Ger"
         },
-        "suffix": "ing"
+        "suffix": "ing",
+        "deprel": "advcl"
       },
       {
         "lemma": null,
@@ -1462,14 +1585,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 31
+      "wordnet": "31"
     },
     "frame": [
       {
@@ -1480,8 +1604,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1491,6 +1616,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1501,15 +1627,17 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": "with",
         "upos": "ADP",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "case"
       },
       {
         "lemma": null,
@@ -1519,14 +1647,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obl",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 32
+      "wordnet": "32"
     },
     "frame": [
       {
@@ -1537,8 +1666,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1548,6 +1678,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1557,13 +1688,14 @@
         "feats": {
           "VerbForm": "Inf"
         },
-        "suffix": null
+        "suffix": null,
+        "deprel": "xcomp"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 33
+      "wordnet": "33"
     },
     "frame": [
       {
@@ -1574,8 +1706,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1585,6 +1718,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1594,13 +1728,14 @@
         "feats": {
           "VerbForm": "Ger"
         },
-        "suffix": "ing"
+        "suffix": "ing",
+        "deprel": "xcomp"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 34
+      "wordnet": "34"
     },
     "frame": [
       {
@@ -1615,6 +1750,7 @@
           "PronType": "Prs"
         },
         "suffix": null,
+        "deprel": "expl",
         "expletive": true
       },
       {
@@ -1625,6 +1761,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1632,7 +1769,8 @@
         "upos": "SCONJ",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "mark"
       },
       {
         "lemma": null,
@@ -1642,13 +1780,14 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "csubj",
         "phrase": "S"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 35
+      "wordnet": "35"
     },
     "frame": [
       {
@@ -1659,8 +1798,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       },
       {
         "lemma": null,
@@ -1670,6 +1810,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1679,13 +1820,14 @@
         "feats": {
           "VerbForm": "Inf"
         },
-        "suffix": null
+        "suffix": null,
+        "deprel": "xcomp"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 36
+      "wordnet": "36"
     },
     "frame": [
       {
@@ -1696,8 +1838,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1707,6 +1850,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1714,7 +1858,8 @@
         "upos": "ADP",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "case"
       },
       {
         "lemma": null,
@@ -1724,14 +1869,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obl",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 37
+      "wordnet": "37"
     },
     "frame": [
       {
@@ -1742,8 +1888,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1753,6 +1900,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1760,7 +1908,8 @@
         "upos": "ADP",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "case"
       },
       {
         "lemma": null,
@@ -1770,14 +1919,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obl",
         "phrase": "NP",
-        "synset": "entity.n.01"
+        "base_synset": "entity.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 38
+      "wordnet": "38"
     },
     "frame": [
       {
@@ -1788,8 +1938,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1799,6 +1950,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1806,7 +1958,8 @@
         "upos": "ADP",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "case"
       },
       {
         "lemma": null,
@@ -1816,14 +1969,15 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obl",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       }
     ]
   },
   {
     "corpus_keys": {
-      "wordnet": 39
+      "wordnet": "39"
     },
     "frame": [
       {
@@ -1834,8 +1988,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "nsubj",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       },
       {
         "lemma": null,
@@ -1845,6 +2000,7 @@
           "VerbForm": "Fin"
         },
         "suffix": null,
+        "deprel": "root",
         "head": true
       },
       {
@@ -1852,14 +2008,16 @@
         "upos": "ADP",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "case"
       },
       {
         "lemma": "of",
         "upos": "ADP",
         "xpos": "IN",
         "feats": {},
-        "suffix": null
+        "suffix": null,
+        "deprel": "fixed"
       },
       {
         "lemma": null,
@@ -1869,8 +2027,9 @@
           "Number": "Sing"
         },
         "suffix": null,
+        "deprel": "obl",
         "phrase": "NP",
-        "synset": "agent.n.01"
+        "base_synset": "agent.n.01"
       }
     ]
   }

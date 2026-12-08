@@ -1,7 +1,9 @@
 """
 Extract frame entities and their labels from the VerbNet, FrameNet and PropBank corpora.
 
-Each extractor yields one FrameEntityRecord per (frame, frame entity, label):
+Each extractor yields one FrameEntityRecord per (frame, frame entity, label). The label is
+prefixed with its corpus name, in the same "."-delimited form as corpus keys
+("verbnet.Agent", "framenet.Cognizer", "propbank.pag"); split_label separates them again.
 
 | Corpus   | frame               | fe                      | source: label                                        |
 |----------|---------------------|-------------------------|------------------------------------------------------|
@@ -14,7 +16,7 @@ polarity is "-" for negated VerbNet restrictions (-animate), which say what the 
 import xml.etree.ElementTree as ET
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import Iterator, Union
+from typing import Iterator, Optional, Tuple, Union
 
 import pandas as pd
 
@@ -23,18 +25,33 @@ PathLike = Union[str, Path]
 FN_NS = {"fn": "http://framenet.icsi.berkeley.edu"}
 
 
+CORPORA = ("verbnet", "framenet", "propbank", "wordnet")
+
+
 @dataclass(frozen=True)
 class FrameEntityRecord:
-    corpus: str
     frame: str
     fe: str
     source: str
-    label: str
+    label: str          # "<corpus>.<label>", e.g. "verbnet.Agent"
     polarity: str = "+"
 
 
+def corpus_label(corpus: str, label: str) -> str:
+    """'verbnet', 'Agent' -> 'verbnet.Agent'."""
+    return f"{corpus}.{label or ''}"
+
+
+def split_label(label: str) -> Tuple[Optional[str], str]:
+    """'verbnet.Agent' -> ('verbnet', 'Agent'); a label without a corpus prefix -> (None, label)."""
+    corpus, sep, rest = label.partition(".")
+    if sep and corpus in CORPORA:
+        return corpus, rest
+    return None, label
+
+
 def _record(corpus, frame, fe, source, label, polarity="+") -> FrameEntityRecord:
-    return FrameEntityRecord(corpus, frame, fe, source, label or "", polarity or "+")
+    return FrameEntityRecord(frame, fe, source, corpus_label(corpus, label), polarity or "+")
 
 
 def verbnet_records(verbnet_dir: PathLike) -> Iterator[FrameEntityRecord]:

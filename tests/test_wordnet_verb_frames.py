@@ -62,13 +62,15 @@ def validate_against_wordnet(entries):
 
     errors = []
     expected_ids = set(range(1, len(VERB_FRAME_STRINGS)))
-    found_ids = {entry.corpus_keys.wordnet for entry in entries}
+    found_ids = {int(entry.corpus_keys.wordnet) for entry in entries if entry.corpus_keys.wordnet}
     for frame_id in sorted(expected_ids - found_ids):
         errors.append(f"wordnet frame {frame_id} ({VERB_FRAME_STRINGS[frame_id]!r}) has no entry")
     for frame_id in sorted(found_ids - expected_ids):
         errors.append(f"corpus_keys.wordnet {frame_id} is not a WordNet verb frame index")
 
-    for synset in sorted({el.synset for entry in entries for el in entry.frame if el.synset}):
+    named = {name for entry in entries for el in entry.frame
+             for name in (el.base_synset, el.modifier_synset, el.semantic_role) if name}
+    for synset in sorted(named):
         try:
             wn.synset(synset)
         except Exception:
@@ -106,26 +108,51 @@ def test_round_trip(frames_data):
     lambda e: e["frame"][0].update(xpos="XX"),
     lambda e: e["frame"][0]["feats"].update(Foo="Bar"),
     lambda e: e["frame"][0]["feats"].update(Number="Dual"),
-    lambda e: e["frame"][0].update(synset="not a synset"),
+    lambda e: e["frame"][0].update(base_synset="not a synset"),
+    lambda e: e["frame"][0].update(base_synset="red.a.01"),
+    lambda e: e["frame"][0].update(modifier_synset="not a synset"),
+    lambda e: e["frame"][0].update(semantic_role="patient.n.01"),
+    lambda e: e["frame"][0].update(synset="entity.n.01"),
     lambda e: e["frame"][0].update(phrase="XP"),
+    lambda e: e["frame"][0].update(deprel="subj"),
+    lambda e: e["frame"][0].update(deprel="nsubj:Pass"),
+    lambda e: e["frame"][0].update(deprel="root"),
+    lambda e: next(el for el in e["frame"] if el.get("head")).update(deprel="nsubj"),
     lambda e: e["frame"][0].pop("suffix"),
     lambda e: e["frame"][0].update(extra=1),
     lambda e: e.update(extra=1),
     lambda e: e["corpus_keys"].update(wordnet=True),
     lambda e: e["corpus_keys"].update(wordnet=0),
+    lambda e: e["corpus_keys"].update(wordnet="0"),
+    lambda e: e["corpus_keys"].update(wordnet="8.1"),
+    lambda e: e["corpus_keys"].update(verbnet="give-13.1..2"),
+    lambda e: e["corpus_keys"].update(propbank="give 01"),
+    lambda e: e["corpus_keys"].update(framenet=""),
+    lambda e: e["corpus_keys"].update(wordnet=None),
+    lambda e: e["corpus_keys"].update(ontonotes="give-v.1"),
     lambda e: e["frame"].clear(),
     lambda e: [el.pop("head", None) for el in e["frame"]],
     lambda e: e["frame"].append(dict(next(el for el in e["frame"] if el.get("head")))),
 ], ids=[
-    "bad-upos", "bad-xpos", "unknown-feature", "bad-feature-value", "bad-synset",
-    "bad-phrase", "missing-key", "unknown-element-key", "unknown-entry-key",
-    "bool-index", "zero-index", "empty-frame", "no-head", "two-heads",
+    "bad-upos", "bad-xpos", "unknown-feature", "bad-feature-value", "bad-synset", "non-noun-base",
+    "bad-modifier", "bad-role", "old-synset-key",
+    "bad-phrase", "bad-deprel", "bad-deprel-subtype", "root-not-head", "head-not-root", "missing-key", "unknown-element-key", "unknown-entry-key",
+    "bool-index", "int-index", "zero-index", "dotted-wordnet",
+    "empty-part", "whitespace", "empty-key", "no-keys", "unknown-corpus", "empty-frame", "no-head", "two-heads",
 ])
 def test_invalid_entries_rejected(frames_data, corrupt):
     entry = copy.deepcopy(frames_data[0])
     corrupt(entry)
     with pytest.raises((TypeError, ValueError)):
         WordNetVerbFrame.from_dict(entry)
+
+
+
+def test_deprel_accepted_and_round_trips(frames_data):
+    entry = copy.deepcopy(frames_data[0])
+    entry["frame"][0]["deprel"] = "nsubj"
+    next(el for el in entry["frame"] if el.get("head"))["deprel"] = "root"
+    assert WordNetVerbFrame.from_dict(entry).to_dict() == entry
 
 
 def main(argv=None):

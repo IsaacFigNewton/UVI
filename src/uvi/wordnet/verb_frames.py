@@ -2,7 +2,7 @@
 Standardize NLTK's WordNet verb frame strings into UD-annotated frames.
 
     "Somebody %s something to somebody"
-        -> WordNetVerbFrame(corpus_keys=CorpusKeys(wordnet=15), frame=[FrameElement(...), ...])
+        -> WordNetVerbFrame(corpus_keys=CorpusKeys(wordnet="15"), frame=[FrameEntity(...), ...])
 
 build_verb_frames() converts every frame in nltk's VERB_FRAME_STRINGS;
 write_verb_frames() saves them as corpora/wordnet_verb_frames.json.
@@ -14,6 +14,7 @@ from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Sequence, Union
 
 from ..dataclasses.WordNetVerbFrame import WordNetVerbFrame
+from .deprels import assign_deprels
 from .ud_tokens import INFINITIVE_TO, UD_TOKENS
 
 # "(body part)" stays one token; the possessive 's splits off as in UD English.
@@ -32,16 +33,18 @@ def expand_alternatives(frame: str) -> List[str]:
 
 
 def frame_to_ud(frame: str) -> List[Dict[str, Any]]:
-    """UD token dicts for a frame string without slashes. Raises KeyError on unknown tokens."""
+    """UD token dicts, with deprel, for a frame string without slashes. Raises KeyError on unknown tokens."""
     tokens = tokenize_frame(frame)
     entities = []
-    for i, tok in enumerate(tokens):
+    for i, (tok, deprel) in enumerate(zip(tokens, assign_deprels(tokens))):
         nxt = tokens[i + 1].lower() if i + 1 < len(tokens) else None
         if tok.lower() == "to" and nxt == "infinitive":
-            entities.append(dict(INFINITIVE_TO, feats={}))
+            entity = dict(INFINITIVE_TO, feats={})
         else:
             entry = UD_TOKENS[tok.lower()]
-            entities.append(dict(entry, feats=dict(entry["feats"])))
+            entity = dict(entry, feats=dict(entry["feats"]))
+        entity["deprel"] = deprel
+        entities.append(entity)
     return entities
 
 
@@ -62,7 +65,7 @@ def build_verb_frames(frame_strings: Optional[Sequence[Optional[str]]] = None) -
             continue
         for variant in expand_alternatives(frame):
             frames.append(WordNetVerbFrame.from_dict(
-                {"corpus_keys": {"wordnet": frame_id}, "frame": frame_to_ud(variant)}
+                {"corpus_keys": {"wordnet": str(frame_id)}, "frame": frame_to_ud(variant)}
             ))
     return frames
 

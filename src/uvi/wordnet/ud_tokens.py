@@ -2,7 +2,7 @@
 Universal Dependencies descriptions of the words used in WordNet verb frame strings.
 
 UD_TOKENS maps each lowercased frame token (e.g. "somebody", "%s", "infinitive")
-to a UD-style token dict matching uvi.dataclasses.WordNetVerbFrame.FrameElement.
+to a UD-style token dict matching uvi.dataclasses.FrameEntity.FrameEntity.
 """
 from typing import Any, Dict, Optional
 
@@ -20,12 +20,15 @@ def _adp(word: str) -> Dict[str, Any]:
 # Infinitival "to" (PART/TO); "to" before anything else is the preposition in UD_TOKENS.
 INFINITIVE_TO = ud("PART", "TO", lemma="to")
 
-# Keys are lowercased frame tokens. Argument slots carry the synset restricting them.
+# Keys are lowercased frame tokens. Argument slots carry a base_synset for what fills them
+# (and a modifier_synset where the slot names more than one concept). WordNet frames say
+# nothing about proto-roles, so semantic_role is left unset.
 UD_TOKENS: Dict[str, Dict[str, Any]] = {
     # argument slots
-    "something":      ud("NOUN", "NN", {"Number": "Sing"}, phrase="NP", synset="entity.n.01"),
-    "somebody":       ud("NOUN", "NN", {"Number": "Sing"}, phrase="NP", synset="agent.n.01"),
-    "(body part)":    ud("NOUN", "NN", {"Number": "Sing"}, phrase="NP", synset="part.n.03"),
+    "something":      ud("NOUN", "NN", {"Number": "Sing"}, phrase="NP", base_synset="entity.n.01"),
+    "somebody":       ud("NOUN", "NN", {"Number": "Sing"}, phrase="NP", base_synset="agent.n.01"),
+    "(body part)":    ud("NOUN", "NN", {"Number": "Sing"}, phrase="NP", base_synset="part.n.03",
+                         modifier_synset="body.n.01"),
     "noun":           ud("NOUN", "NN", phrase="NP"),
     "adjective":      ud("ADJ", "JJ", {"Degree": "Pos"}, phrase="ADJP"),
     "pp":             ud(None, phrase="PP"),
