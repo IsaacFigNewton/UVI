@@ -50,6 +50,8 @@ dependencies = [
     "lxml>=4.6.0",
     # Optional dependencies for enhanced functionality
     "beautifulsoup4>=4.9.0",
+    # WordNet verb frames (uvi.wordnet); WordNet data: python -m nltk.downloader wordnet
+    "nltk>=3.8",
 ]
 
 [project.optional-dependencies]

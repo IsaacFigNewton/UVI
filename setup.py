@@ -55,8 +55,8 @@ PYTHON_REQUIRES = ">=3.8"
 
 # Core dependencies (minimal for basic functionality)
 INSTALL_REQUIRES = [
-    # Core dependencies - only standard library is required for basic functionality
-    # All external dependencies are optional
+    # WordNet verb frames (uvi.wordnet); WordNet data: python -m nltk.downloader wordnet
+    "nltk>=3.8",
 ]
 
 # Optional dependencies for enhanced features
